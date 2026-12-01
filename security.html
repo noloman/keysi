@@ -52,7 +52,7 @@
 <section class="container-narrow doc">
   <div class="eyebrow">Security</div>
   <h1>What Keysi can see, and what it sends</h1>
-  <p class="updated">Written from the source of Keysi 1.0.30, October 2026.</p>
+  <p class="updated">Written from the source of Keysi 1.0.30, October 2026. BetterTouchTool and Apple events added with 1.0.43.</p>
 
   <p>
     Keysi is closed source and will stay that way. An app that asks for
@@ -79,8 +79,10 @@
     <li><strong>The files it reads are listed below.</strong> Your own keymaps
       and a few preference files, read-only. The one exception is an App
       Shortcut you ask Keysi Pro to add, after confirming it.</li>
-    <li><strong>It asks for nothing else.</strong> Signed with a Developer ID,
-      notarized, hardened runtime, and an empty entitlements file.</li>
+    <li><strong>It asks for little else.</strong> Signed with a Developer ID,
+      notarized, hardened runtime, and one entitlement, for sending Apple
+      events, which Keysi uses only to ask BetterTouchTool for your global keyboard
+      shortcuts.</li>
   </ul>
   <p>
     What is collected when you opt in to analytics, and how feedback is
@@ -184,9 +186,12 @@
       only window title Keysi reads at all, and it is not recorded.</li>
     <li><strong>Coach ignores browsers by default.</strong> A browser&rsquo;s menus
       are never counted unless you turn on &ldquo;Coach in browsers&rdquo; yourself.</li>
-    <li><strong>It asks for no other permission.</strong> The Info.plist carries
-      two usage descriptions: Accessibility, and Focus, which tells Keysi only
-      whether a Focus is on, never which one. The entitlements file is empty.</li>
+    <li><strong>Besides Accessibility it can ask for two things.</strong> Focus,
+      which tells Keysi only whether a Focus is on, never which one; and
+      Automation of BetterTouchTool, if that app is running when you open
+      Shortcut Health or Your Global Hotkeys. The Info.plist carries those three
+      usage descriptions, and the entitlements file holds one entry,
+      <code>com.apple.security.automation.apple-events</code>.</li>
   </ul>
 
   <h2 id="network">Every network request</h2>
@@ -264,12 +269,17 @@
         <tr>
           <td>Raycast&rsquo;s and Rectangle&rsquo;s hotkeys</td>
           <td><code>~/Library/Preferences/com.raycast.macos.plist</code>, <code>~/Library/Preferences/com.knollsoft.Rectangle.plist</code></td>
-          <td>To warn you when one of their hotkeys swallows a shortcut. Only while that app is running. Keysi reads the file and uses only the hotkey settings.</td>
+          <td>To warn you when one of their hotkeys swallows a shortcut. While that app is running, and also when you open Settings &#9656; Coach, which keeps suggested keys clear of theirs. Shortcut Health, including its Pro check when an app launches, also reads Rectangle&rsquo;s list of ignored apps, running or not. Keysi reads the file and uses only the hotkey settings and that list.</td>
         </tr>
         <tr>
           <td>Karabiner-Elements, skhd and Hammerspoon hotkeys</td>
           <td><code>~/.config/karabiner/karabiner.json</code>, <code>~/.config/skhd/skhdrc</code> or <code>~/.skhdrc</code>, <code>~/.hammerspoon/init.lua</code> (and Hammerspoon&rsquo;s setting that names its config file)</td>
-          <td>To warn you when one of their hotkeys swallows a shortcut. Only while that tool is running. Keysi reads the file in memory and uses only the key bindings.</td>
+          <td>To warn you when one of their hotkeys swallows a shortcut. While that tool is running, and also when you open Settings &#9656; Coach. Keysi reads the file in memory and uses only the key bindings. A file linked into a folder macOS protects, or onto another disk under <code>/Volumes</code>, is skipped.</td>
+        </tr>
+        <tr>
+          <td>Alfred and Keyboard Maestro hotkeys</td>
+          <td>Alfred: <code>~/Library/Application Support/Alfred/prefs.json</code>, then the hotkey settings and each workflow&rsquo;s <code>info.plist</code> in the <code>Alfred.alfredpreferences</code> folder it names. Keyboard Maestro: <code>~/Library/Application Support/Keyboard Maestro/Keyboard Maestro Macros.plist</code></td>
+          <td>To warn you when one of their hotkeys swallows a shortcut, and to list it. While Alfred or the Keyboard Maestro Engine is running, and also when you open Settings &#9656; Coach. Keysi reads the files in memory and uses only names and hotkeys. Alfred settings synced to a folder macOS protects, such as Documents or iCloud Drive, are skipped, and so is any link that leads into one.</td>
         </tr>
         <tr>
           <td>App Shortcuts you set in System Settings</td>
@@ -284,6 +294,7 @@
             Xcode: <code>~/Library/Developer/Xcode/UserData/KeyBindings/</code>, and Xcode&rsquo;s setting that names the active set<br>
             Sublime Text and Sublime Merge: <code>~/Library/Application Support/&lt;Sublime Text | Sublime Text 3 | Sublime Merge&gt;/Packages/User/Default (OSX).sublime-keymap</code> (or <code>Default.sublime-keymap</code>)<br>
             Zed: <code>~/.config/zed/keymap.json</code><br>
+            Obsidian: <code>~/Library/Application Support/obsidian/obsidian.json</code> to find the open vault, then that vault&rsquo;s <code>.obsidian/hotkeys.json</code> (vaults outside your home folder, or in a folder macOS protects such as Documents, Desktop, Downloads, iCloud Drive or <code>~/Library/CloudStorage</code>, are skipped)<br>
             Final Cut Pro: the command set in <code>~/Library/Application Support/Final Cut Pro/Command Sets/</code> that Final Cut&rsquo;s &ldquo;Active Command Set&rdquo; setting names
           </td>
           <td>To show the bindings you changed that an app&rsquo;s menus can&rsquo;t show. Only when that app is the one in front. For an editor Keysi has not been told about, it looks for the same folder under the app&rsquo;s own name.</td>
@@ -299,9 +310,14 @@
           <td>Off until you turn it on. Keysi reads and writes its own <code>keysi-sync-*.json</code> files there: your custom sheets, favourites, hidden shortcuts and appearance and trigger settings. Moving them between Macs is iCloud Drive&rsquo;s (or your sync app&rsquo;s) job; Keysi makes no network request for it.</td>
         </tr>
         <tr>
+          <td>BetterTouchTool&rsquo;s global keyboard shortcuts</td>
+          <td>No file. Keysi runs <code>/usr/bin/osascript</code> to call BetterTouchTool&rsquo;s own <code>get_triggers</code> scripting command, for global keyboard shortcut triggers only</td>
+          <td>Only if BetterTouchTool is running, and only when you open Shortcut Health or Your Global Hotkeys, or scan again. Keys and names are read to show collisions; nothing in BetterTouchTool is changed, and nothing is stored.</td>
+        </tr>
+        <tr>
           <td>Which programs are running</td>
           <td>The process list (<code>sysctl</code>), the running-apps list and the front app</td>
-          <td>To find the foreground program in a terminal, to know whether Raycast, Rectangle, Karabiner-Elements, skhd or Hammerspoon is running, and to name the app that turned on secure input. Process names and parent links only. Nothing is stored.</td>
+          <td>To find the foreground program in a terminal, to know whether Raycast, Rectangle, Alfred, Keyboard Maestro, BetterTouchTool, Karabiner-Elements, skhd or Hammerspoon is running, and to name the app that turned on secure input. Process names and parent links only. Nothing is stored.</td>
         </tr>
         <tr>
           <td>Whether Raycast, Alfred and the <code>keysi</code> command are set up</td>
@@ -317,12 +333,16 @@
     </table>
   </div>
   <p>
-    Keysi starts two programs, and no others. It runs its own executable with
+    Keysi starts four programs, and no others. It runs its own executable with
     a flag that asks a fresh process whether Accessibility is granted, because
     the answer inside a running app can be stale. And if you press the repair
     button after macOS keeps a stale entry, it runs
     <code>/usr/bin/tccutil reset Accessibility me.manulorenzo.Keysi</code>,
-    which clears Keysi&rsquo;s own entry and nobody else&rsquo;s.
+    which clears Keysi&rsquo;s own entry and nobody else&rsquo;s. When it has to
+    relaunch itself to pick up that permission, a short shell script
+    (<code>/bin/sh</code>) waits for it to quit and opens it again. The last is
+    <code>/usr/bin/osascript</code>, with a one-line script fixed inside the app,
+    to ask BetterTouchTool for its keyboard shortcuts as described above.
   </p>
 
   <h2 id="verify">Check it yourself</h2>
@@ -350,7 +370,7 @@
   </div>
 
   <h3>That it asks for nothing else</h3>
-  <p>The entitlements should print nothing. The usage descriptions should be the two named above.</p>
+  <p>The entitlements should print one entry, <code>com.apple.security.automation.apple-events</code>. The usage descriptions should be the three named above.</p>
   <div class="verify-box">
     <code>codesign -d --entitlements - /Applications/Keysi.app</code>
   </div>

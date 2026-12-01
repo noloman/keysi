@@ -76,9 +76,9 @@
 
   <h2>2. Another app's global hotkey takes it</h2>
   <p>
-    Launchers, window managers and remappers such as Raycast, Alfred,
-    Rectangle, Karabiner-Elements, skhd and Hammerspoon listen for keys in
-    every app. If one of them uses the key, the app in front never hears it.
+    Launchers, window managers, macro tools and remappers such as Raycast,
+    Alfred, Keyboard Maestro, BetterTouchTool, Rectangle, Karabiner-Elements,
+    skhd and Hammerspoon listen for keys in every app. If one of them uses the key, the app in front never hears it.
     This is the most common cause after installing something new.
   </p>
   <p>
@@ -156,11 +156,17 @@
     Checking every app by hand is slow. <strong>Keysi's Shortcut Health</strong>
     (free, no trial) scans the menus of every running app, macOS's own
     shortcuts, your App Shortcuts, and global hotkeys from Raycast, Rectangle,
-    Karabiner-Elements, skhd and Hammerspoon. It lists each collision it finds with
-    one line saying who wins. You can also press any key combination to see
+    Karabiner-Elements, skhd, Hammerspoon, Alfred, Keyboard Maestro and, if you allow it, BetterTouchTool. It lists each collision it finds with
+    one line saying who wins. Commands that Keysi's own hotkey takes are grouped
+    first, with a button to change it. You can also press any key combination to see
     everything Keysi can see that claims it. Hotkeys from apps it doesn't read
-    yet, such as Alfred, Keyboard Maestro or BetterTouchTool, won't show up,
+    yet won't show up,
     so for those use the quit-and-retry check in step 2.
+  </p>
+  <p>
+    To see them all at once, open <strong>Your Global Hotkeys</strong> from
+    Keysi's menu bar menu (free): every global hotkey Keysi can read, grouped by
+    app, searchable, with a mark on any key that two apps, or an app and macOS, claim.
   </p>
   <p>
     With Keysi Pro ($14.99 once), it puts the shortcuts Coach has seen you

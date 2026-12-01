@@ -693,7 +693,7 @@
             "hi": "हडल शुरू करें या उसमें शामिल हों",
             "zh-Hant": "開始或加入 Huddle"
           },
-          "keys": "cmd+shift+space",
+          "keys": "cmd+shift+h",
           "raw": false
         },
         {
@@ -716,7 +716,7 @@
             "hi": "हडल में म्यूट या अनम्यूट करें",
             "zh-Hant": "在 Huddle 中靜音或取消靜音"
           },
-          "keys": "cmd+shift+m",
+          "keys": "cmd+shift+space",
           "raw": false
         },
         {

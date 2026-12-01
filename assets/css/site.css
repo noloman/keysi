@@ -983,6 +983,8 @@ footer.site-footer .fine { margin-top: 18px; font-size: 0.82rem; }
 /* A screenshot in a doc page's single-column flow, rather than beside copy
    in a `.feature` grid — it supplies the border and shadow, not the spacing. */
 .doc .feature-media { margin-block: 28px; }
+/* A tall window shot in running text: full column width would make it a poster. */
+.doc .shot { max-width: 420px; margin-block: 28px; }
 
 /* ---- Changelog ---- */
 .release { padding-block: 28px; border-bottom: 1px solid var(--border); }

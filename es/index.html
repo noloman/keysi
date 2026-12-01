@@ -46,7 +46,7 @@
   "url": "https://keysi.io/es/",
   "image": "https://keysi.io/assets/img/og.png",
   "description": "Mantén pulsado un modificador y verás todos los atajos de teclado de la app de Mac que estés usando, agrupados por menú, dibujados como teclas reales, y podrás pulsar cualquier fila para ejecutarla. Gratis y sin límite de tiempo; Keysi Pro añade un entrenamiento que te enseña los atajos que se te siguen escapando.",
-  "softwareVersion": "1.0.42",
+  "softwareVersion": "1.0.43",
   "downloadUrl": "https://github.com/noloman/keysi/releases/latest/download/Keysi.dmg",
   "inLanguage": [
     "en",
@@ -70,6 +70,18 @@
     "highPrice": "14.99",
     "offerCount": "2"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keysi",
+  "alternateName": [
+    "Keysi for Mac",
+    "keysi.io"
+  ],
+  "url": "https://keysi.io/es/"
 }
 </script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -162,7 +174,7 @@
   <ul class="pricing-list free-summary-list">
     <li><span class="tick">✓</span><span>Los atajos de cualquier app al mantener ⌘, ⌥, ⌃ o ⇧</span></li>
     <li><span class="tick">✓</span><span>Búsqueda, favoritos, ocultar y clic para ejecutar</span></li>
-    <li><span class="tick">✓</span><span>Treinta y cinco chuletas para Vim, tmux, Figma, Slack y más, y las tuyas propias</span></li>
+    <li><span class="tick">✓</span><span>Cuarenta y dos chuletas para Vim, tmux, Figma, Slack y más, y las tuyas propias</span></li>
     <li><span class="tick">✓</span><span>Tus propios atajos reasignados en VS Code, JetBrains, Xcode, Sublime Text, Zed, Final Cut Pro, Vim y Emacs</span></li>
     <li><span class="tick">✓</span><span>Avisos cuando macOS u otra app se queda antes con un atajo</span></li>
     <li><span class="tick">✓</span><span>Exportación a Markdown y PDF, y ajustes sincronizados entre tus Mac</span></li>
@@ -258,8 +270,9 @@
     <div class="feature-copy">
       <div class="eyebrow">Avisos de conflicto<span class="tier tier-free">Gratis</span></div>
       <h3>Atajos que macOS se queda por el camino</h3>
-      <p>Keysi marca cualquier atajo de una app que macOS vaya a capturar antes. Los atajos globales de Raycast y Rectangle también cuentan mientras están abiertas, igual que los del propio Keysi; el aviso dice qué app llega antes. Nada de esto sale de tu Mac.</p>
+      <p>Keysi marca cualquier atajo de una app que macOS vaya a capturar antes. El atajo principal de Raycast y los atajos globales de Rectangle, Alfred (salvo si sus ajustes están sincronizados), Keyboard Maestro, Karabiner-Elements, skhd y Hammerspoon también cuentan mientras están abiertas, igual que los del propio Keysi; el aviso dice qué app llega antes. Nada de esto sale de tu Mac.</p>
       <p><strong>Atajos del sistema</strong>, en la barra de menús, lista todas las combinaciones que macOS reclama en tu Mac, leídas de tus propios ajustes y agrupadas como en los Ajustes del&nbsp;Sistema.</p>
+      <p><strong>Tus atajos globales</strong>, justo al lado, muestra los atajos globales que Keysi puede leer: los de macOS y los de tus otras apps, agrupados por app y con sus teclas dibujadas, con búsqueda y una marca cuando dos apps, o una app y macOS, reclaman el mismo.</p>
       <figure class="shot">
         <picture>
           <source srcset="../assets/img/shot-conflict@2x.webp" type="image/webp">
@@ -310,8 +323,8 @@
         <h3>Va más allá</h3>
         <ul>
           <li><strong>Más allá de la barra de menús</strong> <span class="tier tier-free">Gratis</span> tus propios atajos reasignados, hojas para Vim, tmux y Figma, y un aviso cuando otra app se queda antes con un atajo.</li>
-          <li><strong>Hojas de atajos</strong> <span class="tier tier-free">Gratis</span> Figma, Slack, Notion, Obsidian, Excel, Word, Ghostty, Discord, Linear, Vim, tmux, Emacs, Helix, Zellij, VS Code, Photoshop, Zoom, Spotify, IntelliJ IDEA, fzf, k9s, lazygit, edición de línea de comandos, Blender y, en el navegador, Gmail, Google Docs, Google Sheets, Google Slides, Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro y Asana incluidas, más un editor para crear las tuyas. <a href="sheets.html">Verlas todas</a>.</li>
-          <li><strong>Lee los atajos que reasignaste</strong> <span class="tier tier-free">Gratis</span> en IntelliJ IDEA, Android Studio, VS Code, Cursor, Xcode, Sublime Text, Sublime Merge, Zed, Final Cut Pro o en tu propio <code>.vimrc</code>, incluidos los atajos de dos pasos como ⌃K ⌃B y otros que los menús de esas apps no pueden mostrar.</li>
+          <li><strong>Hojas de atajos</strong> <span class="tier tier-free">Gratis</span> Figma, Slack, Notion, Obsidian, Excel, Word, Ghostty, Discord, Linear, Vim, tmux, Emacs, Helix, Zellij, VS Code, Photoshop, Zoom, Spotify, IntelliJ IDEA, fzf, k9s, lazygit, edición de línea de comandos, Blender y, en el navegador, Gmail, Google Docs, Google Sheets, Google Slides, Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro, Asana, Google Meet, Google Keep, Trello, Canva, Todoist, ClickUp y Airtable incluidas, más un editor para crear las tuyas. <a href="sheets.html">Verlas todas</a>.</li>
+          <li><strong>Lee los atajos que reasignaste</strong> <span class="tier tier-free">Gratis</span> en IntelliJ IDEA, Android Studio, VS Code, Cursor, Xcode, Sublime Text, Sublime Merge, Zed, Obsidian, Final Cut Pro o en tu propio <code>.vimrc</code>, incluidos los atajos de dos pasos como ⌃K ⌃B y otros que los menús de esas apps no pueden mostrar.</li>
           <li><strong>Importa una hoja</strong> <span class="tier tier-free">Gratis</span> añade una hoja de atajos desde un archivo JSON después de que Keysi te muestre lo que contiene. <a href="sheets.html">Hojas de la comunidad</a> para lazygit, k9s y más; nada se instala desde un enlace.</li>
           <li><strong>Igual en cada Mac</strong> <span class="tier tier-free">Gratis</span> Ajustes &#9656; Sincronización mantiene tus hojas personalizadas, favoritos y apariencia en una carpeta que eliges, como iCloud Drive. Desactivado hasta que lo actives.</li>
           <li><strong>Diecisiete idiomas</strong> inglés, español, francés, alemán, italiano, portugués (BR), japonés, coreano, chino simplificado y tradicional, neerlandés, sueco, danés, noruego, finés, polaco, hindi.</li>
@@ -331,7 +344,7 @@
     <div class="feature-copy">
       <div class="eyebrow">Tus propios atajos<span class="tier tier-free">Gratis</span></div>
       <h3>Los atajos que un menú no puede mostrar</h3>
-      <p>Keysi lee el mapa de atajos que reasignaste en VS Code, Cursor, JetBrains, Sublime Text, Zed, Final Cut Pro y Xcode, y lo muestra como un grupo propio junto a las filas del menú.</p>
+      <p>Keysi lee el mapa de atajos que reasignaste en VS Code, Cursor, JetBrains, Sublime Text, Zed, Obsidian, Final Cut Pro y Xcode, y lo muestra como un grupo propio junto a las filas del menú.</p>
       <figure class="shot">
         <picture>
           <source srcset="../assets/img/shot-beyond-menu@2x.webp" type="image/webp">
@@ -370,7 +383,7 @@
       <div class="eyebrow">Apps en las que trabajas<span class="tier tier-free">Gratis</span></div>
       <h3>Las apps con menús escasos también tienen hoja</h3>
       <p>Linear, Discord y Notion dejan la mayoría de sus atajos fuera de la barra de menús. Sus hojas incluidas muestran las teclas igualmente.</p>
-      <p>También las apps web: abre Gmail, Google Docs, Google Sheets, Google Slides, Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro o Asana en Safari, Chrome, Arc, Edge o Brave, mantén pulsada ⌘ y sus atajos aparecen junto a los del navegador.</p>
+      <p>También las apps web: abre Gmail, Google Docs, Google Sheets, Google Slides, Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro, Asana, Google Meet, Google Keep, Trello, Canva, Todoist, ClickUp o Airtable en Safari, Chrome, Arc, Edge o Brave, mantén pulsada ⌘ y sus atajos aparecen junto a los del navegador.</p>
       <figure class="shot">
         <picture>
           <source srcset="../assets/img/shot-linear@2x.webp" type="image/webp">
@@ -388,7 +401,7 @@
       <figure class="shot">
         <picture>
           <source srcset="../assets/img/shot-progress@2x.webp" type="image/webp">
-          <img src="../assets/img/shot-progress@2x.png" alt="La ventana Tu Keysi: 17 atajos aprendidos, una racha de 9 días, una barra con 2 de 5 atajos nuevos esta semana, un año de actividad, un mapa de calor del teclado, y Xcode, Figma, Slack y Finder ordenados por atajos aprendidos" loading="lazy" width="1520" height="2200">
+          <img src="../assets/img/shot-progress@2x.png" alt="La ventana Tu Keysi: 17 atajos aprendidos, una racha de 9 días, un anillo de objetivo con 2 de 5 atajos nuevos esta semana, un año de actividad, un mapa de calor del teclado, y Xcode, Figma, Slack y Finder ordenados por atajos aprendidos" loading="lazy" width="1520" height="2360">
         </picture>
         <figcaption>Tu Keysi, con cifras de ejemplo para la captura.</figcaption>
       </figure>

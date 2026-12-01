@@ -57,7 +57,7 @@
     scan, also free, inside a shortcut viewer and coach. If open source
     matters most, use HotkeyClash. This page is about the rest.
   </p>
-  <p class="fine">Compared against HotkeyClash's own site on 2026-11-26.</p>
+  <p class="fine">Compared against HotkeyClash's README and release notes on GitHub, and its site, on 2026-11-29.</p>
 
   <h2>What HotkeyClash does well</h2>
   <p>
@@ -65,13 +65,16 @@
     free and GPL-2.0 licensed (the code is on
     <a href="https://github.com/wunderlandmedia/hotkeyclash">GitHub</a>). It
     needs macOS 14 or later, and runs on Apple silicon and Intel. It reads every
-    running app's menu bar with Accessibility, parses Karabiner-Elements and
-    skhd configs, and reads the macOS system shortcuts. Then it sorts what it
-    finds into definite conflicts (two global hotkeys on one key) and potential
-    conflicts (a global hotkey over an app's menu shortcut), and explains which
-    app wins. It's small and native, makes no network requests, keeps nothing
-    once you quit, and installs from a DMG or a Homebrew tap. Its site says
-    on purpose that it reports collisions and doesn't edit shortcuts.
+    running app's menu bar with Accessibility, and the settings of
+    Karabiner-Elements, skhd, Keyboard Maestro, BetterTouchTool, Hammerspoon
+    and Alfred, plus Obsidian's command hotkeys, the macOS system shortcuts and
+    macOS Services shortcuts. Then it sorts what it finds into definite and
+    potential conflicts, says which app most likely wins, and can watch a real
+    keypress to report which app caught it. It's small and native, says it has
+    no telemetry, cloud or accounts, and installs from a DMG or a Homebrew tap. Its site says
+    on purpose that it reports collisions and doesn't edit shortcuts. Its
+    README is ahead of its website, which still lists some of these readers as
+    planned.
   </p>
 
   <h2>What Keysi's free Shortcut Health does</h2>
@@ -86,13 +89,14 @@
     menus of every running app, plus the apps whose menus Keysi has already
     read for you. It reads the macOS system shortcuts, the App Shortcuts you set in
     System Settings, and global hotkeys from Raycast, Rectangle,
-    Karabiner-Elements, skhd and Hammerspoon. Each collision gets one line
+    Karabiner-Elements, skhd, Hammerspoon, Alfred, Keyboard Maestro and
+    BetterTouchTool, while those apps are running. Each collision gets one line
     saying who wins. You can press any key combination to see everything
     Keysi can see that claims it, hide a collision you've accepted, and copy
     the report as Markdown. It opens from the menu bar menu or the System
-    Shortcuts window. Hotkeys from apps it doesn't read yet, such as
-    Alfred, Keyboard Maestro or BetterTouchTool, won't show up. HotkeyClash
-    doesn't read those either (checked 2026-11-26).
+    Shortcuts window. Hotkeys from apps it doesn't read yet
+    won't show up, and neither do shortcuts you gave to macOS
+    Services.
   </p>
   <p>
     <strong>Keysi is closed source.</strong> If that matters to you, that is a
@@ -117,23 +121,38 @@
       which shortcuts you use, so with Pro the ones you use come first and the
       ones you never touch sink. It can also tell you when an app you
       open starts taking a key you use, with one line in
-      the menu bar menu and no notification.
+      the menu bar menu and no notification. HotkeyClash flags new conflicts
+      after a rescan for free, with an optional notification.
     </li>
     <li>
-      <strong>More hotkey apps read.</strong> Keysi also reads Raycast,
-      Rectangle and Hammerspoon. HotkeyClash's site lists Hammerspoon, Raycast,
-      Alfred, Keyboard Maestro and BetterTouchTool readers as planned (checked
-      2026-11-26).
+      <strong>Which hotkey apps are read.</strong> Both read Karabiner-Elements,
+      skhd, Hammerspoon, Alfred, Keyboard Maestro and BetterTouchTool. Keysi also reads
+      Rectangle and Raycast's main hotkey (not Raycast's per-command hotkeys,
+      which are in an encrypted database). HotkeyClash's README lists neither.
+      HotkeyClash reads Services shortcuts, which Keysi
+      doesn't. Keysi gets BetterTouchTool's global keyboard shortcuts by asking the
+      app, so macOS asks your permission first and BetterTouchTool has to allow
+      scripting; they appear in Shortcut Health and Your Global Hotkeys, not in
+      the shortcut overlay's warnings. Its release notes also say it finds synced Alfred settings and
+      Alfred's default ⌥Space. Keysi skips Alfred settings synced through
+      iCloud Drive, Dropbox or Documents, and may miss a main hotkey you have
+      never changed.
     </li>
     <li>
-      <strong>"Which app takes this key?"</strong> Keysi lets you press a combination
-      and see who claims it today. HotkeyClash's site lists a live test mode
-      as planned (checked 2026-11-26).
+      <strong>"Which app takes this key?"</strong> HotkeyClash's test watches a
+      real keypress and reports which app caught it. Keysi lists everyone it
+      can see claiming the combination you press, and says who should win, but
+      doesn't watch which app actually fired.
+    </li>
+    <li>
+      <strong>A list of your global hotkeys.</strong> Keysi's free Your Global
+      Hotkeys window shows every one it can read, grouped by app with keycaps,
+      searchable, with a mark on any key that two apps, or an app and macOS, claim.
     </li>
     <li>
       <strong>Everything else Keysi is.</strong> Shortcut Health is one window
       of a shortcut viewer: hold a modifier to see the app in front's
-      shortcuts, click a row to run it, and use thirty-five cheat sheets for
+      shortcuts, click a row to run it, and use forty-two cheat sheets for
       apps with no menu bar. Pro adds coaching and spaced-repetition practice.
       HotkeyClash does one job and keeps it small. Both are fair choices.
     </li>
@@ -151,37 +170,40 @@
         <tr><td>Requires</td><td>macOS 14 or later</td><td>macOS 14 or later</td></tr>
         <tr><td>Running apps' menus</td><td class="yes">Yes, plus apps Keysi has read before</td><td class="yes">Yes</td></tr>
         <tr><td>macOS system shortcuts</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-        <tr><td>Apps that aren't running</td><td class="yes">Yes, for apps Keysi has read before</td><td class="no">No, it scans running apps</td></tr>
-        <tr><td>Global hotkey apps read</td><td class="yes">Raycast, Rectangle, Karabiner-Elements, skhd, Hammerspoon</td><td class="yes">Karabiner-Elements, skhd; more planned</td></tr>
-        <tr><td>Says which app wins</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-        <tr><td>Press a key to see who claims it</td><td class="yes">Yes, free</td><td class="no">Planned, per its site</td></tr>
-        <tr><td>Hide a collision you've accepted</td><td class="yes">Yes, free</td><td class="no">Not stated on HotkeyClash's site (checked 2026-11-26)</td></tr>
-        <tr><td>Export the report</td><td class="yes">Copy as Markdown, free</td><td class="no">Not stated on HotkeyClash's site (checked 2026-11-26)</td></tr>
+        <tr><td>macOS Services shortcuts</td><td class="no">No</td><td class="yes">Yes</td></tr>
+        <tr><td>Menus of apps that aren't running</td><td class="yes">Yes, for apps Keysi has read before</td><td class="no">No, it scans running apps</td></tr>
+        <tr><td>Global hotkey apps read</td><td class="yes">Raycast (main hotkey), Rectangle, Karabiner-Elements, skhd, Hammerspoon, Alfred (settings not synced), Keyboard Maestro, BetterTouchTool (through its scripting)</td><td class="yes">Karabiner-Elements, skhd, Hammerspoon, Alfred, Keyboard Maestro, BetterTouchTool</td></tr>
+        <tr><td>Says which app wins</td><td class="yes">Yes</td><td class="yes">Yes, the likely winner</td></tr>
+        <tr><td>Press a key to check it</td><td class="yes">Yes, free: lists who claims it</td><td class="yes">Yes: reports which app caught it</td></tr>
+        <tr><td>Hide a collision you've accepted</td><td class="yes">Yes, free</td><td class="no">Not mentioned in its README or release notes (checked 2026-11-29)</td></tr>
+        <tr><td>Export the report</td><td class="yes">Copy as Markdown, free</td><td class="yes">Markdown, free</td></tr>
         <tr><td>Fix a collision</td><td class="yes">Yes, with Pro, for menu commands: sets a macOS App Shortcut, undoable</td><td class="no">No, by design</td></tr>
         <tr><td>Ranked by the shortcuts you use</td><td class="yes">Yes, with Pro</td><td class="no">Sorted by severity</td></tr>
-        <tr><td>Watch for new collisions</td><td class="yes">Yes, with Pro</td><td class="no">Optional scan on launch</td></tr>
-        <tr><td>Shortcut viewer, cheat sheets, coaching</td><td class="yes">Yes</td><td class="no">No, it only finds collisions</td></tr>
+        <tr><td>Watch for new collisions</td><td class="yes">Yes, with Pro</td><td class="yes">Yes: marks new ones on rescan, optional notification</td></tr>
+        <tr><td>Shortcut viewer, cheat sheets, coaching</td><td class="yes">Yes</td><td class="no">No, it focuses on collisions</td></tr>
         <tr><td>Install</td><td>Notarized download or Homebrew tap</td><td>DMG or Homebrew tap</td></tr>
       </tbody>
     </table>
   </div>
   <p class="compare-date">
-    Compared on 2026-11-26 against <a href="https://hotkeyclash.pages.dev/">HotkeyClash's site</a>
-    and its features and download pages. "Not stated" means the feature isn't
-    mentioned there either way, not that it's absent. Check HotkeyClash
-    directly rather than taking a competitor's word.
+    Compared on 2026-11-29 against HotkeyClash 0.9.5: its
+    <a href="https://github.com/wunderlandmedia/hotkeyclash">README and release notes</a>
+    and <a href="https://hotkeyclash.pages.dev/">its site</a>. "Not mentioned" means
+    the feature isn't described there either way, not that it's absent. Check
+    HotkeyClash directly rather than taking a competitor's word.
   </p>
 
   <h2>Pick HotkeyClash if</h2>
   <ul>
     <li><strong>You want open source.</strong> You can read the code and build it yourself. Keysi can't offer that.</li>
-    <li><strong>You only want a collision report</strong> from a small app that does nothing else.</li>
-    <li><strong>You'd rather change shortcuts yourself</strong>, in each app's own settings.</li>
+    <li><strong>You give shortcuts to macOS Services.</strong></li>
+    <li><strong>You want to see which app actually caught a keypress.</strong></li>
+    <li><strong>You only want a collision report</strong> from a small app, and you'd rather change shortcuts yourself.</li>
   </ul>
 
   <h2>Pick Keysi if</h2>
   <ul>
-    <li>You use Raycast, Rectangle or Hammerspoon and want their hotkeys in the scan.</li>
+    <li>You use Raycast or Rectangle and want their hotkeys in the scan.</li>
     <li>You want to fix a menu-shortcut collision after one confirmation, and undo it later.</li>
     <li>You'd also like a shortcut viewer and coach in the same app.</li>
   </ul>
@@ -204,6 +226,7 @@
     <li><a href="mac-keyboard-shortcut-not-working.html">Why doesn't my Mac keyboard shortcut work?</a></li>
     <li><a href="keyminder-vs-keysi.html">KeyMinder is free and open source: how it compares</a></li>
     <li><a href="keyclu-vs-keysi.html">KeyClu is free, so why pay for Keysi? (six-way table)</a></li>
+    <li><a href="keylume-vs-keysi.html">Keylume vs Keysi: an on-screen keyboard and cheat sheets, compared</a></li>
     <li><a href="security.html">Security: what Keysi does on your Mac</a></li>
   </ul>
 </section>

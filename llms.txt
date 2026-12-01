@@ -24,6 +24,8 @@ learning plans and progress.
 - [KeyClu comparison](https://keysi.io/keyclu-vs-keysi.html)
 - [KeyMinder comparison](https://keysi.io/keyminder-vs-keysi.html)
 - [HotkeyClash comparison](https://keysi.io/hotkeyclash-vs-keysi.html)
+- [Keylume comparison](https://keysi.io/keylume-vs-keysi.html)
+- [Screen share keyboard shortcuts on Mac (Zoom, Teams, Meet, Slack)](https://keysi.io/screen-share-shortcut-mac.html)
 - [Why doesn't my Mac keyboard shortcut work?](https://keysi.io/mac-keyboard-shortcut-not-working.html)
 - [Keyboard shortcut guides](https://keysi.io/shortcuts.html)
 - [macOS keyboard shortcuts guide](https://keysi.io/macos-keyboard-shortcuts.html)

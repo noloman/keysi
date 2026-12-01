@@ -51,7 +51,7 @@
 <section class="container-narrow doc">
   <div class="eyebrow">Privacy</div>
   <h1>What Keysi sends anywhere, and what it doesn't</h1>
-  <p class="updated">Last updated with the 1.0.27 release.</p>
+  <p class="updated">Last updated with the 1.0.43 release.</p>
 
   <h2>The short version</h2>
   <p>
@@ -59,10 +59,14 @@
     Mac, to show you its keyboard shortcuts. When you open Shortcut Health,
     it reads your other running apps' menus too, to find collisions. That
     information never leaves your Mac. To warn you when another app's global hotkey would
-    swallow one of those shortcuts, it also reads, without changing them,
-    the hotkey settings that Raycast and Rectangle save on your Mac and the
-    key bindings in your Karabiner-Elements, skhd and Hammerspoon config
-    files. That stays on your Mac too. Two network calls happen automatically, both described in
+    swallow one of those shortcuts, and to list your global hotkeys, it
+    also reads, without changing them, the hotkey settings that Raycast,
+    Rectangle, Alfred and Keyboard Maestro save on your Mac and the key
+    bindings in your Karabiner-Elements, skhd and Hammerspoon config
+    files. If BetterTouchTool is running when you open
+    Shortcut Health or Your Global Hotkeys, Keysi also asks it, with an
+    Apple event, for your global keyboard shortcuts; macOS asks your permission
+    first, and Keysi only reads the answer. That stays on your Mac too. Two network calls happen automatically, both described in
     full below, and nothing else does unless you turn it on yourself, or
     press Send on the feedback form.
     Crash diagnostics are off by default; if you turn them on in Settings,

@@ -42,7 +42,7 @@
   "url": "https://keysi.io/",
   "image": "https://keysi.io/assets/img/og.png",
   "description": "Hold a modifier and see every keyboard shortcut of the Mac app you are using \u2014 grouped by menu, rendered as real keycaps, and click any row to run it. Free with no time limit; Keysi Pro adds coaching that teaches you the shortcuts you keep missing.",
-  "softwareVersion": "1.0.42",
+  "softwareVersion": "1.0.43",
   "downloadUrl": "https://github.com/noloman/keysi/releases/latest/download/Keysi.dmg",
   "inLanguage": ["en", "es", "fr", "de", "it", "pt-BR", "ja", "ko", "zh-Hans"],
   "author": { "@type": "Person", "name": "Manuel Lorenzo" },
@@ -53,6 +53,15 @@
     "highPrice": "14.99",
     "offerCount": "2"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keysi",
+  "alternateName": ["Keysi for Mac", "keysi.io"],
+  "url": "https://keysi.io/"
 }
 </script>
 <link rel="stylesheet" href="assets/css/site.css">
@@ -160,7 +169,7 @@
   <ul class="pricing-list free-summary-list">
     <li><span class="tick">✓</span><span>Every app's shortcuts on a held ⌘, ⌥, ⌃ or ⇧</span></li>
     <li><span class="tick">✓</span><span>Search, favorites, hiding, click to run</span></li>
-    <li><span class="tick">✓</span><span>Thirty-five cheat sheets for Vim, tmux, Figma, Slack and more, plus your own</span></li>
+    <li><span class="tick">✓</span><span>Forty-two cheat sheets for Vim, tmux, Figma, Slack and more, plus your own</span></li>
     <li><span class="tick">✓</span><span>Your own remapped keys from VS Code, JetBrains, Xcode, Sublime Text, Zed, Final Cut Pro, Vim and Emacs</span></li>
     <li><span class="tick">✓</span><span>Warnings when macOS or another app takes a shortcut first</span></li>
     <li><span class="tick">✓</span><span>Markdown and PDF export, settings sync between your Macs</span></li>
@@ -291,8 +300,9 @@
       <div class="eyebrow">Conflict warnings<span class="tier tier-free">Free</span></div>
       <h3>Shortcuts macOS will swallow</h3>
       <p>
-        Keysi flags any app shortcut that macOS will grab first. Raycast's and
-        Rectangle's hotkeys count too while they're running, and so do Keysi's
+        Keysi flags any app shortcut that macOS will grab first. Raycast&rsquo;s
+        main hotkey and hotkeys from Rectangle, Alfred (unless its settings are synced), Keyboard Maestro, Karabiner-Elements, skhd
+        and Hammerspoon count too while they're running, and so do Keysi's
         own; the warning names the app that gets there first. None of this
         leaves your Mac.
       </p>
@@ -300,6 +310,12 @@
         <strong>System Shortcuts</strong>, in the menu bar, lists every
         combination macOS claims on your Mac, read from your own settings and
         grouped like System&nbsp;Settings.
+      </p>
+      <p>
+        <strong>Your Global Hotkeys</strong>, beside it, shows the global
+        keys Keysi can read: macOS's and your other apps', grouped by app with
+        keycaps, searchable, and marked where two apps, or an app and macOS,
+        claim the same one.
       </p>
       <figure class="shot">
         <picture>
@@ -355,8 +371,8 @@
         <h3>Goes further</h3>
         <ul>
           <li><strong>Beyond the menu bar</strong> <span class="tier tier-free">Free</span> your own remapped keymaps, sheets for Vim, tmux and Figma, and a warning when another app takes a shortcut first.</li>
-          <li><strong>Custom cheat sheets</strong> <span class="tier tier-free">Free</span> Figma, Slack, Notion, Obsidian, Excel, Word, Ghostty, Discord, Linear, Vim, tmux, Emacs, Helix, Zellij, VS Code, Photoshop, Zoom, Spotify, IntelliJ IDEA, fzf, k9s, lazygit, shell line editing, Blender, and in the browser Gmail, Google Docs, Google Sheets, Google Slides, Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro and Asana built in, plus an editor for your own. <a href="sheets.html">Browse them</a>.</li>
-          <li><strong>Reads the shortcuts you rebound</strong> <span class="tier tier-free">Free</span> in IntelliJ IDEA, Android Studio, VS Code, Cursor, Xcode, Sublime Text, Sublime Merge, Zed, Final Cut Pro or your own <code>.vimrc</code>, including two-step bindings such as ⌃K ⌃B and others those apps' menus can't show.</li>
+          <li><strong>Custom cheat sheets</strong> <span class="tier tier-free">Free</span> Figma, Slack, Notion, Obsidian, Excel, Word, Ghostty, Discord, Linear, Vim, tmux, Emacs, Helix, Zellij, VS Code, Photoshop, Zoom, Spotify, IntelliJ IDEA, fzf, k9s, lazygit, shell line editing, Blender, and in the browser Gmail, Google Docs, Google Sheets, Google Slides, Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro, Asana, Google Meet, Google Keep, Trello, Canva, Todoist, ClickUp and Airtable built in, plus an editor for your own. <a href="sheets.html">Browse them</a>.</li>
+          <li><strong>Reads the shortcuts you rebound</strong> <span class="tier tier-free">Free</span> in IntelliJ IDEA, Android Studio, VS Code, Cursor, Xcode, Sublime Text, Sublime Merge, Zed, Obsidian, Final Cut Pro or your own <code>.vimrc</code>, including two-step bindings such as ⌃K ⌃B and others those apps' menus can't show.</li>
           <li><strong>Import a sheet</strong> <span class="tier tier-free">Free</span> add a cheat sheet from a JSON file after Keysi shows what's in it. <a href="sheets.html">Community sheets</a> for lazygit, k9s and more; nothing installs from a link.</li>
           <li><strong>The same on every Mac</strong> <span class="tier tier-free">Free</span> Settings &#9656; Sync keeps your custom sheets, favorites and appearance in a folder you pick, such as iCloud Drive. Off until you turn it on.</li>
           <li><strong>Seventeen languages</strong> English, Spanish, French, German, Italian, Portuguese (BR), Japanese, Korean, Simplified and Traditional Chinese, Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Hindi.</li>
@@ -378,7 +394,7 @@
       <h3>The shortcuts a menu can't show</h3>
       <p>
         Keysi reads the keymap you rebound in VS Code, Cursor, JetBrains,
-        Sublime Text, Zed, Final Cut Pro and Xcode, and lists it as its own
+        Sublime Text, Zed, Obsidian, Final Cut Pro and Xcode, and lists it as its own
         group beside the menu rows.
       </p>
       <figure class="shot">
@@ -431,7 +447,7 @@
       </p>
       <p>
         Web apps too: open Gmail, Google Docs, Google Sheets, Google Slides,
-        Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro or Asana
+        Google Drive, Google Calendar, GitHub, YouTube, Confluence, Miro, Asana, Google Meet, Google Keep, Trello, Canva, Todoist, ClickUp or Airtable
         in Safari, Chrome, Arc, Edge or Brave, hold ⌘, and
         their shortcuts appear next to the browser's own.
       </p>
@@ -456,7 +472,7 @@
       <figure class="shot">
         <picture>
           <source srcset="assets/img/shot-progress@2x.webp" type="image/webp">
-          <img src="assets/img/shot-progress@2x.png" alt="Keysi's Your Keysi window: 17 shortcuts learned, a 9 day streak, a bar showing 2 of 5 new shortcuts this week, a year of activity, a keyboard heat map, and Xcode, Figma, Slack and Finder ranked by shortcuts learned" loading="lazy" width="1520" height="2200">
+          <img src="assets/img/shot-progress@2x.png" alt="Keysi's Your Keysi window: 17 shortcuts learned, a 9 day streak, a goal ring showing 2 of 5 new shortcuts this week, a year of activity, a keyboard heat map, and Xcode, Figma, Slack and Finder ranked by shortcuts learned" loading="lazy" width="1520" height="2360">
         </picture>
         <figcaption>Your Keysi, with sample numbers for the screenshot.</figcaption>
       </figure>

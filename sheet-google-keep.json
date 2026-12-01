@@ -1,0 +1,533 @@
+{
+  "id": "google-keep",
+  "name": {
+    "en": "Google Keep",
+    "es": "Google Keep",
+    "fr": "Google Keep",
+    "de": "Google Keep",
+    "it": "Google Keep",
+    "pt-BR": "Google Keep",
+    "ja": "Google Keep",
+    "zh-Hans": "Google Keep",
+    "ko": "Google Keep",
+    "nl": "Google Keep",
+    "sv": "Google Keep",
+    "da": "Google Keep",
+    "nb": "Google Keep",
+    "fi": "Google Keep",
+    "pl": "Google Keep",
+    "hi": "Google Keep",
+    "zh-Hant": "Google Keep"
+  },
+  "match": {
+    "bundleIDs": [],
+    "processNames": [],
+    "hosts": [
+      "keep.google.com"
+    ]
+  },
+  "mode": "augment",
+  "priority": 0,
+  "groups": [
+    {
+      "title": {
+        "en": "Notes",
+        "es": "Notas",
+        "fr": "Notes",
+        "de": "Notizen",
+        "it": "Note",
+        "pt-BR": "Notas",
+        "ja": "ノート",
+        "zh-Hans": "笔记",
+        "ko": "노트",
+        "nl": "Notities",
+        "sv": "Anteckningar",
+        "da": "Noter",
+        "nb": "Notater",
+        "fi": "Muistiinpanot",
+        "pl": "Notatki",
+        "hi": "नोट्स",
+        "zh-Hant": "筆記"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "New note",
+            "es": "Nueva nota",
+            "fr": "Nouvelle note",
+            "de": "Neue Notiz",
+            "it": "Nuova nota",
+            "pt-BR": "Nova nota",
+            "ja": "新規ノート",
+            "zh-Hans": "新建笔记",
+            "ko": "새로운 노트",
+            "nl": "Nieuwe notitie",
+            "sv": "Ny anteckning",
+            "da": "Ny note",
+            "nb": "Nytt notat",
+            "fi": "Uusi muistiinpano",
+            "pl": "Nowa notatka",
+            "hi": "नया नोट",
+            "zh-Hant": "新增筆記"
+          },
+          "keys": "c",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "New list",
+            "es": "Nueva lista",
+            "fr": "Nouvelle liste",
+            "de": "Neue Liste",
+            "it": "Nuova lista",
+            "pt-BR": "Nova lista",
+            "ja": "新しいリスト",
+            "zh-Hans": "新建清单",
+            "ko": "새 목록",
+            "nl": "Nieuwe lijst",
+            "sv": "Ny lista",
+            "da": "Ny liste",
+            "nb": "Ny liste",
+            "fi": "Uusi lista",
+            "pl": "Nowa lista",
+            "hi": "नई सूची",
+            "zh-Hant": "新增清單"
+          },
+          "keys": "l",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Search",
+            "es": "Buscar",
+            "fr": "Rechercher",
+            "de": "Suchen",
+            "it": "Cerca",
+            "pt-BR": "Buscar",
+            "ja": "検索",
+            "zh-Hans": "搜索",
+            "ko": "검색",
+            "nl": "Zoeken",
+            "sv": "Sök",
+            "da": "Søg",
+            "nb": "Søk",
+            "fi": "Hae",
+            "pl": "Szukaj",
+            "hi": "खोजें",
+            "zh-Hant": "搜尋"
+          },
+          "keys": "/",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Select all notes",
+            "es": "Seleccionar todas las notas",
+            "fr": "Sélectionner toutes les notes",
+            "de": "Alle Notizen auswählen",
+            "it": "Seleziona tutte le note",
+            "pt-BR": "Selecionar todas as notas",
+            "ja": "すべてのメモを選択",
+            "zh-Hans": "选择所有笔记",
+            "ko": "모든 메모 선택",
+            "nl": "Alle notities selecteren",
+            "sv": "Markera alla anteckningar",
+            "da": "Vælg alle noter",
+            "nb": "Velg alle notater",
+            "fi": "Valitse kaikki muistiinpanot",
+            "pl": "Zaznacz wszystkie notatki",
+            "hi": "सभी नोट चुनें",
+            "zh-Hant": "選取所有筆記"
+          },
+          "keys": "cmd+a"
+        },
+        {
+          "title": {
+            "en": "Show all keyboard shortcuts",
+            "es": "Mostrar todos los atajos de teclado",
+            "fr": "Afficher tous les raccourcis clavier",
+            "de": "Alle Tastenkürzel anzeigen",
+            "it": "Mostra tutte le scorciatoie",
+            "pt-BR": "Mostrar todos os atalhos de teclado",
+            "ja": "すべてのキーボードショートカットを表示",
+            "zh-Hans": "显示所有键盘快捷键",
+            "ko": "모든 키보드 단축키 표시",
+            "nl": "Alle sneltoetsen tonen",
+            "sv": "Visa alla kortkommandon",
+            "da": "Vis alle genvejstaster",
+            "nb": "Vis alle hurtigtaster",
+            "fi": "Näytä kaikki pikanäppäimet",
+            "pl": "Pokaż wszystkie skróty klawiszowe",
+            "hi": "सभी कीबोर्ड शॉर्टकट दिखाएँ",
+            "zh-Hant": "顯示所有鍵盤快速鍵"
+          },
+          "keys": "?",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Select the note",
+            "es": "Seleccionar la nota",
+            "fr": "Sélectionner la note",
+            "de": "Notiz auswählen",
+            "it": "Seleziona la nota",
+            "pt-BR": "Selecionar a nota",
+            "ja": "メモを選択",
+            "zh-Hans": "选择笔记",
+            "ko": "메모 선택",
+            "nl": "Notitie selecteren",
+            "sv": "Markera anteckningen",
+            "da": "Vælg noten",
+            "nb": "Velg notatet",
+            "fi": "Valitse muistiinpano",
+            "pl": "Zaznacz notatkę",
+            "hi": "नोट चुनें",
+            "zh-Hant": "選取筆記"
+          },
+          "keys": "x",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Open the note",
+            "es": "Abrir la nota",
+            "fr": "Ouvrir la note",
+            "de": "Notiz öffnen",
+            "it": "Apri la nota",
+            "pt-BR": "Abrir a nota",
+            "ja": "メモを開く",
+            "zh-Hans": "打开笔记",
+            "ko": "메모 열기",
+            "nl": "Notitie openen",
+            "sv": "Öppna anteckningen",
+            "da": "Åbn noten",
+            "nb": "Åpne notatet",
+            "fi": "Avaa muistiinpano",
+            "pl": "Otwórz notatkę",
+            "hi": "नोट खोलें",
+            "zh-Hant": "開啟筆記"
+          },
+          "keys": "return"
+        },
+        {
+          "title": {
+            "en": "Archive",
+            "es": "Archivar",
+            "fr": "Archiver",
+            "de": "Archivieren",
+            "it": "Archivia",
+            "pt-BR": "Arquivar",
+            "ja": "アーカイブ",
+            "zh-Hans": "归档",
+            "ko": "보관처리",
+            "nl": "Archiveren",
+            "sv": "Arkivera",
+            "da": "Arkivér",
+            "nb": "Arkiver",
+            "fi": "Arkistoi",
+            "pl": "Archiwizuj",
+            "hi": "संग्रहित करें",
+            "zh-Hant": "封存"
+          },
+          "keys": "e",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Delete",
+            "es": "Eliminar",
+            "fr": "Supprimer",
+            "de": "Löschen",
+            "it": "Elimina",
+            "pt-BR": "Excluir",
+            "ja": "削除",
+            "zh-Hans": "删除",
+            "ko": "삭제",
+            "nl": "Verwijderen",
+            "sv": "Ta bort",
+            "da": "Slet",
+            "nb": "Slett",
+            "fi": "Poista",
+            "pl": "Usuń",
+            "hi": "हटाएँ",
+            "zh-Hant": "刪除"
+          },
+          "keys": "#",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Pin or unpin",
+            "es": "Fijar o desfijar",
+            "fr": "Épingler ou désépingler",
+            "de": "Anheften oder lösen",
+            "it": "Fissa o rimuovi",
+            "pt-BR": "Fixar ou desafixar",
+            "ja": "ピン留め/解除",
+            "zh-Hans": "固定或取消固定",
+            "ko": "고정/해제",
+            "nl": "Vastzetten of losmaken",
+            "sv": "Fäst eller lossa",
+            "da": "Fastgør eller frigør",
+            "nb": "Fest eller løsne",
+            "fi": "Kiinnitä tai poista kiinnitys",
+            "pl": "Przypnij lub odepnij",
+            "hi": "पिन या अनपिन करें",
+            "zh-Hant": "釘選或取消釘選"
+          },
+          "keys": "f",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Switch between grid and list",
+            "es": "Cambiar entre cuadrícula y lista",
+            "fr": "Basculer entre grille et liste",
+            "de": "Zwischen Raster und Liste wechseln",
+            "it": "Passa da griglia a elenco",
+            "pt-BR": "Alternar entre grade e lista",
+            "ja": "グリッドとリストを切り替え",
+            "zh-Hans": "在网格和列表之间切换",
+            "ko": "그리드와 목록 간 전환",
+            "nl": "Wisselen tussen raster en lijst",
+            "sv": "Växla mellan rutnät och lista",
+            "da": "Skift mellem gitter og liste",
+            "nb": "Bytt mellom rutenett og liste",
+            "fi": "Vaihda ruudukon ja luettelon välillä",
+            "pl": "Przełącz między siatką a listą",
+            "hi": "ग्रिड और सूची के बीच स्विच करें",
+            "zh-Hant": "切換格狀與清單"
+          },
+          "keys": "cmd+g"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Moving around",
+        "es": "Moverse",
+        "fr": "Se déplacer",
+        "de": "Navigieren",
+        "it": "Spostarsi",
+        "pt-BR": "Navegar",
+        "ja": "移動",
+        "zh-Hans": "导航",
+        "ko": "이동",
+        "nl": "Navigeren",
+        "sv": "Navigera",
+        "da": "Navigér",
+        "nb": "Naviger",
+        "fi": "Liikkuminen",
+        "pl": "Poruszanie się",
+        "hi": "नेविगेशन",
+        "zh-Hant": "導覽"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Next / previous note",
+            "es": "Nota siguiente / anterior",
+            "fr": "Note suivante / précédente",
+            "de": "Nächste / vorherige Notiz",
+            "it": "Nota successiva / precedente",
+            "pt-BR": "Nota seguinte / anterior",
+            "ja": "次/前のメモ",
+            "zh-Hans": "下一条/上一条笔记",
+            "ko": "다음/이전 메모",
+            "nl": "Volgende / vorige notitie",
+            "sv": "Nästa / föregående anteckning",
+            "da": "Næste / forrige note",
+            "nb": "Neste / forrige notat",
+            "fi": "Seuraava / edellinen muistiinpano",
+            "pl": "Następna / poprzednia notatka",
+            "hi": "अगला / पिछला नोट",
+            "zh-Hant": "下一則/上一則筆記"
+          },
+          "keys": "j / k",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Move the note forward / back",
+            "es": "Mover la nota adelante / atrás",
+            "fr": "Déplacer la note vers l'avant / l'arrière",
+            "de": "Notiz nach vorn / hinten verschieben",
+            "it": "Sposta la nota avanti / indietro",
+            "pt-BR": "Mover a nota para frente / trás",
+            "ja": "メモを前/後ろへ移動",
+            "zh-Hans": "将笔记前移/后移",
+            "ko": "메모를 앞/뒤로 이동",
+            "nl": "Notitie vooruit / achteruit verplaatsen",
+            "sv": "Flytta anteckningen framåt / bakåt",
+            "da": "Flyt noten frem / tilbage",
+            "nb": "Flytt notatet fremover / bakover",
+            "fi": "Siirrä muistiinpanoa eteen / taakse",
+            "pl": "Przesuń notatkę do przodu / do tyłu",
+            "hi": "नोट को आगे / पीछे ले जाएँ",
+            "zh-Hant": "將筆記前移/後移"
+          },
+          "keys": "⇧J / ⇧K",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Next / previous list item",
+            "es": "Elemento siguiente / anterior de la lista",
+            "fr": "Élément de liste suivant / précédent",
+            "de": "Nächster / vorheriger Listeneintrag",
+            "it": "Voce successiva / precedente dell'elenco",
+            "pt-BR": "Item seguinte / anterior da lista",
+            "ja": "次/前のリスト項目",
+            "zh-Hans": "下一个/上一个清单项",
+            "ko": "다음/이전 목록 항목",
+            "nl": "Volgend / vorig lijstitem",
+            "sv": "Nästa / föregående listpost",
+            "da": "Næste / forrige listepunkt",
+            "nb": "Neste / forrige listepunkt",
+            "fi": "Seuraava / edellinen listan kohta",
+            "pl": "Następny / poprzedni element listy",
+            "hi": "अगला / पिछला सूची आइटम",
+            "zh-Hant": "下一個/上一個清單項目"
+          },
+          "keys": "n / p",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Move the list item down / up",
+            "es": "Mover el elemento de la lista abajo / arriba",
+            "fr": "Déplacer l'élément de liste vers le bas / le haut",
+            "de": "Listeneintrag nach unten / oben verschieben",
+            "it": "Sposta la voce dell'elenco in giù / su",
+            "pt-BR": "Mover o item da lista para baixo / cima",
+            "ja": "リスト項目を下/上へ移動",
+            "zh-Hans": "将清单项下移/上移",
+            "ko": "목록 항목을 아래/위로 이동",
+            "nl": "Lijstitem omlaag / omhoog verplaatsen",
+            "sv": "Flytta listposten ned / upp",
+            "da": "Flyt listepunktet ned / op",
+            "nb": "Flytt listepunktet ned / opp",
+            "fi": "Siirrä listan kohtaa alas / ylös",
+            "pl": "Przesuń element listy w dół / w górę",
+            "hi": "सूची आइटम को नीचे / ऊपर ले जाएँ",
+            "zh-Hant": "將清單項目下移/上移"
+          },
+          "keys": "⇧N / ⇧P",
+          "raw": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Editing",
+        "es": "Edición",
+        "fr": "Édition",
+        "de": "Bearbeiten",
+        "it": "Modifica",
+        "pt-BR": "Edição",
+        "ja": "編集",
+        "zh-Hans": "编辑",
+        "ko": "편집",
+        "nl": "Bewerken",
+        "sv": "Redigering",
+        "da": "Redigering",
+        "nb": "Redigering",
+        "fi": "Muokkaus",
+        "pl": "Edycja",
+        "hi": "संपादन",
+        "zh-Hant": "編輯"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Finish editing",
+            "es": "Terminar de editar",
+            "fr": "Terminer la modification",
+            "de": "Bearbeitung beenden",
+            "it": "Termina la modifica",
+            "pt-BR": "Terminar a edição",
+            "ja": "編集を終了",
+            "zh-Hans": "完成编辑",
+            "ko": "편집 마치기",
+            "nl": "Bewerken afronden",
+            "sv": "Avsluta redigeringen",
+            "da": "Afslut redigering",
+            "nb": "Avslutt redigeringen",
+            "fi": "Lopeta muokkaus",
+            "pl": "Zakończ edycję",
+            "hi": "संपादन पूरा करें",
+            "zh-Hant": "完成編輯"
+          },
+          "keys": "escape"
+        },
+        {
+          "title": {
+            "en": "Finish editing and save",
+            "es": "Terminar de editar y guardar",
+            "fr": "Terminer la modification et enregistrer",
+            "de": "Bearbeitung beenden und speichern",
+            "it": "Termina la modifica e salva",
+            "pt-BR": "Terminar a edição e salvar",
+            "ja": "編集を終了して保存",
+            "zh-Hans": "完成编辑并保存",
+            "ko": "편집을 마치고 저장",
+            "nl": "Bewerken afronden en opslaan",
+            "sv": "Avsluta redigeringen och spara",
+            "da": "Afslut redigering og gem",
+            "nb": "Avslutt redigeringen og lagre",
+            "fi": "Lopeta muokkaus ja tallenna",
+            "pl": "Zakończ edycję i zapisz",
+            "hi": "संपादन पूरा करके सहेजें",
+            "zh-Hant": "完成編輯並儲存"
+          },
+          "keys": "cmd+return"
+        },
+        {
+          "title": {
+            "en": "Toggle checkboxes",
+            "es": "Alternar casillas de verificación",
+            "fr": "Basculer les cases à cocher",
+            "de": "Kontrollkästchen umschalten",
+            "it": "Attiva o disattiva le caselle",
+            "pt-BR": "Alternar caixas de seleção",
+            "ja": "チェックボックスの切り替え",
+            "zh-Hans": "切换复选框",
+            "ko": "체크박스 전환",
+            "nl": "Selectievakjes in- of uitschakelen",
+            "sv": "Växla kryssrutor",
+            "da": "Skift afkrydsningsfelter",
+            "nb": "Slå av/på avkrysningsbokser",
+            "fi": "Vaihda valintaruudut",
+            "pl": "Przełącz pola wyboru",
+            "hi": "चेकबॉक्स टॉगल करें",
+            "zh-Hant": "切換核取方塊"
+          },
+          "keys": "shift+cmd+8"
+        },
+        {
+          "title": {
+            "en": "Indent / outdent list item",
+            "es": "Aumentar / reducir sangría del elemento",
+            "fr": "Augmenter / réduire le retrait de l'élément",
+            "de": "Listeneintrag ein- / ausrücken",
+            "it": "Aumenta / riduci il rientro della voce",
+            "pt-BR": "Aumentar / diminuir o recuo do item",
+            "ja": "リスト項目のインデントを増減",
+            "zh-Hans": "增加/减少清单项缩进",
+            "ko": "목록 항목 들여쓰기/내어쓰기",
+            "nl": "Lijstitem inspringen / uitspringen",
+            "sv": "Öka / minska indrag för listposten",
+            "da": "Ryk listepunktet ind / ud",
+            "nb": "Rykk listepunktet inn / ut",
+            "fi": "Sisennä / vähennä listan kohdan sisennystä",
+            "pl": "Zwiększ / zmniejsz wcięcie elementu",
+            "hi": "सूची आइटम का इंडेंट बढ़ाएँ / घटाएँ",
+            "zh-Hant": "增加/減少清單項目縮排"
+          },
+          "keys": "⌘] / ⌘[",
+          "raw": true
+        }
+      ]
+    }
+  ]
+}

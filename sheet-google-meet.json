@@ -1,0 +1,412 @@
+{
+  "id": "google-meet",
+  "name": {
+    "en": "Google Meet",
+    "es": "Google Meet",
+    "fr": "Google Meet",
+    "de": "Google Meet",
+    "it": "Google Meet",
+    "pt-BR": "Google Meet",
+    "ja": "Google Meet",
+    "zh-Hans": "Google Meet",
+    "ko": "Google Meet",
+    "nl": "Google Meet",
+    "sv": "Google Meet",
+    "da": "Google Meet",
+    "nb": "Google Meet",
+    "fi": "Google Meet",
+    "pl": "Google Meet",
+    "hi": "Google Meet",
+    "zh-Hant": "Google Meet"
+  },
+  "match": {
+    "bundleIDs": [],
+    "processNames": [],
+    "hosts": [
+      "meet.google.com"
+    ]
+  },
+  "mode": "augment",
+  "priority": 0,
+  "groups": [
+    {
+      "title": {
+        "en": "In a meeting",
+        "es": "En una reunión",
+        "fr": "En réunion",
+        "de": "In einer Besprechung",
+        "it": "In una riunione",
+        "pt-BR": "Em uma reunião",
+        "ja": "ミーティング中",
+        "zh-Hans": "会议中",
+        "ko": "회의 중",
+        "nl": "In een vergadering",
+        "sv": "I ett möte",
+        "da": "I et møde",
+        "nb": "I et møte",
+        "fi": "Kokouksessa",
+        "pl": "Na spotkaniu",
+        "hi": "मीटिंग में",
+        "zh-Hant": "會議中"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Mute or unmute your microphone",
+            "es": "Silenciar o activar el micrófono",
+            "fr": "Couper ou activer le micro",
+            "de": "Mikrofon stumm- oder einschalten",
+            "it": "Disattiva o attiva il microfono",
+            "pt-BR": "Silenciar ou ativar o microfone",
+            "ja": "マイクのミュート/ミュート解除",
+            "zh-Hans": "静音或取消静音",
+            "ko": "마이크 음소거 또는 해제",
+            "nl": "Microfoon dempen of dempen opheffen",
+            "sv": "Stäng av eller slå på mikrofonen",
+            "da": "Slå mikrofonen fra eller til",
+            "nb": "Slå av eller på mikrofonen",
+            "fi": "Mykistä tai poista mikrofonin mykistys",
+            "pl": "Wycisz lub włącz mikrofon",
+            "hi": "माइक्रोफ़ोन म्यूट या अनम्यूट करें",
+            "zh-Hant": "將麥克風靜音或取消靜音"
+          },
+          "keys": "cmd+d"
+        },
+        {
+          "title": {
+            "en": "Start or stop video",
+            "es": "Iniciar o detener vídeo",
+            "fr": "Démarrer ou arrêter la vidéo",
+            "de": "Video starten oder beenden",
+            "it": "Avvia o interrompi il video",
+            "pt-BR": "Iniciar ou parar vídeo",
+            "ja": "ビデオの開始/停止",
+            "zh-Hans": "开启或停止视频",
+            "ko": "비디오 시작 또는 중지",
+            "nl": "Video starten of stoppen",
+            "sv": "Starta eller stoppa video",
+            "da": "Start eller stop video",
+            "nb": "Start eller stopp video",
+            "fi": "Aloita tai lopeta video",
+            "pl": "Włącz lub wyłącz wideo",
+            "hi": "वीडियो शुरू या बंद करें",
+            "zh-Hant": "開始或停止視訊"
+          },
+          "keys": "cmd+e"
+        },
+        {
+          "title": {
+            "en": "Start presenting",
+            "es": "Iniciar presentación",
+            "fr": "Lancer la présentation",
+            "de": "Präsentation starten",
+            "it": "Avvia la presentazione",
+            "pt-BR": "Iniciar apresentação",
+            "ja": "プレゼンテーションを開始",
+            "zh-Hans": "开始演示",
+            "ko": "프레젠테이션 시작",
+            "nl": "Presentatie starten",
+            "sv": "Starta presentationen",
+            "da": "Start præsentationen",
+            "nb": "Start presentasjonen",
+            "fi": "Aloita esitys",
+            "pl": "Rozpocznij prezentację",
+            "hi": "प्रस्तुति शुरू करें",
+            "zh-Hant": "開始播放簡報"
+          },
+          "keys": "ctrl+cmd+t"
+        },
+        {
+          "title": {
+            "en": "Show or hide chat",
+            "es": "Mostrar u ocultar chat",
+            "fr": "Afficher ou masquer le chat",
+            "de": "Chat ein- oder ausblenden",
+            "it": "Mostra o nascondi chat",
+            "pt-BR": "Mostrar ou ocultar chat",
+            "ja": "チャットの表示/非表示",
+            "zh-Hans": "显示或隐藏聊天",
+            "ko": "채팅 표시 또는 숨기기",
+            "nl": "Chat tonen of verbergen",
+            "sv": "Visa eller dölj chatt",
+            "da": "Vis eller skjul chat",
+            "nb": "Vis eller skjul chat",
+            "fi": "Näytä tai piilota chat",
+            "pl": "Pokaż lub ukryj czat",
+            "hi": "चैट दिखाएं या छिपाएं",
+            "zh-Hant": "顯示或隱藏聊天"
+          },
+          "keys": "ctrl+cmd+c"
+        },
+        {
+          "title": {
+            "en": "Show or hide participants",
+            "es": "Mostrar u ocultar participantes",
+            "fr": "Afficher ou masquer les participants",
+            "de": "Teilnehmer ein- oder ausblenden",
+            "it": "Mostra o nascondi partecipanti",
+            "pt-BR": "Mostrar ou ocultar participantes",
+            "ja": "参加者の表示/非表示",
+            "zh-Hans": "显示或隐藏参会者",
+            "ko": "참가자 표시 또는 숨기기",
+            "nl": "Deelnemers tonen of verbergen",
+            "sv": "Visa eller dölj deltagare",
+            "da": "Vis eller skjul deltagere",
+            "nb": "Vis eller skjul deltakere",
+            "fi": "Näytä tai piilota osallistujat",
+            "pl": "Pokaż lub ukryj uczestników",
+            "hi": "प्रतिभागी दिखाएं या छिपाएं",
+            "zh-Hant": "顯示或隱藏參加者"
+          },
+          "keys": "ctrl+cmd+p"
+        },
+        {
+          "title": {
+            "en": "Raise or lower hand",
+            "es": "Levantar o bajar la mano",
+            "fr": "Lever ou baisser la main",
+            "de": "Hand heben oder senken",
+            "it": "Alza o abbassa la mano",
+            "pt-BR": "Levantar ou baixar a mão",
+            "ja": "挙手/手を下げる",
+            "zh-Hans": "举手或放下",
+            "ko": "손 들기 또는 내리기",
+            "nl": "Hand opsteken of laten zakken",
+            "sv": "Räck upp eller sänk handen",
+            "da": "Ræk eller sænk hånden",
+            "nb": "Rekk opp eller senk hånden",
+            "fi": "Nosta tai laske käsi",
+            "pl": "Podnieś lub opuść rękę",
+            "hi": "हाथ उठाएं या नीचे करें",
+            "zh-Hant": "舉手或放下"
+          },
+          "keys": "ctrl+cmd+h"
+        },
+        {
+          "title": {
+            "en": "Captions on or off",
+            "es": "Activar o desactivar los subtítulos",
+            "fr": "Activer ou désactiver les sous-titres",
+            "de": "Untertitel ein- oder ausschalten",
+            "it": "Attiva o disattiva i sottotitoli",
+            "pt-BR": "Ativar ou desativar as legendas",
+            "ja": "字幕のオン / オフ",
+            "zh-Hans": "开启或关闭字幕",
+            "ko": "자막 켜기/끄기",
+            "nl": "Ondertiteling aan of uit",
+            "sv": "Undertexter på eller av",
+            "da": "Undertekster til eller fra",
+            "nb": "Teksting av eller på",
+            "fi": "Tekstitys päälle tai pois",
+            "pl": "Włącz lub wyłącz napisy",
+            "hi": "कैप्शन चालू या बंद करें",
+            "zh-Hant": "開啟或關閉字幕"
+          },
+          "keys": "c",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Open picture-in-picture",
+            "es": "Abrir imagen en imagen",
+            "fr": "Ouvrir l'image dans l'image",
+            "de": "Bild-in-Bild öffnen",
+            "it": "Apri Picture-in-Picture",
+            "pt-BR": "Abrir imagem em imagem",
+            "ja": "ピクチャ・イン・ピクチャを開く",
+            "zh-Hans": "打开画中画",
+            "ko": "화면 속 화면 열기",
+            "nl": "Beeld-in-beeld openen",
+            "sv": "Öppna bild-i-bild",
+            "da": "Åbn billede-i-billede",
+            "nb": "Åpne bilde-i-bilde",
+            "fi": "Avaa kuva kuvassa",
+            "pl": "Otwórz obraz w obrazie",
+            "hi": "पिक्चर-इन-पिक्चर खोलें",
+            "zh-Hant": "開啟子母畫面"
+          },
+          "keys": "shift+m"
+        },
+        {
+          "title": {
+            "en": "Minimize or expand your video",
+            "es": "Minimizar o ampliar tu vídeo",
+            "fr": "Réduire ou agrandir votre vidéo",
+            "de": "Dein Video verkleinern oder vergrößern",
+            "it": "Riduci o espandi il tuo video",
+            "pt-BR": "Minimizar ou expandir seu vídeo",
+            "ja": "自分のビデオを最小化/拡大",
+            "zh-Hans": "最小化或展开你的视频",
+            "ko": "내 비디오 최소화/확대",
+            "nl": "Je video verkleinen of vergroten",
+            "sv": "Minimera eller expandera din video",
+            "da": "Minimer eller udvid din video",
+            "nb": "Minimer eller utvid videoen din",
+            "fi": "Pienennä tai laajenna omaa videotasi",
+            "pl": "Zminimalizuj lub rozwiń swoje wideo",
+            "hi": "अपना वीडियो छोटा या बड़ा करें",
+            "zh-Hant": "縮小或展開你的視訊"
+          },
+          "keys": "ctrl+cmd+m"
+        },
+        {
+          "title": {
+            "en": "Show more participant tiles",
+            "es": "Mostrar más mosaicos de participantes",
+            "fr": "Afficher plus de vignettes de participants",
+            "de": "Mehr Teilnehmerkacheln anzeigen",
+            "it": "Mostra più riquadri dei partecipanti",
+            "pt-BR": "Mostrar mais blocos de participantes",
+            "ja": "参加者のタイルを増やす",
+            "zh-Hans": "增加参会者画面数量",
+            "ko": "참가자 타일 더 많이 표시",
+            "nl": "Meer deelnemerstegels tonen",
+            "sv": "Visa fler deltagarrutor",
+            "da": "Vis flere deltagerfliser",
+            "nb": "Vis flere deltakerfliser",
+            "fi": "Näytä enemmän osallistujaruutuja",
+            "pl": "Pokaż więcej kafelków uczestników",
+            "hi": "अधिक प्रतिभागी टाइल दिखाएँ",
+            "zh-Hant": "增加與會者畫面數量"
+          },
+          "keys": "ctrl+cmd+k"
+        },
+        {
+          "title": {
+            "en": "Show fewer participant tiles",
+            "es": "Mostrar menos mosaicos de participantes",
+            "fr": "Afficher moins de vignettes de participants",
+            "de": "Weniger Teilnehmerkacheln anzeigen",
+            "it": "Mostra meno riquadri dei partecipanti",
+            "pt-BR": "Mostrar menos blocos de participantes",
+            "ja": "参加者のタイルを減らす",
+            "zh-Hans": "减少参会者画面数量",
+            "ko": "참가자 타일 더 적게 표시",
+            "nl": "Minder deelnemerstegels tonen",
+            "sv": "Visa färre deltagarrutor",
+            "da": "Vis færre deltagerfliser",
+            "nb": "Vis færre deltakerfliser",
+            "fi": "Näytä vähemmän osallistujaruutuja",
+            "pl": "Pokaż mniej kafelków uczestników",
+            "hi": "कम प्रतिभागी टाइल दिखाएँ",
+            "zh-Hant": "減少與會者畫面數量"
+          },
+          "keys": "ctrl+cmd+j"
+        },
+        {
+          "title": {
+            "en": "Push to talk (turn on in settings)",
+            "es": "Pulsar para hablar (actívalo en los ajustes)",
+            "fr": "Appuyer pour parler (à activer dans les réglages)",
+            "de": "Push-to-Talk (in den Einstellungen aktivieren)",
+            "it": "Premi per parlare (attivalo nelle impostazioni)",
+            "pt-BR": "Pressionar para falar (ative nas configurações)",
+            "ja": "プッシュ・トゥ・トーク(設定でオンにする)",
+            "zh-Hans": "按住说话(需在设置中开启)",
+            "ko": "누르고 말하기(설정에서 켜기)",
+            "nl": "Push-to-talk (zet aan in de instellingen)",
+            "sv": "Tryck för att prata (slå på i inställningarna)",
+            "da": "Tryk for at tale (slå til i indstillingerne)",
+            "nb": "Trykk for å snakke (slå på i innstillingene)",
+            "fi": "Paina puhuaksesi (ota käyttöön asetuksissa)",
+            "pl": "Naciśnij, aby mówić (włącz w ustawieniach)",
+            "hi": "बोलने के लिए दबाएँ (सेटिंग में चालू करें)",
+            "zh-Hant": "按住說話(需在設定中開啟)"
+          },
+          "keys": "Hold Space",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Show all keyboard shortcuts",
+            "es": "Mostrar todos los atajos de teclado",
+            "fr": "Afficher tous les raccourcis clavier",
+            "de": "Alle Tastenkürzel anzeigen",
+            "it": "Mostra tutte le scorciatoie",
+            "pt-BR": "Mostrar todos os atalhos de teclado",
+            "ja": "すべてのキーボードショートカットを表示",
+            "zh-Hans": "显示所有键盘快捷键",
+            "ko": "모든 키보드 단축키 표시",
+            "nl": "Alle sneltoetsen tonen",
+            "sv": "Visa alla kortkommandon",
+            "da": "Vis alle genvejstaster",
+            "nb": "Vis alle hurtigtaster",
+            "fi": "Näytä kaikki pikanäppäimet",
+            "pl": "Pokaż wszystkie skróty klawiszowe",
+            "hi": "सभी कीबोर्ड शॉर्टकट दिखाएँ",
+            "zh-Hant": "顯示所有鍵盤快速鍵"
+          },
+          "keys": "?",
+          "raw": true
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "With a screen reader",
+        "es": "Con un lector de pantalla",
+        "fr": "Avec un lecteur d'écran",
+        "de": "Mit einem Screenreader",
+        "it": "Con uno screen reader",
+        "pt-BR": "Com um leitor de tela",
+        "ja": "スクリーンリーダー使用時",
+        "zh-Hans": "使用屏幕阅读器时",
+        "ko": "화면 낭독기 사용 시",
+        "nl": "Met een schermlezer",
+        "sv": "Med skärmläsare",
+        "da": "Med skærmlæser",
+        "nb": "Med skjermleser",
+        "fi": "Näytönlukijalla",
+        "pl": "Z czytnikiem ekranu",
+        "hi": "स्क्रीन रीडर के साथ",
+        "zh-Hant": "使用螢幕閱讀器時"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Announce who is speaking",
+            "es": "Anunciar quién está hablando",
+            "fr": "Annoncer qui parle",
+            "de": "Ansagen, wer gerade spricht",
+            "it": "Annuncia chi sta parlando",
+            "pt-BR": "Anunciar quem está falando",
+            "ja": "現在の発言者を読み上げる",
+            "zh-Hans": "播报当前发言人",
+            "ko": "현재 발언자 알림",
+            "nl": "Aankondigen wie er spreekt",
+            "sv": "Läs upp vem som talar",
+            "da": "Oplæs hvem der taler",
+            "nb": "Les opp hvem som snakker",
+            "fi": "Kuuluta, kuka puhuu",
+            "pl": "Odczytaj, kto mówi",
+            "hi": "बताएँ कि कौन बोल रहा है",
+            "zh-Hant": "報讀目前發言者"
+          },
+          "keys": "ctrl+cmd+s"
+        },
+        {
+          "title": {
+            "en": "Announce information about the room",
+            "es": "Anunciar información sobre la sala",
+            "fr": "Annoncer les informations sur la salle",
+            "de": "Informationen zum Raum ansagen",
+            "it": "Annuncia le informazioni sulla stanza",
+            "pt-BR": "Anunciar informações sobre a sala",
+            "ja": "会議室の情報を読み上げる",
+            "zh-Hans": "播报会议室信息",
+            "ko": "회의실 정보 알림",
+            "nl": "Informatie over de ruimte aankondigen",
+            "sv": "Läs upp information om rummet",
+            "da": "Oplæs information om rummet",
+            "nb": "Les opp informasjon om rommet",
+            "fi": "Kuuluta huoneen tiedot",
+            "pl": "Odczytaj informacje o pokoju",
+            "hi": "कमरे की जानकारी बताएँ",
+            "zh-Hant": "報讀會議室資訊"
+          },
+          "keys": "ctrl+cmd+i"
+        }
+      ]
+    }
+  ]
+}
