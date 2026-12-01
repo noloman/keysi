@@ -3,6 +3,56 @@
     <channel>
         <title>Keysi</title>
         <item>
+            <title>1.0.43</title>
+            <pubDate>Tue, 01 Dec 2026 09:05:46 +0100</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
+            <description><![CDATA[
+<style>
+:root { color-scheme: light dark; }
+body {
+  font: -apple-system-body, 13px/1.5 -apple-system, "SF Pro Text", sans-serif;
+  margin: 0; padding: 0 2px; color: #1d1d1f;
+}
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em; background: rgba(0,0,0,0.06);
+  padding: 1px 4px; border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  code { background: rgba(255,255,255,0.12); }
+}
+</style>
+<p>Five new features, four changes and two fixes.</p>
+<ul>
+  <li>Clash warnings and Shortcut Health now read the global hotkeys you set in Keyboard Maestro and in Alfred (unless its settings are synced through iCloud Drive, Dropbox or Documents).</li>
+  <li>Shortcut Health and Your Global Hotkeys now include your global BetterTouchTool keyboard shortcuts: Keysi asks BetterTouchTool for them, after macOS asks your permission, and says so when it can't.</li>
+  <li><strong>Your Global Hotkeys</strong> is a new window, in the menu bar menu, that lists the global keys Keysi can read on your Mac by app, with search and a warning wherever two apps, or an app and macOS, want the same one.</li>
+  <li>Seven new built-in cheat sheets for browser productivity apps: Google Meet, Google Keep, Trello, Canva, Todoist, ClickUp and Airtable (Todoist and ClickUp in their Mac apps too). Every shortcut is from the app's own Mac list.</li>
+  <li>The cheat sheet for Obsidian now includes the hotkeys you rebound in your open vault (only for a vault in your home folder, and not in Desktop, Documents, Downloads, iCloud Drive or Library/CloudStorage).</li>
+  <li>Shortcut Health now groups the commands Keysi's own hotkey takes into one entry at the top, with a Change Hotkey… button, instead of listing them as other apps' collisions.</li>
+  <li>The keyboard map in Progress now matches your Mac's keyboard, with proper ISO and JIS boards instead of always drawing a US one.</li>
+  <li>The end of a Practice drill shows your first-time score as a ring that fills in, turning green when you got every one right.</li>
+  <li>The Progress window and the Keysi Pro screen use cards, icon tiles, a weekly-goal ring and counting numbers (all still with Reduce Motion), and the Shortcut Health all-clear screen is redrawn.</li>
+  <li>Keysi no longer reports Dia's Bookmark This Page and Add to Bookmarks as two commands fighting over ⌘D.</li>
+  <li>The Slack cheat sheet now lists the right keys for huddles: ⇧⌘H to start, join or leave one, and ⇧⌘Space to mute.</li>
+</ul>
+]]></description>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://keysi.io/releases/Keysi-1.0.43.zip" length="8251083" type="application/octet-stream" sparkle:edSignature="yoQCiQfVRfhOZeA2KtQtTO8HI9nCDowypntlv7Z7IsYHZ5JQYUQbdDFwYLHitxtKf9gvC57ftN5MI6YFNcAoDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keysi.io/releases/Keysi44-43.delta" sparkle:deltaFrom="43" length="1153490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Zcx39TOighBpwIPp0S1R1NXRJlNTuFiXhwQoNONJEDZEji4HVKVB7utcV11Uxe0G9eUGnwhkmGRuFKGE9H+rAw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi44-42.delta" sparkle:deltaFrom="42" length="1587682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="+0A9eyepe19ckegW3vZjIsGtOC7cQtkGDheqKXgZlzPSVjvfGWe2Bgn9f9LO2yobrEGaatl8mWJFZhU0SgaKAw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi44-41.delta" sparkle:deltaFrom="41" length="1813886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="4yXaGpORiNlW5liouD5cOJLSHctTxcOIXGFFQ0sbsdbj6OW1tVuLLHoKye/UQ268v8ZjNi6pKhNl4zWVJ+IeAQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi44-40.delta" sparkle:deltaFrom="40" length="1833750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="XRNjro1hrn5BfJ9BPlmdOGofeacBe+FLXg0sl3pwsLSMQEk1/6y4SluDxxLM6kyjaw2xz1maCXPib1nKtIIoDQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi44-39.delta" sparkle:deltaFrom="39" length="1867994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Cwi0TUuxh7YDJL3i8hD4iYPLEhImSlzLoPF/Pdjhjdm69s21soAVaa2A+VQ3+KZPxEMRDH6/zAqMnLR5Hh3WDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.42</title>
             <pubDate>Thu, 26 Nov 2026 12:12:40 +0100</pubDate>
             <sparkle:version>43</sparkle:version>
