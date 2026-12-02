@@ -123,9 +123,9 @@
   <figure class="shot doc-shot">
     <picture>
       <source srcset="../assets/img/shot-vim@2x.webp" type="image/webp">
-      <img src="../assets/img/shot-vim@2x.png" alt="Die Keysi-Übersicht über Vim in einem Terminal, mit einem eigenen Spickzettel für Vim-Bewegungen und -Befehle" loading="lazy" width="1600" height="1200">
+      <img src="../assets/img/shot-vim@2x.png" alt="Die Keysi-Übersicht mit dem Vim-Spickzettel: Modi, Bewegungen, Bearbeiten und Suchen" loading="lazy" width="1600" height="1200">
     </picture>
-    <figcaption>Der Vim-Spickzettel über Vim in einem Terminal. Keysi schaut darauf, was dort tatsächlich läuft, nicht darauf, welche Terminal-App es ist.</figcaption>
+    <figcaption>Der Vim-Spickzettel, den Keysi über Vim in einem Terminal öffnet. Es schaut darauf, was dort tatsächlich läuft, nicht darauf, welche Terminal-App es ist.</figcaption>
   </figure>
   <h2>Schreib deinen eigenen</h2>
   <p>Jede App kann einen bekommen. Ein Spickzettel ist eine JSON-Datei in <code>~/Library/Application Support/Keysi/Sheets/</code>, die die App und die aufzulistenden Tastaturkurzbefehle nennt, und Keysis eingebauter Editor kann sie für dich schreiben. Setze <code>mode</code> auf <code>augment</code>, um zu ergänzen, was Keysi in den Menüs der App gefunden hat, oder auf <code>replace</code>, um das zu verwerfen. Das brauchst du bei einer Electron-App, deren Menüleiste nicht zu ihren echten Tastenbelegungen passt.</p>
