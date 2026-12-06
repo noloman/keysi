@@ -28,6 +28,10 @@
   "use strict";
 
   var GA_MEASUREMENT_ID = "G-RCKB9SSJXD";
+  // Google Ads tag (ad-click measurement for the Keysi search campaign). It
+  // rides on the same gtag.js, loads only after Accept, and keeps advertising
+  // storage denied: no ads cookie, no remarketing, no ad personalisation.
+  var ADS_ID = "AW-995452288";
   var STORAGE_KEY = "keysi_analytics_consent"; // "granted" | "denied"
 
   // The site root, read off this script's own URL the way hold.js does it.
@@ -124,6 +128,7 @@
     // A Decline earlier in this page view set Google's off switch; Accept
     // lifts it whether or not gtag.js had loaded by then.
     window["ga-disable-" + GA_MEASUREMENT_ID] = false;
+    window["ga-disable-" + ADS_ID] = false;
     if (gaLoaded) {
       // Accepted again after a Decline in this same page view: gtag is
       // already here, so turn its storage back on instead of loading twice.
@@ -150,6 +155,10 @@
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
+    gtag("config", ADS_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
 
     var script = document.createElement("script");
     script.async = true;
@@ -164,6 +173,7 @@
     // outbound clicks, user_engagement) for the rest of the page view. The
     // ga-disable flag is Google's documented off switch for the property.
     window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+    window["ga-disable-" + ADS_ID] = true;
     if (gaLoaded && typeof window.gtag === "function") {
       window.gtag("consent", "update", { analytics_storage: "denied" });
     }
@@ -171,7 +181,8 @@
     var domains = ["", host, "." + host.replace(/^www\./, "")];
     document.cookie.split(";").forEach(function (part) {
       var name = part.split("=")[0].trim();
-      if (name !== "_ga" && name.indexOf("_ga_") !== 0) return;
+      if (name !== "_ga" && name.indexOf("_ga_") !== 0 &&
+          name.indexOf("_gcl_") !== 0 && name !== "_gac") return;
       domains.forEach(function (d) {
         document.cookie = name + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : "");
       });

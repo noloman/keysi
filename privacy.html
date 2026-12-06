@@ -167,6 +167,15 @@
     there stops Google Analytics on the spot, for the rest of that visit too,
     and deletes its cookies.
   </p>
+  <p>
+    The same Google tag also carries a Google Ads tag (<code>AW-995452288</code>)
+    so we can tell whether a visit that came from a Keysi ad on Google Search
+    led to a click on "Buy". It loads only after you click "Accept", with the
+    same banner, the same withdrawal and the same settings: advertising
+    storage, ad user data and ad personalisation stay denied, so it sets no
+    advertising cookies, builds no remarketing list and shows you no
+    personalised ads. Google acts as our processor for this measurement.
+  </p>
   <p data-cookie-settings></p>
   <p>
     <strong>The Keysi app</strong> has a "Share usage analytics" toggle in
@@ -450,7 +459,7 @@
     does not receive those logs. Google Search Console tells us which
     searches lead here, as totals; it holds nothing about individual
     visitors. The site loads no fonts, scripts or images from other servers,
-    apart from Google Analytics after you accept it.
+    apart from Google Analytics and the Google Ads measurement tag after you accept them.
   </p>
 
   <h2 id="legal-basis">Why we're allowed to</h2>
@@ -474,8 +483,8 @@
     <li><strong>PostHog</strong>: app usage analytics and feedback, stored in
       the EU (Frankfurt), as our processor under a data processing
       agreement.</li>
-    <li><strong>Google</strong>: website analytics, if you accept it, as our
-      processor; and Gmail, where mail to support@keysi.io is kept.</li>
+    <li><strong>Google</strong>: website analytics and Google Ads click measurement, if you accept
+      them, as our processor; and Gmail, where mail to support@keysi.io is kept.</li>
     <li><strong>Gumroad</strong> (United States): checkout, payment, VAT and
       license keys, as merchant of record.</li>
     <li><strong>GitHub</strong> (United States): hosting this website and the
