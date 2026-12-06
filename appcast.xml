@@ -3,6 +3,51 @@
     <channel>
         <title>Keysi</title>
         <item>
+            <title>1.0.44</title>
+            <pubDate>Sun, 06 Dec 2026 22:15:23 +0100</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
+            <description><![CDATA[
+<style>
+:root { color-scheme: light dark; }
+body {
+  font: -apple-system-body, 13px/1.5 -apple-system, "SF Pro Text", sans-serif;
+  margin: 0; padding: 0 2px; color: #1d1d1f;
+}
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em; background: rgba(0,0,0,0.06);
+  padding: 1px 4px; border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  code { background: rgba(255,255,255,0.12); }
+}
+</style>
+<p>Four new features, one change and one fix.</p>
+<ul>
+  <li><strong>Ask Keysi</strong> (Keysi Pro): type what you want in your own words, like "restore the file I just deleted", press ⌘↩, and Apple Intelligence on your Mac finds the menu command, even when none of your words are in its name.</li>
+  <li><strong>Keysi Widgets</strong>: Shortcut of the Day puts a shortcut from your own apps on the desktop (free), and Practice and Your Progress show your streak, what's due and your weekly goal (Keysi Pro).</li>
+  <li>Granting Accessibility is now a guided drag: Keysi opens System Settings with a small guide beside it holding its icon to drop into the list, and notices the moment access lands.</li>
+  <li>New built-in QuickTime Player cheat sheet with the playback keys its menus do not list: space, frame step, jump to start or end, speed cycling, volume and full screen. Straight from Apple's own QuickTime Player shortcut list.</li>
+  <li>Keysi no longer lets PostHog guess your location from your IP, Settings links the <a href="https://keysi.io/privacy.html">privacy policy</a>, and keysi.io has Cookie settings in every footer to withdraw consent.</li>
+  <li>First-run fixes: the overlay names the right app after you grant access, a wrong clock can’t use up your trial, and a few messages that were English only or misleading are fixed.</li>
+</ul>
+]]></description>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://keysi.io/releases/Keysi-1.0.44.zip" length="9872882" type="application/octet-stream" sparkle:edSignature="sIQCSUbOYMRj0OtHe6+FGrM0fcgD92Djx6rKkbc9hOVkaouv+35fgGu7jvHx2/Um8nr41JH9dQSaTn0rdh8MBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keysi.io/releases/Keysi45-44.delta" sparkle:deltaFrom="44" length="2118838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="0qfWv3SvdxX/xwi8I6KCr8ysg5SFxmFvcqWJF7pUjgT+VRBqskUOIr94ObG45a3MmJwoGtMJFq4uilZyCz/VBw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi45-43.delta" sparkle:deltaFrom="43" length="2437842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Cq/pYUPOQVDqizYNbvaLXudynGXwNKB0VhxMzzg28aPUkGxax0wkP2K92MnS6XxU2OUU9dSyNbLdTCZlEcVRBQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi45-42.delta" sparkle:deltaFrom="42" length="2782702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="dVIsXl1cLewXXCKOB55dcrMJOK4XLNv3GcnmP0/sjyzgU7D5ZXIoNedmaGwC9CViyVVZVMKJqDo+fvPDL69dCw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi45-41.delta" sparkle:deltaFrom="41" length="2978906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="nUV0/p7oGrzwGqs8xFC4WMUhGvgHcv3R+FWDlPFGTOLurM7y1CQIIGmSeIkbRPi7kFDzvf9qiNxknsZDZQC/Bw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi45-40.delta" sparkle:deltaFrom="40" length="2993366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="NSLpjTau09RILpeO3MnV8ndEQ2jzV/S1TJj2kwhXu4rOUON5S1HqY/wDrwMmTt7P90RRK+GmuqEkfx2ICsnDDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.43</title>
             <pubDate>Tue, 01 Dec 2026 09:05:46 +0100</pubDate>
             <sparkle:version>44</sparkle:version>
