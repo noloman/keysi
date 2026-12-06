@@ -4,8 +4,9 @@
 
 - Price: $0.
 - Includes: hold-Command shortcut overlay, live menu shortcuts, search,
-  clickable shortcut execution, built-in and custom cheat sheets, and Shortcut
-  Health (a scan of running apps for shortcuts that never fire).
+  clickable shortcut execution, built-in and custom cheat sheets, Shortcut
+  Health (a scan of running apps for shortcuts that never fire), and the
+  Shortcut of the Day desktop widget.
 - Limits: no time limit, account, or card required.
 
 ## Keysi Pro
@@ -16,7 +17,9 @@
 - Includes: Shortcut Coach reminders, unlimited Practice, learning plans,
   progress, weekly digest, desktop-picture shortcut export, and integrations
   with Raycast, Alfred, Shortcuts and the terminal. Adding a suggested macOS App
-  Shortcut in one click, and Shortcut Health fixes.
+  Shortcut in one click, Shortcut Health fixes, and Ask Keysi (find a menu
+  command by describing it, with Apple Intelligence on the Mac), and the
+  Practice and Progress desktop widgets.
 - Subscription: none.
 
 Download Keysi from [keysi.io](https://keysi.io/). Purchase Pro through the

@@ -3,7 +3,10 @@
 Keysi is a macOS shortcut-learning app. Hold Command to see the frontmost
 app's live menu shortcuts; the reference is free. Keysi Pro teaches shortcuts
 you repeatedly reach for with the mouse through Coach reminders, Practice,
-learning plans and progress.
+learning plans and progress. Pro's Ask Keysi finds a menu command from a plain
+description ("restore the file I just deleted"), using Apple's on-device model on
+Macs with Apple Intelligence. Desktop widgets: Shortcut of the Day (free) and
+Practice and Your Progress (Pro).
 
 ## Product facts
 
@@ -25,6 +28,8 @@ learning plans and progress.
 - [KeyMinder comparison](https://keysi.io/keyminder-vs-keysi.html)
 - [HotkeyClash comparison](https://keysi.io/hotkeyclash-vs-keysi.html)
 - [Keylume comparison](https://keysi.io/keylume-vs-keysi.html)
+- [Best Mac keyboard shortcut apps compared](https://keysi.io/best-mac-shortcut-cheat-sheet-apps.html)
+- [Open an app with a keyboard shortcut on Mac](https://keysi.io/open-app-keyboard-shortcut-mac.html)
 - [Screen share keyboard shortcuts on Mac (Zoom, Teams, Meet, Slack)](https://keysi.io/screen-share-shortcut-mac.html)
 - [Why doesn't my Mac keyboard shortcut work?](https://keysi.io/mac-keyboard-shortcut-not-working.html)
 - [Keyboard shortcut guides](https://keysi.io/shortcuts.html)

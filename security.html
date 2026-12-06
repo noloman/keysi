@@ -104,7 +104,7 @@
         <tr>
           <td>Checks whether you have granted access</td>
           <td><code>AXIsProcessTrusted</code>, <code>AXIsProcessTrustedWithOptions</code></td>
-          <td>To know whether it can start. The system prompt appears once, on first run.</td>
+          <td>To know whether it can start, and to notice the moment you grant access. Keysi doesn&rsquo;t show macOS&rsquo;s own permission prompt: it opens System Settings with a small guide beside it, and you drop Keysi into the Accessibility list yourself.</td>
         </tr>
         <tr>
           <td>Reads the menu bar of the app in front, and of other running apps for Shortcut Health</td>
@@ -134,6 +134,16 @@
       </tbody>
     </table>
   </div>
+  <p>
+    The permission guide is the one place Keysi asks the window server
+    where windows are. While it is open, and only then, Keysi reads the
+    on-screen window list (<code>CGWindowListCopyWindowInfo</code>: each
+    window&rsquo;s position, size and owning process), keeps only System
+    Settings&rsquo; window, and drops the rest, so the guide can sit beside
+    it and follow it. It reads no window titles and no pixels, so it needs
+    no Screen Recording permission, and nothing it reads is kept. The guide
+    closes itself after ten minutes at most.
+  </p>
 
   <h2 id="keys">Watching keys and clicks</h2>
   <p>

@@ -51,7 +51,7 @@
 <section class="container-narrow doc">
   <div class="eyebrow">Privacy</div>
   <h1>What Keysi sends anywhere, and what it doesn't</h1>
-  <p class="updated">Last updated with the 1.0.43 release.</p>
+  <p class="updated">Last updated with the 1.0.44 release. Who is responsible for your data, and how to reach them, is <a href="#controller">at the end</a>.</p>
 
   <h2>The short version</h2>
   <p>
@@ -66,7 +66,14 @@
     files. If BetterTouchTool is running when you open
     Shortcut Health or Your Global Hotkeys, Keysi also asks it, with an
     Apple event, for your global keyboard shortcuts; macOS asks your permission
-    first, and Keysi only reads the answer. That stays on your Mac too. Two network calls happen automatically, both described in
+    first, and Keysi only reads the answer. That stays on your Mac too.
+    When you use Ask Keysi (Keysi Pro), your question and the menus of the
+    app in front go to Apple's language model running on your Mac, never to
+    a server, and nothing about them is kept afterwards.
+    Keysi's desktop widgets read one file Keysi writes for them, in a folder
+    in your Library that Keysi and its widgets share: shortcut names and keys from the
+    apps you use, and on Keysi Pro your streak and progress counts. It never
+    leaves your Mac either. Two network calls happen automatically, both described in
     full below, and nothing else does unless you turn it on yourself, or
     press Send on the feedback form.
     Crash diagnostics are off by default; if you turn them on in Settings,
@@ -78,9 +85,11 @@
 
   <h2>Accessibility access</h2>
   <p>
-    Keysi asks for Accessibility permission the first time it runs. This
-    is what lets it read another app's menu bar structure via macOS's
-    Accessibility API. Verbatim, from the permission prompt itself:
+    Keysi asks for Accessibility permission the first time it runs: it
+    opens System Settings &#9656; Privacy &amp; Security &#9656; Accessibility
+    with a small guide beside it, and you add Keysi to the list yourself.
+    This is what lets it read another app's menu bar structure via macOS's
+    Accessibility API. The reason Keysi gives macOS for it, verbatim:
   </p>
   <p><em>"Keysi needs Accessibility access to read the keyboard shortcuts
   of the app you're using. It never controls your keyboard or mouse
@@ -137,10 +146,28 @@
     whether the "Buy" button gets clicked. Nothing from Google loads
     until you click "Accept" on the banner shown on first visit; clicking
     "Decline" (or simply ignoring the banner) means no Google request is
-    ever made. Google's own privacy policy governs how it handles this
-    data. You can withdraw consent at any time by clearing this site's
-    data in your browser, which brings the banner back on your next visit.
+    ever made. A browser sending Global Privacy Control or Do Not Track is
+    treated as having declined, and isn't shown the banner unless you open
+    Cookie settings yourself.
   </p>
+  <p>
+    Accepting turns on page statistics and nothing else. Google signals and
+    ad personalisation are switched off, and advertising storage stays denied,
+    so nothing from this site feeds a Google advertising profile. Google
+    Analytics sets two first-party cookies, <code>_ga</code> and
+    <code>_ga_RCKB9SSJXD</code>, which hold a random identifier and expire
+    two years after your last visit; your choice itself is kept in your browser's
+    local storage, not in a cookie. Google receives your IP address with each
+    request but does not store it for Google Analytics 4. Google processes
+    this for Keysi as a processor, under its data processing terms.
+  </p>
+  <p>
+    You can change your mind at any time: <strong>Cookie settings</strong>,
+    at the bottom of every page, brings the banner back. Choosing Decline
+    there stops Google Analytics on the spot, for the rest of that visit too,
+    and deletes its cookies.
+  </p>
+  <p data-cookie-settings></p>
   <p>
     <strong>The Keysi app</strong> has a "Share usage analytics" toggle in
     Settings → General, off by default. The last page of the welcome window
@@ -235,6 +262,13 @@
       &ldquo;3-5&rdquo;. And when you use it to set a replacement key, which
       of its groups the collision was in. No app name, shortcut or command
       name.</li>
+    <li>When Ask Keysi answers a question, whether it found a command: yes
+      or no, and nothing else. Never what you asked, never the commands it
+      suggested, and never the app.</li>
+    <li>When you click one of Keysi's widgets, which kind of place it opened:
+      Practice, progress, the Keysi Pro page or a cheat sheet. Not which app
+      or shortcut. And when you open the Keysi Widgets window, whether you
+      have Keysi Pro.</li>
   </ul>
   <p>
     Nothing else. <strong>Never your license key, never the amount you
@@ -242,7 +276,15 @@
     document, message, or window, never anything from a custom cheat
     sheet, and never the menus Keysi reads, not even the name of a shortcut
     you triggered. Turning the
-    toggle back off stops all future events immediately.</p>
+    toggle back off stops all future events immediately, and makes Keysi
+    forget the random identifier those events carried, so anything you send
+    after turning it on again cannot be linked to what was sent before.</p>
+  <p>
+    PostHog receives your IP address with each event, as any server you
+    connect to does. Since version 1.0.44 Keysi tells it not to work out a
+    location from it, and the PostHog project neither stores IP addresses
+    with the events nor adds a location to them. The data is stored in PostHog's EU region
+    (Frankfurt).</p>
 
   <h2 id="feedback">Feedback you send us</h2>
   <p>
@@ -373,11 +415,142 @@
     do the same with a single file you save and open yourself.
   </p>
 
-  <h2>Questions</h2>
+  <h2 id="purchases">Buying Keysi Pro</h2>
+  <p>
+    Keysi Pro is sold through Gumroad, which is the merchant of record: it
+    takes your payment, charges and pays the VAT, and keeps your card
+    details. Keysi never sees them. For the checkout itself Gumroad is
+    responsible for your data under
+    <a href="https://gumroad.com/privacy">its own privacy policy</a>.
+  </p>
+  <p>
+    Gumroad passes the seller what every sale needs: your name and email
+    address, your country, what you bought and paid, and your license key.
+    Keysi uses that to deliver and check your license, to help you when you
+    write in, to process refunds, and to keep the records Dutch tax law
+    requires. Gumroad may also let us send you an occasional email about
+    Keysi, such as a new release or a sale; every one of those has an
+    unsubscribe link, and unsubscribing changes nothing about your license.
+    Your purchase details are never sold, never shared for anyone else's
+    marketing, and never sent to the analytics described above.
+  </p>
+
+  <h2 id="email">Emailing us</h2>
+  <p>
+    Mail to support@keysi.io is delivered to a Gmail mailbox (Google). It is
+    read by the developer and used only to answer you and fix what you
+    report.
+  </p>
+
+  <h2 id="hosting">This website</h2>
+  <p>
+    keysi.io, and the update feed the app checks, are hosted on GitHub
+    Pages. Like any web host, GitHub sees your IP address and the page you
+    asked for, and may keep that in its server logs for security; Keysi
+    does not receive those logs. Google Search Console tells us which
+    searches lead here, as totals; it holds nothing about individual
+    visitors. The site loads no fonts, scripts or images from other servers,
+    apart from Google Analytics after you accept it.
+  </p>
+
+  <h2 id="legal-basis">Why we're allowed to</h2>
+  <ul>
+    <li><strong>Your consent</strong> (GDPR art. 6(1)(a)): app usage
+      analytics, website analytics, and a feedback message you press Send
+      on. You can withdraw it whenever you like, as described above; that
+      does not affect what was sent before.</li>
+    <li><strong>Our agreement with you</strong> (art. 6(1)(b)): checking and
+      restoring your license, and handling your purchase and refunds.</li>
+    <li><strong>A legal obligation</strong> (art. 6(1)(c)): keeping sales
+      records for the tax authorities.</li>
+    <li><strong>Legitimate interest</strong> (art. 6(1)(f)): the update
+      check, keeping the website running and secure, answering email, and the
+      occasional product email to customers, which you can stop with one
+      click.</li>
+  </ul>
+
+  <h2 id="recipients">Who else handles your data</h2>
+  <ul>
+    <li><strong>PostHog</strong>: app usage analytics and feedback, stored in
+      the EU (Frankfurt), as our processor under a data processing
+      agreement.</li>
+    <li><strong>Google</strong>: website analytics, if you accept it, as our
+      processor; and Gmail, where mail to support@keysi.io is kept.</li>
+    <li><strong>Gumroad</strong> (United States): checkout, payment, VAT and
+      license keys, as merchant of record.</li>
+    <li><strong>GitHub</strong> (United States): hosting this website and the
+      update feed, and the private issue tracker that may hold short,
+      redacted excerpts of feedback.</li>
+  </ul>
+  <p>
+    Where data reaches the United States, it does so under the EU-US Data
+    Privacy Framework or the European Commission's standard contractual
+    clauses, as each of these companies sets out in its own terms. Nobody
+    else receives your data, and none of it is ever sold.
+  </p>
+
+  <h2 id="retention">How long it's kept</h2>
+  <ul>
+    <li>App analytics and feedback messages in PostHog: at most one year,
+      then deleted at PostHog's next monthly clean-up. A reply address in a
+      feedback message is used only to answer that message.</li>
+    <li>Website analytics in Google Analytics: at most 14 months. The
+      cookies in your browser: two years after your last visit, or until you
+      decline in Cookie settings.</li>
+    <li>Sales records (name, email, country, what you bought and paid,
+      license key): seven years, the period Dutch tax law requires.</li>
+    <li>Email to support@keysi.io: as long as your question is open, and
+      deleted at the latest two years after the last message, unless it is
+      part of a purchase or refund that has to be kept with the sales
+      records.</li>
+    <li>Redacted feedback excerpts in the private issue tracker: as long as
+      the issue matters for Keysi's development.</li>
+    <li>Everything Keysi keeps on your Mac: until you delete it, as described
+      above, or remove Keysi and its folder in
+      <code>~/Library/Application Support/Keysi/</code>.</li>
+  </ul>
+
+  <h2 id="rights">Your rights</h2>
+  <p>
+    You can ask to see the personal data we hold about you, to correct it,
+    to have it deleted, to restrict or object to how it's used, and to get a
+    copy to take elsewhere. Email support@keysi.io; you'll get an answer
+    within a month, free of charge. For a purchase, include the email
+    address you bought with. Analytics events carry only a random
+    identifier, so we cannot find yours by your name or address; turning
+    analytics off in Settings is what separates you from them, and they are
+    deleted within a year anyway. For feedback, tell us roughly when you
+    sent it and what it said, and we'll find and delete it.
+  </p>
+  <p>
+    If you think we've handled your data wrongly, you can complain to the
+    Dutch data protection authority, the
+    <a href="https://www.autoriteitpersoonsgegevens.nl/en">Autoriteit
+    Persoonsgegevens</a>, or the one where you live. We'd appreciate the
+    chance to put it right first.
+  </p>
+  <p>
+    Keysi makes no automated decisions about you, and is not meant for
+    children under 16.
+  </p>
+
+  <h2 id="controller">Who is responsible</h2>
+  <p>
+    Keysi is made by Manuel Lorenzo, trading as NullTwenty, a sole trader
+    registered in the Netherlands, who is the controller for the data
+    described on this page.
+  </p>
+  <p class="legal-notice">
+    NullTwenty (Manuel Lorenzo)<br>
+    Gibraltarstraat 28 H, 1055 NP Amsterdam, the Netherlands<br>
+    KvK (Dutch Chamber of Commerce) number: 42213054<br>
+    Email: <a href="mailto:support@keysi.io">support@keysi.io</a>
+  </p>
   <p>
     If anything here is unclear, or you want more detail on a specific
-    behavior, reach out. Contact details are on the
-    <a href="press.html">press page</a>.
+    behavior, write to that address. When this page changes, the line at the
+    top says with which release, and a change that needs your consent again
+    asks for it again.
   </p>
 </section>
 

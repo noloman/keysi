@@ -1,0 +1,410 @@
+{
+  "id": "quicktime-player",
+  "name": {
+    "en": "QuickTime Player",
+    "es": "QuickTime Player",
+    "fr": "QuickTime Player",
+    "de": "QuickTime Player",
+    "it": "QuickTime Player",
+    "pt-BR": "QuickTime Player",
+    "ja": "QuickTime Player",
+    "zh-Hans": "QuickTime Player",
+    "ko": "QuickTime Player",
+    "nl": "QuickTime Player",
+    "sv": "QuickTime Player",
+    "da": "QuickTime Player",
+    "nb": "QuickTime Player",
+    "fi": "QuickTime Player",
+    "pl": "QuickTime Player",
+    "hi": "QuickTime Player",
+    "zh-Hant": "QuickTime Player"
+  },
+  "match": {
+    "bundleIDs": [
+      "com.apple.QuickTimePlayerX"
+    ],
+    "processNames": []
+  },
+  "mode": "augment",
+  "priority": 50,
+  "groups": [
+    {
+      "title": {
+        "en": "Playback",
+        "es": "Reproducción",
+        "fr": "Lecture",
+        "de": "Wiedergabe",
+        "it": "Riproduzione",
+        "pt-BR": "Reprodução",
+        "ja": "再生",
+        "zh-Hans": "播放",
+        "ko": "재생",
+        "nl": "Afspelen",
+        "sv": "Uppspelning",
+        "da": "Afspilning",
+        "nb": "Avspilling",
+        "fi": "Toisto",
+        "pl": "Odtwarzanie",
+        "hi": "प्लेबैक",
+        "zh-Hant": "播放"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Play or pause",
+            "es": "Reproducir o pausar",
+            "fr": "Lecture ou pause",
+            "de": "Wiedergabe oder Pause",
+            "it": "Riproduci o metti in pausa",
+            "pt-BR": "Reproduzir ou pausar",
+            "ja": "再生/一時停止",
+            "zh-Hans": "播放或暂停",
+            "ko": "재생 또는 일시 중지",
+            "nl": "Afspelen of pauzeren",
+            "sv": "Spela eller pausa",
+            "da": "Afspil eller sæt på pause",
+            "nb": "Spill av eller pause",
+            "fi": "Toista tai keskeytä",
+            "pl": "Odtwórz lub wstrzymaj",
+            "hi": "चलाएं या रोकें",
+            "zh-Hant": "播放或暫停"
+          },
+          "keys": "space"
+        },
+        {
+          "title": {
+            "en": "Play or pause all movies",
+            "es": "Reproducir o pausar todas las películas",
+            "fr": "Lire ou mettre en pause tous les films",
+            "de": "Alle Filme abspielen oder pausieren",
+            "it": "Riproduci o metti in pausa tutti i filmati",
+            "pt-BR": "Reproduzir ou pausar todos os filmes",
+            "ja": "すべてのムービーを再生/一時停止",
+            "zh-Hans": "播放或暂停所有影片",
+            "ko": "모든 동영상 재생 또는 일시 중지",
+            "nl": "Alle films afspelen of pauzeren",
+            "sv": "Spela eller pausa alla filmer",
+            "da": "Afspil eller sæt alle film på pause",
+            "nb": "Spill av eller pause alle filmer",
+            "fi": "Toista tai keskeytä kaikki elokuvat",
+            "pl": "Odtwórz lub wstrzymaj wszystkie filmy",
+            "hi": "सभी मूवी चलाएं या रोकें",
+            "zh-Hant": "播放或暫停所有影片"
+          },
+          "keys": "cmd+return"
+        },
+        {
+          "title": {
+            "en": "Step back one frame",
+            "es": "Retroceder un fotograma",
+            "fr": "Reculer d'une image",
+            "de": "Ein Bild zurück",
+            "it": "Indietro di un fotogramma",
+            "pt-BR": "Voltar um quadro",
+            "ja": "1 フレーム戻る",
+            "zh-Hans": "后退一帧",
+            "ko": "한 프레임 뒤로",
+            "nl": "Eén frame terug",
+            "sv": "Ett bildrutesteg bakåt",
+            "da": "Ét billede tilbage",
+            "nb": "Ett bilde tilbake",
+            "fi": "Yksi ruutu taaksepäin",
+            "pl": "Cofnij o jedną klatkę",
+            "hi": "एक फ़्रेम पीछे",
+            "zh-Hant": "倒退一格"
+          },
+          "keys": "left"
+        },
+        {
+          "title": {
+            "en": "Step forward one frame",
+            "es": "Avanzar un fotograma",
+            "fr": "Avancer d'une image",
+            "de": "Ein Bild vor",
+            "it": "Avanti di un fotogramma",
+            "pt-BR": "Avançar um quadro",
+            "ja": "1 フレーム進む",
+            "zh-Hans": "前进一帧",
+            "ko": "한 프레임 앞으로",
+            "nl": "Eén frame vooruit",
+            "sv": "Ett bildrutesteg framåt",
+            "da": "Ét billede frem",
+            "nb": "Ett bilde fremover",
+            "fi": "Yksi ruutu eteenpäin",
+            "pl": "Przejdź o jedną klatkę do przodu",
+            "hi": "एक फ़्रेम आगे",
+            "zh-Hant": "前進一格"
+          },
+          "keys": "right"
+        },
+        {
+          "title": {
+            "en": "Go to the beginning",
+            "es": "Ir al principio",
+            "fr": "Aller au début",
+            "de": "Zum Anfang",
+            "it": "Vai all'inizio",
+            "pt-BR": "Ir para o início",
+            "ja": "先頭へ移動",
+            "zh-Hans": "跳到开头",
+            "ko": "처음으로 이동",
+            "nl": "Naar het begin",
+            "sv": "Gå till början",
+            "da": "Gå til begyndelsen",
+            "nb": "Gå til begynnelsen",
+            "fi": "Siirry alkuun",
+            "pl": "Przejdź na początek",
+            "hi": "शुरुआत पर जाएं",
+            "zh-Hant": "跳到開頭"
+          },
+          "keys": "alt+left"
+        },
+        {
+          "title": {
+            "en": "Go to the end",
+            "es": "Ir al final",
+            "fr": "Aller à la fin",
+            "de": "Zum Ende",
+            "it": "Vai alla fine",
+            "pt-BR": "Ir para o fim",
+            "ja": "末尾へ移動",
+            "zh-Hans": "跳到结尾",
+            "ko": "끝으로 이동",
+            "nl": "Naar het einde",
+            "sv": "Gå till slutet",
+            "da": "Gå til slutningen",
+            "nb": "Gå til slutten",
+            "fi": "Siirry loppuun",
+            "pl": "Przejdź na koniec",
+            "hi": "अंत पर जाएं",
+            "zh-Hant": "跳到結尾"
+          },
+          "keys": "alt+right"
+        },
+        {
+          "title": {
+            "en": "Cycle rewind speeds",
+            "es": "Cambiar la velocidad de retroceso",
+            "fr": "Changer la vitesse de retour arrière",
+            "de": "Rücklauf-Geschwindigkeit wechseln",
+            "it": "Cambia velocità di riavvolgimento",
+            "pt-BR": "Alternar velocidades de retrocesso",
+            "ja": "巻き戻し速度を切り替える",
+            "zh-Hans": "切换倒带速度",
+            "ko": "되감기 속도 전환",
+            "nl": "Terugspoelsnelheid wisselen",
+            "sv": "Växla mellan snabbspolningshastigheter bakåt",
+            "da": "Skift hastighed for tilbagespoling",
+            "nb": "Bytt hastighet for tilbakespoling",
+            "fi": "Vaihda taaksepäinkelauksen nopeutta",
+            "pl": "Przełącz prędkość przewijania do tyłu",
+            "hi": "रिवाइंड की गति बदलें",
+            "zh-Hant": "切換倒轉速度"
+          },
+          "keys": "cmd+left"
+        },
+        {
+          "title": {
+            "en": "Cycle fast-forward speeds",
+            "es": "Cambiar la velocidad de avance rápido",
+            "fr": "Changer la vitesse d'avance rapide",
+            "de": "Vorlauf-Geschwindigkeit wechseln",
+            "it": "Cambia velocità di avanzamento rapido",
+            "pt-BR": "Alternar velocidades de avanço rápido",
+            "ja": "早送り速度を切り替える",
+            "zh-Hans": "切换快进速度",
+            "ko": "빨리 감기 속도 전환",
+            "nl": "Vooruitspoelsnelheid wisselen",
+            "sv": "Växla mellan snabbspolningshastigheter framåt",
+            "da": "Skift hastighed for hurtig fremspoling",
+            "nb": "Bytt hastighet for hurtigspoling",
+            "fi": "Vaihda eteenpäinkelauksen nopeutta",
+            "pl": "Przełącz prędkość przewijania do przodu",
+            "hi": "फ़ास्ट-फ़ॉरवर्ड की गति बदलें",
+            "zh-Hant": "切換快轉速度"
+          },
+          "keys": "cmd+right"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Volume",
+        "es": "Volumen",
+        "fr": "Volume",
+        "de": "Lautstärke",
+        "it": "Volume",
+        "pt-BR": "Volume",
+        "ja": "音量",
+        "zh-Hans": "音量",
+        "ko": "볼륨",
+        "nl": "Volume",
+        "sv": "Volym",
+        "da": "Lydstyrke",
+        "nb": "Volum",
+        "fi": "Äänenvoimakkuus",
+        "pl": "Głośność",
+        "hi": "वॉल्यूम",
+        "zh-Hant": "音量"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Volume up",
+            "es": "Subir el volumen",
+            "fr": "Augmenter le volume",
+            "de": "Lauter",
+            "it": "Alza il volume",
+            "pt-BR": "Aumentar o volume",
+            "ja": "音量を上げる",
+            "zh-Hans": "调高音量",
+            "ko": "볼륨 높이기",
+            "nl": "Volume omhoog",
+            "sv": "Höj volymen",
+            "da": "Skru op for lyden",
+            "nb": "Øk volumet",
+            "fi": "Äänenvoimakkuus ylös",
+            "pl": "Zwiększ głośność",
+            "hi": "वॉल्यूम बढ़ाएं",
+            "zh-Hant": "調高音量"
+          },
+          "keys": "up"
+        },
+        {
+          "title": {
+            "en": "Volume down",
+            "es": "Bajar el volumen",
+            "fr": "Diminuer le volume",
+            "de": "Leiser",
+            "it": "Abbassa il volume",
+            "pt-BR": "Diminuir o volume",
+            "ja": "音量を下げる",
+            "zh-Hans": "调低音量",
+            "ko": "볼륨 낮추기",
+            "nl": "Volume omlaag",
+            "sv": "Sänk volymen",
+            "da": "Skru ned for lyden",
+            "nb": "Reduser volumet",
+            "fi": "Äänenvoimakkuus alas",
+            "pl": "Zmniejsz głośność",
+            "hi": "वॉल्यूम घटाएं",
+            "zh-Hant": "調低音量"
+          },
+          "keys": "down"
+        },
+        {
+          "title": {
+            "en": "Volume to maximum",
+            "es": "Volumen al máximo",
+            "fr": "Volume au maximum",
+            "de": "Maximale Lautstärke",
+            "it": "Volume al massimo",
+            "pt-BR": "Volume no máximo",
+            "ja": "音量を最大にする",
+            "zh-Hans": "音量调到最大",
+            "ko": "볼륨 최대로",
+            "nl": "Volume op maximum",
+            "sv": "Maximal volym",
+            "da": "Maksimal lydstyrke",
+            "nb": "Maksimalt volum",
+            "fi": "Äänenvoimakkuus maksimiin",
+            "pl": "Maksymalna głośność",
+            "hi": "वॉल्यूम अधिकतम",
+            "zh-Hant": "音量調到最大"
+          },
+          "keys": "alt+up"
+        },
+        {
+          "title": {
+            "en": "Volume to minimum",
+            "es": "Volumen al mínimo",
+            "fr": "Volume au minimum",
+            "de": "Minimale Lautstärke",
+            "it": "Volume al minimo",
+            "pt-BR": "Volume no mínimo",
+            "ja": "音量を最小にする",
+            "zh-Hans": "音量调到最小",
+            "ko": "볼륨 최소로",
+            "nl": "Volume op minimum",
+            "sv": "Minimal volym",
+            "da": "Minimal lydstyrke",
+            "nb": "Minimalt volum",
+            "fi": "Äänenvoimakkuus minimiin",
+            "pl": "Minimalna głośność",
+            "hi": "वॉल्यूम न्यूनतम",
+            "zh-Hant": "音量調到最小"
+          },
+          "keys": "alt+down"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "View",
+        "es": "Visualización",
+        "fr": "Présentation",
+        "de": "Darstellung",
+        "it": "Vista",
+        "pt-BR": "Visualização",
+        "ja": "表示",
+        "zh-Hans": "显示",
+        "ko": "보기",
+        "nl": "Weergave",
+        "sv": "Visning",
+        "da": "Visning",
+        "nb": "Visning",
+        "fi": "Näkymä",
+        "pl": "Widok",
+        "hi": "दृश्य",
+        "zh-Hant": "顯示"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Enter full screen",
+            "es": "Entrar en pantalla completa",
+            "fr": "Passer en plein écran",
+            "de": "Vollbildmodus öffnen",
+            "it": "Attiva lo schermo intero",
+            "pt-BR": "Entrar em tela cheia",
+            "ja": "フルスクリーンにする",
+            "zh-Hans": "进入全屏幕",
+            "ko": "전체 화면으로 전환",
+            "nl": "Volledig scherm openen",
+            "sv": "Aktivera helskärm",
+            "da": "Åbn fuld skærm",
+            "nb": "Gå til fullskjerm",
+            "fi": "Siirry koko näytön tilaan",
+            "pl": "Włącz tryb pełnoekranowy",
+            "hi": "पूर्ण स्क्रीन में जाएं",
+            "zh-Hant": "進入全螢幕"
+          },
+          "keys": "cmd+f"
+        },
+        {
+          "title": {
+            "en": "Exit full screen",
+            "es": "Salir de pantalla completa",
+            "fr": "Quitter le plein écran",
+            "de": "Vollbildmodus beenden",
+            "it": "Esci dallo schermo intero",
+            "pt-BR": "Sair da tela cheia",
+            "ja": "フルスクリーンを終了",
+            "zh-Hans": "退出全屏幕",
+            "ko": "전체 화면 종료",
+            "nl": "Volledig scherm verlaten",
+            "sv": "Avsluta helskärm",
+            "da": "Afslut fuld skærm",
+            "nb": "Avslutt fullskjerm",
+            "fi": "Poistu koko näytön tilasta",
+            "pl": "Wyłącz tryb pełnoekranowy",
+            "hi": "पूर्ण स्क्रीन से बाहर निकलें",
+            "zh-Hant": "結束全螢幕"
+          },
+          "keys": "Esc",
+          "raw": true
+        }
+      ]
+    }
+  ]
+}

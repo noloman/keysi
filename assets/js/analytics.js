@@ -15,6 +15,14 @@
  * browser. A visitor sending Do Not Track or Global Privacy Control is
  * treated as having already declined, silently — asking again would
  * ignore a signal they already sent.
+ *
+ * Withdrawing has to be as easy as agreeing (GDPR art. 7(3)), so every page
+ * gets a "Cookie settings" entry in its footer, added from here rather than
+ * written into ~200 pages and their generators. It reopens the banner, and
+ * Decline after an earlier Accept deletes Google's _ga cookies and tells a
+ * running gtag that consent is gone. Google signals and ad personalisation
+ * are switched off in the config itself, so the only thing Accept turns on
+ * is page-view statistics; site/privacy.html#analytics says the same.
  */
 (function () {
   "use strict";
@@ -41,7 +49,8 @@
       link: "privacy page",
       after: " for details.",
       decline: "Decline",
-      accept: "Accept"
+      accept: "Accept",
+      settings: "Cookie settings"
     },
     es: {
       region: "Consentimiento de cookies",
@@ -49,7 +58,8 @@
       link: "página de privacidad (en inglés)",
       after: " para más detalles.",
       decline: "Rechazar",
-      accept: "Aceptar"
+      accept: "Aceptar",
+      settings: "Configuración de cookies"
     },
     de: {
       region: "Cookie-Einwilligung",
@@ -57,7 +67,8 @@
       link: "Datenschutzseite (auf Englisch)",
       after: ".",
       decline: "Ablehnen",
-      accept: "Zustimmen"
+      accept: "Zustimmen",
+      settings: "Cookie-Einstellungen"
     },
     fr: {
       region: "Consentement aux cookies",
@@ -65,7 +76,8 @@
       link: "page de confidentialité (en anglais)",
       after: " pour en savoir plus.",
       decline: "Refuser",
-      accept: "Accepter"
+      accept: "Accepter",
+      settings: "Paramètres des cookies"
     },
     ja: {
       region: "Cookie の同意",
@@ -73,7 +85,8 @@
       link: "プライバシーのページ（英語）",
       after: "をご覧ください。",
       decline: "拒否",
-      accept: "同意する"
+      accept: "同意する",
+      settings: "Cookie の設定"
     }
   };
 
@@ -105,19 +118,64 @@
     );
   }
 
+  var gaLoaded = false;
+
   function loadGoogleAnalytics() {
+    // A Decline earlier in this page view set Google's off switch; Accept
+    // lifts it whether or not gtag.js had loaded by then.
+    window["ga-disable-" + GA_MEASUREMENT_ID] = false;
+    if (gaLoaded) {
+      // Accepted again after a Decline in this same page view: gtag is
+      // already here, so turn its storage back on instead of loading twice.
+      window.gtag("consent", "update", { analytics_storage: "granted" });
+      return;
+    }
+    gaLoaded = true;
     window.dataLayer = window.dataLayer || [];
     function gtag() {
       window.dataLayer.push(arguments);
     }
     window.gtag = gtag;
+    // Accept covers statistics and nothing else: advertising storage and
+    // signals stay denied, and Google signals (cross-device, demographics)
+    // are off, so no Google ad profile is fed from this site.
+    gtag("consent", "default", {
+      analytics_storage: "granted",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied"
+    });
     gtag("js", new Date());
-    gtag("config", GA_MEASUREMENT_ID);
+    gtag("config", GA_MEASUREMENT_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
 
     var script = document.createElement("script");
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_MEASUREMENT_ID;
     document.head.appendChild(script);
+  }
+
+  // Withdrawal: stop a running gtag and delete the cookies it set. GA4's are
+  // _ga and _ga_<container>, on this host or its registrable domain.
+  function withdrawGoogleAnalytics() {
+    // Denying storage alone leaves gtag.js sending cookieless pings (scroll,
+    // outbound clicks, user_engagement) for the rest of the page view. The
+    // ga-disable flag is Google's documented off switch for the property.
+    window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+    if (gaLoaded && typeof window.gtag === "function") {
+      window.gtag("consent", "update", { analytics_storage: "denied" });
+    }
+    var host = window.location.hostname;
+    var domains = ["", host, "." + host.replace(/^www\./, "")];
+    document.cookie.split(";").forEach(function (part) {
+      var name = part.split("=")[0].trim();
+      if (name !== "_ga" && name.indexOf("_ga_") !== 0) return;
+      domains.forEach(function (d) {
+        document.cookie = name + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : "");
+      });
+    });
   }
 
   function buildBanner() {
@@ -150,6 +208,11 @@
 
     function dismiss() {
       banner.remove();
+      openBanner = null;
+      // Opened from Cookie settings: hand focus back to that control rather
+      // than dropping it on <body> with the button that held it.
+      if (opener && document.body.contains(opener)) opener.focus();
+      opener = null;
     }
 
     accept.addEventListener("click", function () {
@@ -159,6 +222,7 @@
     });
     decline.addEventListener("click", function () {
       storeConsent("denied");
+      withdrawGoogleAnalytics();
       dismiss();
     });
 
@@ -169,7 +233,64 @@
     return banner;
   }
 
+  var openBanner = null;
+
+  var opener = null;
+
+  function showBanner(event) {
+    opener = event && event.currentTarget ? event.currentTarget : null;
+    if (!openBanner) {
+      openBanner = buildBanner();
+      document.body.appendChild(openBanner);
+    }
+    // Opened on purpose from the footer: move focus to the choice so a
+    // keyboard or VoiceOver user lands on it rather than at the page end.
+    var first = openBanner.querySelector("button");
+    if (first) first.focus();
+  }
+
+  // "Cookie settings" in every footer, next to Privacy. A button rather than
+  // a link: it changes a setting and goes nowhere.
+  function addFooterControl() {
+    var footer = document.querySelector(".site-footer");
+    if (!footer || footer.querySelector(".consent-settings")) return;
+    var item = document.createElement("li");
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "consent-settings";
+    button.textContent = T.settings;
+    button.addEventListener("click", showBanner);
+    item.appendChild(button);
+    // Right after Privacy, in whichever list holds it: the one-row footer
+    // most pages have, or the home page's Legal column.
+    var privacy = footer.querySelector('li > a[href$="privacy.html"]');
+    if (privacy) {
+      var li = privacy.parentNode;
+      li.parentNode.insertBefore(item, li.nextSibling);
+      return;
+    }
+    var list = footer.querySelector("ul");
+    if (list) list.appendChild(item);
+  }
+
+  // privacy.html has an empty slot, data-cookie-settings, where the same
+  // control goes. Created here rather than written in the HTML, like
+  // copy.js's buttons: without JavaScript it could do nothing.
+  function fillSettingsSlots() {
+    var slots = document.querySelectorAll("[data-cookie-settings]");
+    for (var i = 0; i < slots.length; i++) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn btn-secondary btn-sm";
+      button.textContent = T.settings;
+      button.addEventListener("click", showBanner);
+      slots[i].appendChild(button);
+    }
+  }
+
   function init() {
+    addFooterControl();
+    fillSettingsSlots();
     var consent = storedConsent();
     if (consent === "granted") {
       loadGoogleAnalytics();
@@ -178,7 +299,9 @@
     if (consent === "denied" || respectsDoNotTrack()) {
       return;
     }
-    document.body.appendChild(buildBanner());
+    var banner = buildBanner();
+    openBanner = banner;
+    document.body.appendChild(banner);
   }
 
   if (document.readyState === "loading") {
