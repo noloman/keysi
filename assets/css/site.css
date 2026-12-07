@@ -1931,3 +1931,7 @@ footer.site-footer::before {
 .quiz-verdict { margin: 8px 0 18px; font-size: 1.1rem; color: var(--text-secondary); }
 .quiz-status { margin-top: 10px; word-break: break-word; }
 .quiz-after { margin-top: 24px; }
+
+/* "As heard on" credit under the hero (Mac Geek Gab 1171, 2026-12-07). */
+.heard-on { text-align: center; margin-block: 8px 0; font-size: 0.9rem; color: var(--muted, #6e6e73); }
+.heard-on a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
