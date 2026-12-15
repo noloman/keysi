@@ -1,0 +1,486 @@
+{
+  "id": "loom",
+  "name": {
+    "en": "Loom",
+    "es": "Loom",
+    "fr": "Loom",
+    "de": "Loom",
+    "it": "Loom",
+    "pt-BR": "Loom",
+    "ja": "Loom",
+    "zh-Hans": "Loom",
+    "ko": "Loom",
+    "nl": "Loom",
+    "sv": "Loom",
+    "da": "Loom",
+    "nb": "Loom",
+    "fi": "Loom",
+    "pl": "Loom",
+    "hi": "Loom",
+    "zh-Hant": "Loom"
+  },
+  "match": {
+    "bundleIDs": [
+      "com.loom.desktop"
+    ],
+    "processNames": [],
+    "hosts": [
+      "loom.com"
+    ]
+  },
+  "mode": "augment",
+  "priority": 0,
+  "groups": [
+    {
+      "title": {
+        "en": "Recording (desktop app)",
+        "es": "Grabación (app de escritorio)",
+        "fr": "Enregistrement (app de bureau)",
+        "de": "Aufnahme (Desktop-App)",
+        "it": "Registrazione (app desktop)",
+        "pt-BR": "Gravação (app de desktop)",
+        "ja": "録画 (デスクトップ アプリ)",
+        "zh-Hans": "录制（桌面应用）",
+        "ko": "녹화(데스크톱 앱)",
+        "nl": "Opname (desktop-app)",
+        "sv": "Inspelning (skrivbordsappen)",
+        "da": "Optagelse (desktop-appen)",
+        "nb": "Opptak (skrivebordsappen)",
+        "fi": "Tallennus (työpöytäsovellus)",
+        "pl": "Nagrywanie (aplikacja na komputer)",
+        "hi": "रिकॉर्डिंग (डेस्कटॉप ऐप)",
+        "zh-Hant": "錄製（桌面 App）"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Record display",
+            "es": "Grabar la pantalla",
+            "fr": "Enregistrer l'écran",
+            "de": "Bildschirm aufnehmen",
+            "it": "Registra lo schermo",
+            "pt-BR": "Gravar a tela",
+            "ja": "ディスプレイを録画",
+            "zh-Hans": "录制显示器",
+            "ko": "디스플레이 녹화",
+            "nl": "Scherm opnemen",
+            "sv": "Spela in skärmen",
+            "da": "Optag skærmen",
+            "nb": "Ta opp skjermen",
+            "fi": "Tallenna näyttö",
+            "pl": "Nagraj ekran",
+            "hi": "डिस्प्ले रिकॉर्ड करें",
+            "zh-Hant": "錄製顯示器"
+          },
+          "keys": "alt+shift+1"
+        },
+        {
+          "title": {
+            "en": "Record window",
+            "es": "Grabar una ventana",
+            "fr": "Enregistrer une fenêtre",
+            "de": "Fenster aufnehmen",
+            "it": "Registra una finestra",
+            "pt-BR": "Gravar uma janela",
+            "ja": "ウィンドウを録画",
+            "zh-Hans": "录制窗口",
+            "ko": "창 녹화",
+            "nl": "Venster opnemen",
+            "sv": "Spela in ett fönster",
+            "da": "Optag et vindue",
+            "nb": "Ta opp et vindu",
+            "fi": "Tallenna ikkuna",
+            "pl": "Nagraj okno",
+            "hi": "विंडो रिकॉर्ड करें",
+            "zh-Hant": "錄製視窗"
+          },
+          "keys": "alt+shift+2"
+        },
+        {
+          "title": {
+            "en": "Record custom size",
+            "es": "Grabar un tamaño personalizado",
+            "fr": "Enregistrer une taille personnalisée",
+            "de": "Benutzerdefinierte Größe aufnehmen",
+            "it": "Registra una dimensione personalizzata",
+            "pt-BR": "Gravar um tamanho personalizado",
+            "ja": "カスタム サイズを録画",
+            "zh-Hans": "录制自定义大小",
+            "ko": "사용자 지정 크기 녹화",
+            "nl": "Aangepast formaat opnemen",
+            "sv": "Spela in anpassad storlek",
+            "da": "Optag en brugerdefineret størrelse",
+            "nb": "Ta opp egendefinert størrelse",
+            "fi": "Tallenna mukautettu koko",
+            "pl": "Nagraj niestandardowy rozmiar",
+            "hi": "कस्टम आकार रिकॉर्ड करें",
+            "zh-Hant": "錄製自訂大小"
+          },
+          "keys": "alt+shift+3"
+        },
+        {
+          "title": {
+            "en": "Record camera only",
+            "es": "Grabar solo la cámara",
+            "fr": "Enregistrer la caméra uniquement",
+            "de": "Nur Kamera aufnehmen",
+            "it": "Registra solo la fotocamera",
+            "pt-BR": "Gravar somente a câmera",
+            "ja": "カメラのみを録画",
+            "zh-Hans": "仅录制摄像头",
+            "ko": "카메라만 녹화",
+            "nl": "Alleen camera opnemen",
+            "sv": "Spela bara in kameran",
+            "da": "Optag kun kameraet",
+            "nb": "Ta bare opp kameraet",
+            "fi": "Tallenna vain kamera",
+            "pl": "Nagraj tylko kamerę",
+            "hi": "केवल कैमरा रिकॉर्ड करें",
+            "zh-Hant": "僅錄製相機"
+          },
+          "keys": "alt+shift+4"
+        },
+        {
+          "title": {
+            "en": "Start, pause or resume recording",
+            "es": "Iniciar, pausar o reanudar la grabación",
+            "fr": "Démarrer, mettre en pause ou reprendre l'enregistrement",
+            "de": "Aufnahme starten, pausieren oder fortsetzen",
+            "it": "Avvia, metti in pausa o riprendi la registrazione",
+            "pt-BR": "Iniciar, pausar ou retomar a gravação",
+            "ja": "録画の開始、一時停止、再開",
+            "zh-Hans": "开始、暂停或继续录制",
+            "ko": "녹화 시작, 일시중지 또는 다시 시작",
+            "nl": "Opname starten, onderbreken of hervatten",
+            "sv": "Starta, pausa eller återuppta inspelningen",
+            "da": "Start, sæt på pause eller genoptag optagelsen",
+            "nb": "Start, pause eller gjenoppta opptaket",
+            "fi": "Aloita, keskeytä tai jatka tallennusta",
+            "pl": "Rozpocznij, wstrzymaj lub wznów nagrywanie",
+            "hi": "रिकॉर्डिंग शुरू करें, रोकें या फिर शुरू करें",
+            "zh-Hant": "開始、暫停或繼續錄製"
+          },
+          "keys": "ctrl+alt+r"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Recording (Chrome extension)",
+        "es": "Grabación (extensión de Chrome)",
+        "fr": "Enregistrement (extension Chrome)",
+        "de": "Aufnahme (Chrome-Erweiterung)",
+        "it": "Registrazione (estensione di Chrome)",
+        "pt-BR": "Gravação (extensão do Chrome)",
+        "ja": "録画 (Chrome 拡張機能)",
+        "zh-Hans": "录制（Chrome 扩展程序）",
+        "ko": "녹화(Chrome 확장 프로그램)",
+        "nl": "Opname (Chrome-extensie)",
+        "sv": "Inspelning (Chrome-tillägget)",
+        "da": "Optagelse (Chrome-udvidelsen)",
+        "nb": "Opptak (Chrome-utvidelsen)",
+        "fi": "Tallennus (Chrome-laajennus)",
+        "pl": "Nagrywanie (rozszerzenie Chrome)",
+        "hi": "रिकॉर्डिंग (Chrome एक्सटेंशन)",
+        "zh-Hant": "錄製（Chrome 擴充功能）"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Activate the extension",
+            "es": "Activar la extensión",
+            "fr": "Activer l'extension",
+            "de": "Erweiterung aktivieren",
+            "it": "Attiva l'estensione",
+            "pt-BR": "Ativar a extensão",
+            "ja": "拡張機能を有効にする",
+            "zh-Hans": "激活扩展程序",
+            "ko": "확장 프로그램 활성화",
+            "nl": "De extensie activeren",
+            "sv": "Aktivera tillägget",
+            "da": "Aktivér udvidelsen",
+            "nb": "Aktiver utvidelsen",
+            "fi": "Aktivoi laajennus",
+            "pl": "Aktywuj rozszerzenie",
+            "hi": "एक्सटेंशन सक्रिय करें",
+            "zh-Hant": "啟用擴充功能"
+          },
+          "keys": "alt+shift+l"
+        },
+        {
+          "title": {
+            "en": "Pause or resume recording",
+            "es": "Pausar o reanudar la grabación",
+            "fr": "Mettre en pause ou reprendre l'enregistrement",
+            "de": "Aufnahme pausieren oder fortsetzen",
+            "it": "Metti in pausa o riprendi la registrazione",
+            "pt-BR": "Pausar ou retomar a gravação",
+            "ja": "録画の一時停止または再開",
+            "zh-Hans": "暂停或继续录制",
+            "ko": "녹화 일시중지 또는 다시 시작",
+            "nl": "Opname onderbreken of hervatten",
+            "sv": "Pausa eller återuppta inspelningen",
+            "da": "Sæt optagelsen på pause eller genoptag den",
+            "nb": "Sett opptaket på pause eller gjenoppta det",
+            "fi": "Keskeytä tai jatka tallennusta",
+            "pl": "Wstrzymaj lub wznów nagrywanie",
+            "hi": "रिकॉर्डिंग रोकें या फिर शुरू करें",
+            "zh-Hant": "暫停或繼續錄製"
+          },
+          "keys": "alt+shift+p"
+        },
+        {
+          "title": {
+            "en": "Cancel recording",
+            "es": "Cancelar la grabación",
+            "fr": "Annuler l'enregistrement",
+            "de": "Aufnahme abbrechen",
+            "it": "Annulla la registrazione",
+            "pt-BR": "Cancelar a gravação",
+            "ja": "録画をキャンセル",
+            "zh-Hans": "取消录制",
+            "ko": "녹화 취소",
+            "nl": "Opname annuleren",
+            "sv": "Avbryt inspelningen",
+            "da": "Annuller optagelsen",
+            "nb": "Avbryt opptaket",
+            "fi": "Peruuta tallennus",
+            "pl": "Anuluj nagrywanie",
+            "hi": "रिकॉर्डिंग रद्द करें",
+            "zh-Hant": "取消錄製"
+          },
+          "keys": "alt+shift+c"
+        },
+        {
+          "title": {
+            "en": "Quick restart",
+            "es": "Reinicio rápido",
+            "fr": "Redémarrage rapide",
+            "de": "Schneller Neustart",
+            "it": "Riavvio rapido",
+            "pt-BR": "Reinício rápido",
+            "ja": "クイック再開",
+            "zh-Hans": "快速重新开始",
+            "ko": "빠른 다시 시작",
+            "nl": "Snel opnieuw beginnen",
+            "sv": "Snabb omstart",
+            "da": "Hurtig genstart",
+            "nb": "Rask omstart",
+            "fi": "Pikauudelleenkäynnistys",
+            "pl": "Szybki restart",
+            "hi": "त्वरित पुनः आरंभ",
+            "zh-Hant": "快速重新開始"
+          },
+          "keys": "alt+shift+r"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Watching a video",
+        "es": "Ver un vídeo",
+        "fr": "Regarder une vidéo",
+        "de": "Video ansehen",
+        "it": "Guardare un video",
+        "pt-BR": "Assistir a um vídeo",
+        "ja": "動画の視聴",
+        "zh-Hans": "观看视频",
+        "ko": "동영상 시청",
+        "nl": "Een video bekijken",
+        "sv": "Titta på en video",
+        "da": "Se en video",
+        "nb": "Se en video",
+        "fi": "Videon katselu",
+        "pl": "Oglądanie wideo",
+        "hi": "वीडियो देखना",
+        "zh-Hant": "觀看影片"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Jump forward 6 seconds",
+            "es": "Avanzar 6 segundos",
+            "fr": "Avancer de 6 secondes",
+            "de": "6 Sekunden vorspringen",
+            "it": "Avanti di 6 secondi",
+            "pt-BR": "Avançar 6 segundos",
+            "ja": "6 秒進む",
+            "zh-Hans": "快进 6 秒",
+            "ko": "6초 앞으로",
+            "nl": "6 seconden vooruitspringen",
+            "sv": "Hoppa framåt 6 sekunder",
+            "da": "Spring 6 sekunder frem",
+            "nb": "Hopp 6 sekunder frem",
+            "fi": "Siirry 6 sekuntia eteenpäin",
+            "pl": "Przewiń o 6 sekund do przodu",
+            "hi": "6 सेकंड आगे जाएँ",
+            "zh-Hant": "快轉 6 秒"
+          },
+          "keys": "→ / L",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Jump back 6 seconds",
+            "es": "Retroceder 6 segundos",
+            "fr": "Reculer de 6 secondes",
+            "de": "6 Sekunden zurückspringen",
+            "it": "Indietro di 6 secondi",
+            "pt-BR": "Voltar 6 segundos",
+            "ja": "6 秒戻る",
+            "zh-Hans": "快退 6 秒",
+            "ko": "6초 뒤로",
+            "nl": "6 seconden terugspringen",
+            "sv": "Hoppa bakåt 6 sekunder",
+            "da": "Spring 6 sekunder tilbage",
+            "nb": "Hopp 6 sekunder tilbake",
+            "fi": "Siirry 6 sekuntia taaksepäin",
+            "pl": "Przewiń o 6 sekund do tyłu",
+            "hi": "6 सेकंड पीछे जाएँ",
+            "zh-Hant": "倒轉 6 秒"
+          },
+          "keys": "← / J",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Step forward 1 second",
+            "es": "Avanzar 1 segundo",
+            "fr": "Avancer de 1 seconde",
+            "de": "1 Sekunde vorwärts",
+            "it": "Avanti di 1 secondo",
+            "pt-BR": "Avançar 1 segundo",
+            "ja": "1 秒進む",
+            "zh-Hans": "前进 1 秒",
+            "ko": "1초 앞으로",
+            "nl": "1 seconde vooruit",
+            "sv": "Stega framåt 1 sekund",
+            "da": "Gå 1 sekund frem",
+            "nb": "Gå 1 sekund frem",
+            "fi": "Siirry 1 sekunti eteenpäin",
+            "pl": "Przejdź o 1 sekundę do przodu",
+            "hi": "1 सेकंड आगे बढ़ें",
+            "zh-Hant": "前進 1 秒"
+          },
+          "keys": ".",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Step back 1 second",
+            "es": "Retroceder 1 segundo",
+            "fr": "Reculer de 1 seconde",
+            "de": "1 Sekunde zurück",
+            "it": "Indietro di 1 secondo",
+            "pt-BR": "Voltar 1 segundo",
+            "ja": "1 秒戻る",
+            "zh-Hans": "后退 1 秒",
+            "ko": "1초 뒤로",
+            "nl": "1 seconde terug",
+            "sv": "Stega bakåt 1 sekund",
+            "da": "Gå 1 sekund tilbage",
+            "nb": "Gå 1 sekund tilbake",
+            "fi": "Siirry 1 sekunti taaksepäin",
+            "pl": "Przejdź o 1 sekundę do tyłu",
+            "hi": "1 सेकंड पीछे जाएँ",
+            "zh-Hant": "後退 1 秒"
+          },
+          "keys": ",",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Play or pause",
+            "es": "Reproducir o pausar",
+            "fr": "Lecture ou pause",
+            "de": "Wiedergabe oder Pause",
+            "it": "Riproduci o metti in pausa",
+            "pt-BR": "Reproduzir ou pausar",
+            "ja": "再生/一時停止",
+            "zh-Hans": "播放或暂停",
+            "ko": "재생 또는 일시 중지",
+            "nl": "Afspelen of pauzeren",
+            "sv": "Spela eller pausa",
+            "da": "Afspil eller sæt på pause",
+            "nb": "Spill av eller pause",
+            "fi": "Toista tai keskeytä",
+            "pl": "Odtwórz lub wstrzymaj",
+            "hi": "चलाएं या रोकें",
+            "zh-Hant": "播放或暫停"
+          },
+          "keys": "K / Space",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Toggle full screen",
+            "es": "Activar o desactivar pantalla completa",
+            "fr": "Activer/désactiver le plein écran",
+            "de": "Vollbild ein/aus",
+            "it": "Attiva/disattiva schermo intero",
+            "pt-BR": "Ativar/desativar tela cheia",
+            "ja": "フルスクリーンの切り替え",
+            "zh-Hans": "切换全屏幕",
+            "ko": "전체 화면 전환",
+            "nl": "Volledig scherm aan- of uitzetten",
+            "sv": "Växla helskärm",
+            "da": "Skift fuld skærm",
+            "nb": "Slå fullskjerm av eller på",
+            "fi": "Vaihda koko näytön tila",
+            "pl": "Przełącz pełny ekran",
+            "hi": "फ़ुल स्क्रीन बदलें",
+            "zh-Hant": "切換全螢幕"
+          },
+          "keys": "F",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Volume up",
+            "es": "Subir el volumen",
+            "fr": "Augmenter le volume",
+            "de": "Lauter",
+            "it": "Alza il volume",
+            "pt-BR": "Aumentar o volume",
+            "ja": "音量を上げる",
+            "zh-Hans": "调高音量",
+            "ko": "볼륨 높이기",
+            "nl": "Volume omhoog",
+            "sv": "Höj volymen",
+            "da": "Skru op for lyden",
+            "nb": "Øk volumet",
+            "fi": "Äänenvoimakkuus ylös",
+            "pl": "Zwiększ głośność",
+            "hi": "वॉल्यूम बढ़ाएं",
+            "zh-Hant": "調高音量"
+          },
+          "keys": "↑",
+          "raw": true
+        },
+        {
+          "title": {
+            "en": "Volume down",
+            "es": "Bajar el volumen",
+            "fr": "Diminuer le volume",
+            "de": "Leiser",
+            "it": "Abbassa il volume",
+            "pt-BR": "Diminuir o volume",
+            "ja": "音量を下げる",
+            "zh-Hans": "调低音量",
+            "ko": "볼륨 낮추기",
+            "nl": "Volume omlaag",
+            "sv": "Sänk volymen",
+            "da": "Skru ned for lyden",
+            "nb": "Reduser volumet",
+            "fi": "Äänenvoimakkuus alas",
+            "pl": "Zmniejsz głośność",
+            "hi": "वॉल्यूम घटाएं",
+            "zh-Hant": "調低音量"
+          },
+          "keys": "↓",
+          "raw": true
+        }
+      ]
+    }
+  ]
+}

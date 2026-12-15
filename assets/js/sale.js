@@ -1,4 +1,5 @@
-/* Keysi marketing site — Black Friday 2026 offer.
+/* Keysi marketing site — the current dated sale ("New Year, new shortcuts" 2027;
+ * Black Friday 2026 ran from this same file).
  *
  * ONE WINDOW, TWO GUARDS. The banner only appears between SALE_START and
  * SALE_END (UTC), decided in the visitor's browser, so nothing has to be
@@ -12,22 +13,24 @@
  * showing the old price struck through. The base price in the HTML never
  * changes, so site-check's price guard and the structured data stay right.
  *
- * The app runs the same sale from 1.0.37 (PromoOffer in
- * Keysi/Core/LicenseConfig.swift), and LicenseConfigTests reads CODE,
+ * The app runs the same sale (PromoOffer.newYear2027 in
+ * Keysi/Core/LicenseConfig.swift, shipped in the December release), and LicenseConfigTests reads CODE,
  * SALE_PRICE, FULL_PRICE, SALE_START and SALE_END back from this file, so
  * keep their exact shape.
  *
- * To run another sale: change the constants below, the app's PromoOffer and
- * the Gumroad code.
+ * To run another sale: change the constants and TEXT below, add a PromoOffer
+ * to the app (with its own Occasion and note) and create the Gumroad code.
  * To remove this one for good: delete this file and its <script> tags.
  * No analytics event, same reason as copy.js: privacy.html promises nothing else.
  */
 (function () {
   "use strict";
 
-  var SALE_START = Date.UTC(2026, 10, 24, 0, 0, 0);  // Tue 24 Nov 2026
-  var SALE_END = Date.UTC(2026, 11, 1, 8, 0, 0);     // Cyber Monday ends 1 Dec 08:00 UTC (midnight Pacific)
-  var CODE = "BLACKFRIDAY26";
+  var SALE_START = Date.UTC(2027, 0, 4, 0, 0, 0);   // Mon 4 Jan 2027
+  var SALE_END = Date.UTC(2027, 0, 11, 8, 0, 0);    // Sun 10 Jan ends 11 Jan 08:00 UTC (midnight Pacific)
+  var CODE = "NEWYEAR27";
+  var NAME = "New Year offer";        // the bar's accessible name
+  var CAMPAIGN = "new_year_banner";   // utm_campaign of the bar's link
   var SALE_PRICE = "$10.49";
   var FULL_PRICE = "$14.99";
 
@@ -39,11 +42,11 @@
   if (!preview && (now < SALE_START || now >= SALE_END)) return;
 
   var TEXT = {
-    en: { msg: "Black Friday: Keysi Pro is 30% off, " + SALE_PRICE + " once, through Cyber Monday.", cta: "Get Pro for " + SALE_PRICE, free: "The free overlay stays free." },
-    es: { msg: "Black Friday: Keysi Pro con un 30% de descuento, " + SALE_PRICE + " una sola vez, hasta el Cyber Monday.", cta: "Conseguir Pro por " + SALE_PRICE, free: "El panel gratuito sigue siendo gratis." },
-    de: { msg: "Black Friday: Keysi Pro mit 30 % Rabatt, " + SALE_PRICE + " einmalig, bis Cyber Monday.", cta: "Pro für " + SALE_PRICE, free: "Das kostenlose Overlay bleibt kostenlos." },
-    fr: { msg: "Black Friday : Keysi Pro à -30 %, " + SALE_PRICE + " une seule fois, jusqu'au Cyber Monday.", cta: "Obtenir Pro pour " + SALE_PRICE, free: "L'overlay gratuit reste gratuit." },
-    ja: { msg: "ブラックフライデー: Keysi Pro が30%オフ、" + SALE_PRICE + "（買い切り）、サイバーマンデーまで。", cta: SALE_PRICE + " で Pro を入手", free: "無料のオーバーレイはこれからも無料です。" }
+    en: { msg: "New Year, new shortcuts: Keysi Pro is 30% off, " + SALE_PRICE + " once, until Sunday 10 January.", cta: "Get Pro for " + SALE_PRICE, free: "The free overlay stays free." },
+    es: { msg: "Año nuevo, atajos nuevos: Keysi Pro con un 30% de descuento, " + SALE_PRICE + " una sola vez, hasta el domingo 10 de enero.", cta: "Conseguir Pro por " + SALE_PRICE, free: "El panel gratuito sigue siendo gratis." },
+    de: { msg: "Neues Jahr, neue Tastaturkurzbefehle: Keysi Pro mit 30 % Rabatt, " + SALE_PRICE + " einmalig, bis Sonntag, 10. Januar.", cta: "Pro für " + SALE_PRICE, free: "Das kostenlose Overlay bleibt kostenlos." },
+    fr: { msg: "Nouvelle année, nouveaux raccourcis : Keysi Pro à -30 %, " + SALE_PRICE + " une seule fois, jusqu'au dimanche 10 janvier.", cta: "Obtenir Pro pour " + SALE_PRICE, free: "L'overlay gratuit reste gratuit." },
+    ja: { msg: "新年、新しいショートカット: Keysi Pro が30%オフ、" + SALE_PRICE + "（買い切り）、1月10日（日）まで。", cta: SALE_PRICE + " で Pro を入手", free: "無料のオーバーレイはこれからも無料です。" }
   };
   var lang = (document.documentElement.lang || "en").slice(0, 2);
   var t = TEXT[lang] || TEXT.en;
@@ -59,7 +62,7 @@
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       a.href = withCode(a.getAttribute("href"));
-      if (!buy) buy = a.href.replace(/utm_campaign=[^&]*/, "utm_campaign=black_friday_banner");
+      if (!buy) buy = a.href.replace(/utm_campaign=[^&]*/, "utm_campaign=" + CAMPAIGN);
     }
     // Most pages (shortcut pages, comparisons, guides) have no Gumroad link
     // of their own: they send people to the home page's pricing section.
@@ -69,13 +72,13 @@
     // URL, the way analytics.js does it, so locale pages find it too.
     if (!buy) {
       var root = SELF && SELF.src ? SELF.src.replace(/assets\/js\/sale\.js(\?.*)?$/, "") : "";
-      buy = root + "?utm_source=keysi-site&utm_medium=website&utm_campaign=black_friday_banner#pricing";
+      buy = root + "?utm_source=keysi-site&utm_medium=website&utm_campaign=" + CAMPAIGN + "#pricing";
     }
 
     var bar = document.createElement("div");
     bar.className = "sale-bar";
     bar.setAttribute("role", "region");
-    bar.setAttribute("aria-label", "Black Friday offer");
+    bar.setAttribute("aria-label", NAME);
     var p = document.createElement("p");
     p.textContent = t.msg + " " + t.free + " ";
     var btn = document.createElement("a");

@@ -17,7 +17,8 @@
 - Includes: Shortcut Coach reminders, unlimited Practice, learning plans,
   progress, weekly digest, desktop-picture shortcut export, and integrations
   with Raycast, Alfred, Shortcuts and the terminal. Adding a suggested macOS App
-  Shortcut in one click, Shortcut Health fixes, and Ask Keysi (find a menu
+  Shortcut in one click, Set Shortcut on any menu command in the overlay (choose your own key,
+  checked against macOS and other apps), Shortcut Health fixes, and Ask Keysi (find a menu
   command by describing it, with Apple Intelligence on the Mac), and the
   Practice and Progress desktop widgets.
 - Subscription: none.

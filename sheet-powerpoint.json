@@ -1,0 +1,873 @@
+{
+  "id": "powerpoint",
+  "name": {
+    "en": "PowerPoint",
+    "es": "PowerPoint",
+    "fr": "PowerPoint",
+    "de": "PowerPoint",
+    "it": "PowerPoint",
+    "pt-BR": "PowerPoint",
+    "ja": "PowerPoint",
+    "zh-Hans": "PowerPoint",
+    "ko": "PowerPoint",
+    "nl": "PowerPoint",
+    "sv": "PowerPoint",
+    "da": "PowerPoint",
+    "nb": "PowerPoint",
+    "fi": "PowerPoint",
+    "pl": "PowerPoint",
+    "hi": "PowerPoint",
+    "zh-Hant": "PowerPoint"
+  },
+  "match": {
+    "bundleIDs": [
+      "com.microsoft.Powerpoint"
+    ],
+    "processNames": []
+  },
+  "mode": "augment",
+  "priority": 0,
+  "groups": [
+    {
+      "title": {
+        "en": "Slides",
+        "es": "Diapositivas",
+        "fr": "Diapositives",
+        "de": "Folien",
+        "it": "Diapositive",
+        "pt-BR": "Slides",
+        "ja": "スライド",
+        "zh-Hans": "幻灯片",
+        "ko": "슬라이드",
+        "nl": "Dia's",
+        "sv": "Bilder",
+        "da": "Dias",
+        "nb": "Lysbilder",
+        "fi": "Diat",
+        "pl": "Slajdy",
+        "hi": "स्लाइड",
+        "zh-Hant": "投影片"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "New slide",
+            "es": "Nueva diapositiva",
+            "fr": "Nouvelle diapositive",
+            "de": "Neue Folie",
+            "it": "Nuova diapositiva",
+            "pt-BR": "Novo slide",
+            "ja": "新しいスライド",
+            "zh-Hans": "新建幻灯片",
+            "ko": "새 슬라이드",
+            "nl": "Nieuwe dia",
+            "sv": "Ny bild",
+            "da": "Nyt dias",
+            "nb": "Nytt lysbilde",
+            "fi": "Uusi dia",
+            "pl": "Nowy slajd",
+            "hi": "नई स्लाइड",
+            "zh-Hant": "新增投影片"
+          },
+          "keys": "shift+cmd+n"
+        },
+        {
+          "title": {
+            "en": "Duplicate the slide",
+            "es": "Duplicar la diapositiva",
+            "fr": "Dupliquer la diapositive",
+            "de": "Folie duplizieren",
+            "it": "Duplica la diapositiva",
+            "pt-BR": "Duplicar o slide",
+            "ja": "スライドを複製",
+            "zh-Hans": "复制幻灯片",
+            "ko": "슬라이드 복제",
+            "nl": "Dia dupliceren",
+            "sv": "Duplicera bilden",
+            "da": "Duplikér diaset",
+            "nb": "Dupliser lysbildet",
+            "fi": "Monista dia",
+            "pl": "Duplikuj slajd",
+            "hi": "स्लाइड की कॉपी बनाएँ",
+            "zh-Hant": "複製投影片"
+          },
+          "keys": "shift+cmd+d"
+        },
+        {
+          "title": {
+            "en": "Format the slide background",
+            "es": "Dar formato al fondo de la diapositiva",
+            "fr": "Mettre en forme l'arrière-plan de la diapositive",
+            "de": "Folienhintergrund formatieren",
+            "it": "Formatta lo sfondo della diapositiva",
+            "pt-BR": "Formatar o plano de fundo do slide",
+            "ja": "スライドの背景を書式設定",
+            "zh-Hans": "设置幻灯片背景格式",
+            "ko": "슬라이드 배경 서식",
+            "nl": "Dia-achtergrond opmaken",
+            "sv": "Formatera bildbakgrunden",
+            "da": "Formatér diasbaggrunden",
+            "nb": "Formater lysbildebakgrunnen",
+            "fi": "Muotoile dian tausta",
+            "pl": "Formatuj tło slajdu",
+            "hi": "स्लाइड बैकग्राउंड फ़ॉर्मैट करें",
+            "zh-Hant": "設定投影片背景格式"
+          },
+          "keys": "shift+cmd+2"
+        },
+        {
+          "title": {
+            "en": "Move the slide up",
+            "es": "Subir la diapositiva",
+            "fr": "Monter la diapositive",
+            "de": "Folie nach oben verschieben",
+            "it": "Sposta la diapositiva in su",
+            "pt-BR": "Mover o slide para cima",
+            "ja": "スライドを上へ移動",
+            "zh-Hans": "上移幻灯片",
+            "ko": "슬라이드 위로 이동",
+            "nl": "Dia omhoog verplaatsen",
+            "sv": "Flytta bilden uppåt",
+            "da": "Flyt diaset op",
+            "nb": "Flytt lysbildet opp",
+            "fi": "Siirrä diaa ylös",
+            "pl": "Przesuń slajd w górę",
+            "hi": "स्लाइड को ऊपर ले जाएँ",
+            "zh-Hant": "上移投影片"
+          },
+          "keys": "cmd+up"
+        },
+        {
+          "title": {
+            "en": "Move the slide down",
+            "es": "Bajar la diapositiva",
+            "fr": "Descendre la diapositive",
+            "de": "Folie nach unten verschieben",
+            "it": "Sposta la diapositiva in giù",
+            "pt-BR": "Mover o slide para baixo",
+            "ja": "スライドを下へ移動",
+            "zh-Hans": "下移幻灯片",
+            "ko": "슬라이드 아래로 이동",
+            "nl": "Dia omlaag verplaatsen",
+            "sv": "Flytta bilden nedåt",
+            "da": "Flyt diaset ned",
+            "nb": "Flytt lysbildet ned",
+            "fi": "Siirrä diaa alas",
+            "pl": "Przesuń slajd w dół",
+            "hi": "स्लाइड को नीचे ले जाएँ",
+            "zh-Hant": "下移投影片"
+          },
+          "keys": "cmd+down"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Objects",
+        "es": "Objetos",
+        "fr": "Objets",
+        "de": "Objekte",
+        "it": "Oggetti",
+        "pt-BR": "Objetos",
+        "ja": "オブジェクト",
+        "zh-Hans": "对象",
+        "ko": "개체",
+        "nl": "Objecten",
+        "sv": "Objekt",
+        "da": "Objekter",
+        "nb": "Objekter",
+        "fi": "Objektit",
+        "pl": "Obiekty",
+        "hi": "ऑब्जेक्ट",
+        "zh-Hant": "物件"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Group selection",
+            "es": "Agrupar selección",
+            "fr": "Grouper la sélection",
+            "de": "Auswahl gruppieren",
+            "it": "Raggruppa selezione",
+            "pt-BR": "Agrupar seleção",
+            "ja": "選択をグループ化",
+            "zh-Hans": "编组所选",
+            "ko": "선택 그룹화",
+            "nl": "Selectie groeperen",
+            "sv": "Gruppera markeringen",
+            "da": "Gruppér markeringen",
+            "nb": "Grupper markeringen",
+            "fi": "Ryhmitä valinta",
+            "pl": "Grupuj zaznaczenie",
+            "hi": "चयन को समूहबद्ध करें",
+            "zh-Hant": "將選取項目群組"
+          },
+          "keys": "alt+cmd+g"
+        },
+        {
+          "title": {
+            "en": "Ungroup",
+            "es": "Desagrupar",
+            "fr": "Dégrouper",
+            "de": "Gruppierung aufheben",
+            "it": "Separa gruppo",
+            "pt-BR": "Desagrupar",
+            "ja": "グループ解除",
+            "zh-Hans": "取消编组",
+            "ko": "그룹 해제",
+            "nl": "Groepering opheffen",
+            "sv": "Avgruppera",
+            "da": "Opløs gruppe",
+            "nb": "Løs opp gruppe",
+            "fi": "Pura ryhmitys",
+            "pl": "Rozgrupuj",
+            "hi": "समूह हटाएँ",
+            "zh-Hant": "取消群組"
+          },
+          "keys": "alt+shift+cmd+g"
+        },
+        {
+          "title": {
+            "en": "Bring to front",
+            "es": "Traer al frente",
+            "fr": "Mettre au premier plan",
+            "de": "In den Vordergrund",
+            "it": "Porta in primo piano",
+            "pt-BR": "Trazer para frente",
+            "ja": "最前面へ",
+            "zh-Hans": "置于顶层",
+            "ko": "맨 앞으로",
+            "nl": "Naar voren halen",
+            "sv": "Flytta längst fram",
+            "da": "Flyt forrest",
+            "nb": "Flytt fremst",
+            "fi": "Tuo eteen",
+            "pl": "Przenieś na wierzch",
+            "hi": "सबसे आगे लाएँ",
+            "zh-Hant": "移至最上層"
+          },
+          "keys": "shift+cmd+f"
+        },
+        {
+          "title": {
+            "en": "Send to back",
+            "es": "Enviar al fondo",
+            "fr": "Mettre à l'arrière-plan",
+            "de": "In den Hintergrund",
+            "it": "Porta in fondo",
+            "pt-BR": "Enviar para trás",
+            "ja": "最背面へ",
+            "zh-Hans": "置于底层",
+            "ko": "맨 뒤로",
+            "nl": "Naar achteren sturen",
+            "sv": "Flytta längst bak",
+            "da": "Flyt bagerst",
+            "nb": "Flytt bakerst",
+            "fi": "Vie taakse",
+            "pl": "Przenieś na spód",
+            "hi": "सबसे पीछे भेजें",
+            "zh-Hant": "移至最下層"
+          },
+          "keys": "shift+cmd+b"
+        },
+        {
+          "title": {
+            "en": "Bring forward",
+            "es": "Traer adelante",
+            "fr": "Avancer d'un plan",
+            "de": "Eine Ebene nach vorne",
+            "it": "Porta avanti",
+            "pt-BR": "Trazer para frente",
+            "ja": "前面へ",
+            "zh-Hans": "上移一层",
+            "ko": "앞으로 가져오기",
+            "nl": "Naar voren halen",
+            "sv": "Flytta framåt",
+            "da": "Flyt frem",
+            "nb": "Flytt fremover",
+            "fi": "Tuo eteenpäin",
+            "pl": "Przenieś do przodu",
+            "hi": "आगे लाएँ",
+            "zh-Hant": "上移一層"
+          },
+          "keys": "alt+shift+cmd+f"
+        },
+        {
+          "title": {
+            "en": "Send backward",
+            "es": "Enviar atrás",
+            "fr": "Reculer d'un plan",
+            "de": "Eine Ebene nach hinten",
+            "it": "Porta indietro",
+            "pt-BR": "Enviar para trás",
+            "ja": "背面へ",
+            "zh-Hans": "下移一层",
+            "ko": "뒤로 보내기",
+            "nl": "Naar achteren sturen",
+            "sv": "Flytta bakåt",
+            "da": "Flyt tilbage",
+            "nb": "Flytt bakover",
+            "fi": "Vie taaksepäin",
+            "pl": "Przenieś do tyłu",
+            "hi": "पीछे भेजें",
+            "zh-Hant": "下移一層"
+          },
+          "keys": "alt+shift+cmd+b"
+        },
+        {
+          "title": {
+            "en": "Rotate 15° clockwise",
+            "es": "Girar 15° en sentido horario",
+            "fr": "Pivoter de 15° dans le sens horaire",
+            "de": "Um 15° im Uhrzeigersinn drehen",
+            "it": "Ruota di 15° in senso orario",
+            "pt-BR": "Girar 15° no sentido horário",
+            "ja": "時計回りに15°回転",
+            "zh-Hans": "顺时针旋转 15°",
+            "ko": "시계 방향으로 15° 회전",
+            "nl": "15° rechtsom draaien",
+            "sv": "Rotera 15° medurs",
+            "da": "Roter 15° med uret",
+            "nb": "Roter 15° med klokken",
+            "fi": "Kierrä 15° myötäpäivään",
+            "pl": "Obróć o 15° w prawo",
+            "hi": "दक्षिणावर्त 15° घुमाएँ",
+            "zh-Hant": "順時針旋轉 15°"
+          },
+          "keys": "alt+right"
+        },
+        {
+          "title": {
+            "en": "Rotate 15° counterclockwise",
+            "es": "Girar 15° en sentido antihorario",
+            "fr": "Pivoter de 15° dans le sens antihoraire",
+            "de": "Um 15° gegen den Uhrzeigersinn drehen",
+            "it": "Ruota di 15° in senso antiorario",
+            "pt-BR": "Girar 15° no sentido anti-horário",
+            "ja": "反時計回りに15°回転",
+            "zh-Hans": "逆时针旋转 15°",
+            "ko": "반시계 방향으로 15° 회전",
+            "nl": "15° linksom draaien",
+            "sv": "Rotera 15° moturs",
+            "da": "Roter 15° mod uret",
+            "nb": "Roter 15° mot klokken",
+            "fi": "Kierrä 15° vastapäivään",
+            "pl": "Obróć o 15° w lewo",
+            "hi": "वामावर्त 15° घुमाएँ",
+            "zh-Hant": "逆時針旋轉 15°"
+          },
+          "keys": "alt+left"
+        },
+        {
+          "title": {
+            "en": "Format the object",
+            "es": "Dar formato al objeto",
+            "fr": "Mettre en forme l'objet",
+            "de": "Objekt formatieren",
+            "it": "Formatta l'oggetto",
+            "pt-BR": "Formatar o objeto",
+            "ja": "オブジェクトを書式設定",
+            "zh-Hans": "设置对象格式",
+            "ko": "개체 서식",
+            "nl": "Object opmaken",
+            "sv": "Formatera objektet",
+            "da": "Formatér objektet",
+            "nb": "Formater objektet",
+            "fi": "Muotoile objekti",
+            "pl": "Formatuj obiekt",
+            "hi": "ऑब्जेक्ट फ़ॉर्मैट करें",
+            "zh-Hant": "設定物件格式"
+          },
+          "keys": "shift+cmd+1"
+        },
+        {
+          "title": {
+            "en": "Copy the formatting",
+            "es": "Copiar el formato",
+            "fr": "Copier la mise en forme",
+            "de": "Formatierung kopieren",
+            "it": "Copia la formattazione",
+            "pt-BR": "Copiar a formatação",
+            "ja": "書式をコピー",
+            "zh-Hans": "复制格式",
+            "ko": "서식 복사",
+            "nl": "De opmaak kopiëren",
+            "sv": "Kopiera formateringen",
+            "da": "Kopiér formateringen",
+            "nb": "Kopier formateringen",
+            "fi": "Kopioi muotoilu",
+            "pl": "Skopiuj formatowanie",
+            "hi": "फ़ॉर्मैटिंग कॉपी करें",
+            "zh-Hant": "複製格式"
+          },
+          "keys": "shift+cmd+c"
+        },
+        {
+          "title": {
+            "en": "Paste the formatting",
+            "es": "Pegar el formato",
+            "fr": "Coller la mise en forme",
+            "de": "Formatierung einfügen",
+            "it": "Incolla la formattazione",
+            "pt-BR": "Colar a formatação",
+            "ja": "書式を貼り付け",
+            "zh-Hans": "粘贴格式",
+            "ko": "서식 붙여넣기",
+            "nl": "De opmaak plakken",
+            "sv": "Klistra in formateringen",
+            "da": "Indsæt formateringen",
+            "nb": "Lim inn formateringen",
+            "fi": "Liitä muotoilu",
+            "pl": "Wklej formatowanie",
+            "hi": "फ़ॉर्मैटिंग पेस्ट करें",
+            "zh-Hant": "貼上格式"
+          },
+          "keys": "shift+cmd+v"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Text",
+        "es": "Texto",
+        "fr": "Texte",
+        "de": "Text",
+        "it": "Testo",
+        "pt-BR": "Texto",
+        "ja": "テキスト",
+        "zh-Hans": "文本",
+        "ko": "텍스트",
+        "nl": "Tekst",
+        "sv": "Text",
+        "da": "Tekst",
+        "nb": "Tekst",
+        "fi": "Teksti",
+        "pl": "Tekst",
+        "hi": "टेक्स्ट",
+        "zh-Hant": "文字"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Increase the font size",
+            "es": "Aumentar el tamaño de fuente",
+            "fr": "Augmenter la taille de police",
+            "de": "Schrift vergrößern",
+            "it": "Aumenta la dimensione del carattere",
+            "pt-BR": "Aumentar o tamanho da fonte",
+            "ja": "フォントサイズを大きく",
+            "zh-Hans": "增大字号",
+            "ko": "글꼴 크기 키우기",
+            "nl": "Lettergrootte vergroten",
+            "sv": "Öka teckenstorleken",
+            "da": "Øg skriftstørrelsen",
+            "nb": "Øk skriftstørrelsen",
+            "fi": "Suurenna fonttikokoa",
+            "pl": "Zwiększ rozmiar czcionki",
+            "hi": "फ़ॉन्ट आकार बढ़ाएँ",
+            "zh-Hant": "放大字型"
+          },
+          "keys": "shift+cmd+>"
+        },
+        {
+          "title": {
+            "en": "Decrease the font size",
+            "es": "Reducir el tamaño de fuente",
+            "fr": "Réduire la taille de police",
+            "de": "Schrift verkleinern",
+            "it": "Riduci la dimensione del carattere",
+            "pt-BR": "Diminuir o tamanho da fonte",
+            "ja": "フォントサイズを小さく",
+            "zh-Hans": "减小字号",
+            "ko": "글꼴 크기 줄이기",
+            "nl": "Lettergrootte verkleinen",
+            "sv": "Minska teckenstorleken",
+            "da": "Mindsk skriftstørrelsen",
+            "nb": "Reduser skriftstørrelsen",
+            "fi": "Pienennä fonttikokoa",
+            "pl": "Zmniejsz rozmiar czcionki",
+            "hi": "फ़ॉन्ट आकार घटाएँ",
+            "zh-Hant": "縮小字型"
+          },
+          "keys": "shift+cmd+<"
+        },
+        {
+          "title": {
+            "en": "Open the Paragraph dialog",
+            "es": "Abrir el cuadro de diálogo Párrafo",
+            "fr": "Ouvrir la boîte de dialogue Paragraphe",
+            "de": "Dialogfeld „Absatz“ öffnen",
+            "it": "Apri la finestra Paragrafo",
+            "pt-BR": "Abrir a caixa de diálogo Parágrafo",
+            "ja": "「段落」ダイアログを開く",
+            "zh-Hans": "打开“段落”对话框",
+            "ko": "단락 대화상자 열기",
+            "nl": "Dialoogvenster Alinea openen",
+            "sv": "Öppna dialogrutan Stycke",
+            "da": "Åbn dialogboksen Afsnit",
+            "nb": "Åpne dialogboksen Avsnitt",
+            "fi": "Avaa Kappale-ikkuna",
+            "pl": "Otwórz okno Akapit",
+            "hi": "पैराग्राफ़ डायलॉग खोलें",
+            "zh-Hant": "開啟「段落」對話框"
+          },
+          "keys": "alt+cmd+m"
+        },
+        {
+          "title": {
+            "en": "Find and replace",
+            "es": "Buscar y reemplazar",
+            "fr": "Rechercher et remplacer",
+            "de": "Suchen und ersetzen",
+            "it": "Trova e sostituisci",
+            "pt-BR": "Localizar e substituir",
+            "ja": "検索と置換",
+            "zh-Hans": "查找和替换",
+            "ko": "찾기 및 바꾸기",
+            "nl": "Zoeken en vervangen",
+            "sv": "Sök och ersätt",
+            "da": "Søg og erstat",
+            "nb": "Søk og erstatt",
+            "fi": "Etsi ja korvaa",
+            "pl": "Znajdź i zamień",
+            "hi": "खोजें और बदलें",
+            "zh-Hant": "尋找與取代"
+          },
+          "keys": "shift+cmd+h"
+        },
+        {
+          "title": {
+            "en": "Insert a comment",
+            "es": "Insertar un comentario",
+            "fr": "Insérer un commentaire",
+            "de": "Kommentar einfügen",
+            "it": "Inserisci un commento",
+            "pt-BR": "Inserir um comentário",
+            "ja": "コメントを挿入",
+            "zh-Hans": "插入评论",
+            "ko": "댓글 삽입",
+            "nl": "Een opmerking invoegen",
+            "sv": "Infoga en kommentar",
+            "da": "Indsæt en kommentar",
+            "nb": "Sett inn en kommentar",
+            "fi": "Lisää kommentti",
+            "pl": "Wstaw komentarz",
+            "hi": "टिप्पणी डालें",
+            "zh-Hant": "插入註解"
+          },
+          "keys": "shift+cmd+m"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Views",
+        "es": "Vistas",
+        "fr": "Vues",
+        "de": "Ansichten",
+        "it": "Visualizzazioni",
+        "pt-BR": "Visualizações",
+        "ja": "表示",
+        "zh-Hans": "视图",
+        "ko": "보기",
+        "nl": "Weergaven",
+        "sv": "Vyer",
+        "da": "Visninger",
+        "nb": "Visninger",
+        "fi": "Näkymät",
+        "pl": "Widoki",
+        "hi": "व्यू",
+        "zh-Hant": "檢視"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Normal view",
+            "es": "Vista Normal",
+            "fr": "Mode Normal",
+            "de": "Normalansicht",
+            "it": "Visualizzazione Normale",
+            "pt-BR": "Modo de exibição Normal",
+            "ja": "標準表示",
+            "zh-Hans": "普通视图",
+            "ko": "기본 보기",
+            "nl": "Normale weergave",
+            "sv": "Normalvy",
+            "da": "Normalvisning",
+            "nb": "Normalvisning",
+            "fi": "Normaali näkymä",
+            "pl": "Widok normalny",
+            "hi": "नॉर्मल व्यू",
+            "zh-Hant": "標準檢視"
+          },
+          "keys": "cmd+1"
+        },
+        {
+          "title": {
+            "en": "Slide Sorter view",
+            "es": "Vista Clasificador de diapositivas",
+            "fr": "Mode Trieuse de diapositives",
+            "de": "Foliensortierung",
+            "it": "Visualizzazione Sequenza diapositive",
+            "pt-BR": "Modo de exibição Classificação de slides",
+            "ja": "スライド一覧表示",
+            "zh-Hans": "幻灯片浏览视图",
+            "ko": "슬라이드 정렬 보기",
+            "nl": "Diasorteerder",
+            "sv": "Bildsorterare",
+            "da": "Diassortering",
+            "nb": "Lysbildesortering",
+            "fi": "Diojen lajittelunäkymä",
+            "pl": "Widok sortowania slajdów",
+            "hi": "स्लाइड सॉर्टर व्यू",
+            "zh-Hant": "投影片瀏覽檢視"
+          },
+          "keys": "cmd+2"
+        },
+        {
+          "title": {
+            "en": "Notes Page view",
+            "es": "Vista Página de notas",
+            "fr": "Mode Pages de notes",
+            "de": "Notizseite",
+            "it": "Visualizzazione Pagina note",
+            "pt-BR": "Modo de exibição Anotações",
+            "ja": "ノート表示",
+            "zh-Hans": "备注页视图",
+            "ko": "슬라이드 노트 보기",
+            "nl": "Notitiepagina",
+            "sv": "Anteckningssida",
+            "da": "Sidevisning med noter",
+            "nb": "Notatside",
+            "fi": "Muistiinpanosivunäkymä",
+            "pl": "Widok strony notatek",
+            "hi": "नोट्स पेज व्यू",
+            "zh-Hant": "備忘稿檢視"
+          },
+          "keys": "cmd+3"
+        },
+        {
+          "title": {
+            "en": "Outline view",
+            "es": "Vista Esquema",
+            "fr": "Mode Plan",
+            "de": "Gliederungsansicht",
+            "it": "Visualizzazione Struttura",
+            "pt-BR": "Modo de exibição de Estrutura de tópicos",
+            "ja": "アウトライン表示",
+            "zh-Hans": "大纲视图",
+            "ko": "개요 보기",
+            "nl": "Overzichtsweergave",
+            "sv": "Dispositionsvy",
+            "da": "Oversigtsvisning",
+            "nb": "Disposisjonsvisning",
+            "fi": "Jäsennysnäkymä",
+            "pl": "Widok konspektu",
+            "hi": "आउटलाइन व्यू",
+            "zh-Hant": "大綱檢視"
+          },
+          "keys": "cmd+4"
+        },
+        {
+          "title": {
+            "en": "Slide Master view",
+            "es": "Vista Patrón de diapositivas",
+            "fr": "Mode Masque des diapositives",
+            "de": "Folienmasteransicht",
+            "it": "Visualizzazione Schema diapositiva",
+            "pt-BR": "Modo de exibição Slide mestre",
+            "ja": "スライドマスター表示",
+            "zh-Hans": "幻灯片母版视图",
+            "ko": "슬라이드 마스터 보기",
+            "nl": "Diamasterweergave",
+            "sv": "Bildmastervy",
+            "da": "Diasmastervisning",
+            "nb": "Lysbildemastervisning",
+            "fi": "Diamallin näkymä",
+            "pl": "Widok wzorca slajdów",
+            "hi": "स्लाइड मास्टर व्यू",
+            "zh-Hant": "投影片母片檢視"
+          },
+          "keys": "alt+cmd+1"
+        },
+        {
+          "title": {
+            "en": "Zoom to fit",
+            "es": "Ajustar a la pantalla",
+            "fr": "Ajuster à l'écran",
+            "de": "Einpassen",
+            "it": "Adatta allo schermo",
+            "pt-BR": "Ajustar à tela",
+            "ja": "全体を表示",
+            "zh-Hans": "缩放以适应",
+            "ko": "화면에 맞추기",
+            "nl": "Passend zoomen",
+            "sv": "Zooma för att passa",
+            "da": "Zoom til tilpasning",
+            "nb": "Zoom for å tilpasse",
+            "fi": "Zoomaa sopivaksi",
+            "pl": "Dopasuj powiększenie",
+            "hi": "पूरा फ़िट करने के लिए ज़ूम करें",
+            "zh-Hant": "縮放至適當大小"
+          },
+          "keys": "alt+cmd+o"
+        },
+        {
+          "title": {
+            "en": "Full screen on or off",
+            "es": "Activar o desactivar la pantalla completa",
+            "fr": "Activer ou quitter le plein écran",
+            "de": "Vollbild ein- oder ausschalten",
+            "it": "Attiva o disattiva lo schermo intero",
+            "pt-BR": "Ativar ou desativar a tela cheia",
+            "ja": "全画面表示のオン / オフ",
+            "zh-Hans": "开启或关闭全屏",
+            "ko": "전체 화면 켜기/끄기",
+            "nl": "Volledig scherm aan of uit",
+            "sv": "Helskärm på eller av",
+            "da": "Fuld skærm til eller fra",
+            "nb": "Fullskjerm av eller på",
+            "fi": "Koko näyttö päälle tai pois",
+            "pl": "Włącz lub wyłącz pełny ekran",
+            "hi": "फ़ुल स्क्रीन चालू या बंद करें",
+            "zh-Hant": "開啟或關閉全螢幕"
+          },
+          "keys": "ctrl+cmd+f"
+        },
+        {
+          "title": {
+            "en": "Show or hide guides",
+            "es": "Mostrar u ocultar las guías",
+            "fr": "Afficher ou masquer les repères",
+            "de": "Hilfslinien ein- oder ausblenden",
+            "it": "Mostra o nascondi le guide",
+            "pt-BR": "Mostrar ou ocultar as guias",
+            "ja": "ガイドの表示/非表示",
+            "zh-Hans": "显示或隐藏参考线",
+            "ko": "안내선 보기/가리기",
+            "nl": "Hulplijnen tonen of verbergen",
+            "sv": "Visa eller dölj hjälplinjer",
+            "da": "Vis eller skjul hjælpelinjer",
+            "nb": "Vis eller skjul hjelpelinjer",
+            "fi": "Näytä tai piilota apuviivat",
+            "pl": "Pokaż lub ukryj prowadnice",
+            "hi": "गाइड दिखाएँ या छिपाएँ",
+            "zh-Hant": "顯示或隱藏參考線"
+          },
+          "keys": "alt+ctrl+cmd+g"
+        },
+        {
+          "title": {
+            "en": "Show or hide the grid",
+            "es": "Mostrar u ocultar la cuadrícula",
+            "fr": "Afficher ou masquer la grille",
+            "de": "Raster ein- oder ausblenden",
+            "it": "Mostra o nascondi la griglia",
+            "pt-BR": "Mostrar ou ocultar a grade",
+            "ja": "グリッドの表示 / 非表示",
+            "zh-Hans": "显示或隐藏网格",
+            "ko": "그리드 표시/숨기기",
+            "nl": "Raster tonen of verbergen",
+            "sv": "Visa eller dölj rutnätet",
+            "da": "Vis eller skjul gitteret",
+            "nb": "Vis eller skjul rutenettet",
+            "fi": "Näytä tai piilota ruudukko",
+            "pl": "Pokaż lub ukryj siatkę",
+            "hi": "ग्रिड दिखाएँ या छिपाएँ",
+            "zh-Hant": "顯示或隱藏格線"
+          },
+          "keys": "shift+f9"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Presenting",
+        "es": "Presentar",
+        "fr": "Présenter",
+        "de": "Präsentieren",
+        "it": "Presentare",
+        "pt-BR": "Apresentar",
+        "ja": "プレゼンテーション",
+        "zh-Hans": "演示",
+        "ko": "프레젠테이션",
+        "nl": "Presenteren",
+        "sv": "Presentera",
+        "da": "Præsentere",
+        "nb": "Presentere",
+        "fi": "Esittäminen",
+        "pl": "Prezentowanie",
+        "hi": "प्रस्तुत करना",
+        "zh-Hant": "簡報播放"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Start the slide show",
+            "es": "Iniciar la presentación",
+            "fr": "Lancer le diaporama",
+            "de": "Bildschirmpräsentation starten",
+            "it": "Avvia la presentazione",
+            "pt-BR": "Iniciar a apresentação de slides",
+            "ja": "スライドショーを開始",
+            "zh-Hans": "开始幻灯片放映",
+            "ko": "슬라이드 쇼 시작",
+            "nl": "Diavoorstelling starten",
+            "sv": "Starta bildspelet",
+            "da": "Start diasshowet",
+            "nb": "Start lysbildefremvisningen",
+            "fi": "Aloita diaesitys",
+            "pl": "Rozpocznij pokaz slajdów",
+            "hi": "स्लाइड शो शुरू करें",
+            "zh-Hant": "開始投影片放映"
+          },
+          "keys": "shift+cmd+return"
+        },
+        {
+          "title": {
+            "en": "Switch to Presenter view",
+            "es": "Cambiar a la vista Moderador",
+            "fr": "Passer en mode Présentateur",
+            "de": "Zur Referentenansicht wechseln",
+            "it": "Passa alla visualizzazione Relatore",
+            "pt-BR": "Mudar para o modo de exibição do Apresentador",
+            "ja": "発表者ツールに切り替え",
+            "zh-Hans": "切换到演示者视图",
+            "ko": "발표자 보기로 전환",
+            "nl": "Naar presentatorweergave",
+            "sv": "Byt till presentatörsvy",
+            "da": "Skift til oplæserview",
+            "nb": "Bytt til presentasjonsvisning",
+            "fi": "Vaihda esittäjän näkymään",
+            "pl": "Przełącz na widok prezentera",
+            "hi": "प्रेज़ेंटर व्यू पर जाएँ",
+            "zh-Hant": "切換到講者檢視"
+          },
+          "keys": "alt+return"
+        },
+        {
+          "title": {
+            "en": "End the slide show",
+            "es": "Finalizar la presentación",
+            "fr": "Arrêter le diaporama",
+            "de": "Bildschirmpräsentation beenden",
+            "it": "Termina la presentazione",
+            "pt-BR": "Encerrar a apresentação de slides",
+            "ja": "スライドショーを終了",
+            "zh-Hans": "结束幻灯片放映",
+            "ko": "슬라이드 쇼 종료",
+            "nl": "Diavoorstelling beëindigen",
+            "sv": "Avsluta bildspelet",
+            "da": "Afslut diasshowet",
+            "nb": "Avslutt lysbildefremvisningen",
+            "fi": "Lopeta diaesitys",
+            "pl": "Zakończ pokaz slajdów",
+            "hi": "स्लाइड शो समाप्त करें",
+            "zh-Hant": "結束投影片放映"
+          },
+          "keys": "escape"
+        }
+      ]
+    }
+  ]
+}

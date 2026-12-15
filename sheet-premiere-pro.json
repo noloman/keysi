@@ -1,0 +1,833 @@
+{
+  "id": "premiere-pro",
+  "name": {
+    "en": "Premiere Pro",
+    "es": "Premiere Pro",
+    "fr": "Premiere Pro",
+    "de": "Premiere Pro",
+    "it": "Premiere Pro",
+    "pt-BR": "Premiere Pro",
+    "ja": "Premiere Pro",
+    "zh-Hans": "Premiere Pro",
+    "ko": "Premiere Pro",
+    "nl": "Premiere Pro",
+    "sv": "Premiere Pro",
+    "da": "Premiere Pro",
+    "nb": "Premiere Pro",
+    "fi": "Premiere Pro",
+    "pl": "Premiere Pro",
+    "hi": "Premiere Pro",
+    "zh-Hant": "Premiere Pro"
+  },
+  "match": {
+    "bundleIDs": [
+      "com.adobe.PremierePro.22",
+      "com.adobe.PremierePro.23",
+      "com.adobe.PremierePro.24",
+      "com.adobe.PremierePro.25",
+      "com.adobe.PremierePro.26"
+    ],
+    "processNames": []
+  },
+  "mode": "augment",
+  "priority": 0,
+  "groups": [
+    {
+      "title": {
+        "en": "Editing",
+        "es": "Edición",
+        "fr": "Édition",
+        "de": "Bearbeiten",
+        "it": "Modifica",
+        "pt-BR": "Edição",
+        "ja": "編集",
+        "zh-Hans": "编辑",
+        "ko": "편집",
+        "nl": "Bewerken",
+        "sv": "Redigering",
+        "da": "Redigering",
+        "nb": "Redigering",
+        "fi": "Muokkaus",
+        "pl": "Edycja",
+        "hi": "संपादन",
+        "zh-Hant": "編輯"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Add an edit",
+            "es": "Añadir un corte",
+            "fr": "Ajouter une coupe",
+            "de": "Schnitt hinzufügen",
+            "it": "Aggiungi un taglio",
+            "pt-BR": "Adicionar um corte",
+            "ja": "編集点を追加",
+            "zh-Hans": "添加编辑点",
+            "ko": "편집점 추가",
+            "nl": "Bewerking toevoegen",
+            "sv": "Lägg till ett klipp",
+            "da": "Tilføj et klip",
+            "nb": "Legg til et klipp",
+            "fi": "Lisää leikkaus",
+            "pl": "Dodaj cięcie",
+            "hi": "एडिट पॉइंट जोड़ें",
+            "zh-Hant": "加入編輯點"
+          },
+          "keys": "cmd+k"
+        },
+        {
+          "title": {
+            "en": "Match frame",
+            "es": "Fotograma coincidente",
+            "fr": "Image correspondante",
+            "de": "Frame abgleichen",
+            "it": "Corrispondenza fotogramma",
+            "pt-BR": "Correspondência de quadro",
+            "ja": "一致フレーム",
+            "zh-Hans": "匹配帧",
+            "ko": "프레임 일치",
+            "nl": "Frame matchen",
+            "sv": "Matcha bildruta",
+            "da": "Match billede",
+            "nb": "Match bilde",
+            "fi": "Täsmäytä ruutu",
+            "pl": "Dopasuj klatkę",
+            "hi": "फ़्रेम मैच करें",
+            "zh-Hant": "符合影格"
+          },
+          "keys": "f"
+        },
+        {
+          "title": {
+            "en": "Lift",
+            "es": "Levantar",
+            "fr": "Extraire sans combler",
+            "de": "Herausheben",
+            "it": "Solleva",
+            "pt-BR": "Levantar",
+            "ja": "リフト",
+            "zh-Hans": "提升",
+            "ko": "리프트",
+            "nl": "Liften",
+            "sv": "Lyft",
+            "da": "Løft",
+            "nb": "Løft",
+            "fi": "Nosta",
+            "pl": "Wytnij z lukiem",
+            "hi": "लिफ़्ट",
+            "zh-Hant": "提升"
+          },
+          "keys": ";"
+        },
+        {
+          "title": {
+            "en": "Extract",
+            "es": "Extraer",
+            "fr": "Extraire",
+            "de": "Extrahieren",
+            "it": "Estrai",
+            "pt-BR": "Extrair",
+            "ja": "抽出",
+            "zh-Hans": "提取",
+            "ko": "추출",
+            "nl": "Extraheren",
+            "sv": "Extrahera",
+            "da": "Udtræk",
+            "nb": "Trekk ut",
+            "fi": "Poimi",
+            "pl": "Wyodrębnij",
+            "hi": "एक्सट्रैक्ट",
+            "zh-Hant": "擷取"
+          },
+          "keys": "'"
+        },
+        {
+          "title": {
+            "en": "Snapping on or off",
+            "es": "Activar o desactivar el ajuste",
+            "fr": "Activer ou désactiver l'aimantation",
+            "de": "Einrasten ein- oder ausschalten",
+            "it": "Attiva o disattiva l'aggancio",
+            "pt-BR": "Ativar ou desativar o ajuste",
+            "ja": "スナップのオン/オフ",
+            "zh-Hans": "开启或关闭吸附",
+            "ko": "스냅 켜기/끄기",
+            "nl": "Magnetisch uitlijnen aan of uit",
+            "sv": "Slå fastlåsning på eller av",
+            "da": "Slå magnetisk justering til eller fra",
+            "nb": "Slå snapping på eller av",
+            "fi": "Kohdistuksen päälle tai pois",
+            "pl": "Włącz lub wyłącz przyciąganie",
+            "hi": "स्नैपिंग चालू या बंद करें",
+            "zh-Hant": "開啟或關閉吸附"
+          },
+          "keys": "s"
+        },
+        {
+          "title": {
+            "en": "Insert",
+            "es": "Insertar",
+            "fr": "Insérer",
+            "de": "Einfügen",
+            "it": "Inserisci",
+            "pt-BR": "Inserir",
+            "ja": "挿入",
+            "zh-Hans": "插入",
+            "ko": "삽입",
+            "nl": "Invoegen",
+            "sv": "Infoga",
+            "da": "Indsæt",
+            "nb": "Sett inn",
+            "fi": "Lisää",
+            "pl": "Wstaw",
+            "hi": "डालें",
+            "zh-Hant": "插入"
+          },
+          "keys": ","
+        },
+        {
+          "title": {
+            "en": "Overwrite",
+            "es": "Sobrescribir",
+            "fr": "Écraser",
+            "de": "Überschreiben",
+            "it": "Sovrascrivi",
+            "pt-BR": "Sobrescrever",
+            "ja": "上書き",
+            "zh-Hans": "覆盖",
+            "ko": "덮어쓰기",
+            "nl": "Overschrijven",
+            "sv": "Skriv över",
+            "da": "Overskriv",
+            "nb": "Skriv over",
+            "fi": "Korvaa",
+            "pl": "Nadpisz",
+            "hi": "ओवरराइट करें",
+            "zh-Hant": "覆寫"
+          },
+          "keys": "."
+        },
+        {
+          "title": {
+            "en": "Apply the default transition",
+            "es": "Aplicar la transición predeterminada",
+            "fr": "Appliquer la transition par défaut",
+            "de": "Standardübergang anwenden",
+            "it": "Applica la transizione predefinita",
+            "pt-BR": "Aplicar a transição padrão",
+            "ja": "デフォルトのトランジションを適用",
+            "zh-Hans": "应用默认转场",
+            "ko": "기본 전환 적용",
+            "nl": "Standaardovergang toepassen",
+            "sv": "Använd standardövergången",
+            "da": "Anvend standardovergangen",
+            "nb": "Bruk standardovergangen",
+            "fi": "Käytä oletussiirtymää",
+            "pl": "Zastosuj domyślne przejście",
+            "hi": "डिफ़ॉल्ट ट्रांज़िशन लागू करें",
+            "zh-Hant": "套用預設轉場"
+          },
+          "keys": "shift+d"
+        },
+        {
+          "title": {
+            "en": "Ripple delete",
+            "es": "Eliminar con desplazamiento",
+            "fr": "Supprimer avec propagation",
+            "de": "Löschen mit Lückenschluss",
+            "it": "Elimina con scorrimento",
+            "pt-BR": "Excluir com ondulação",
+            "ja": "リップル削除",
+            "zh-Hans": "波纹删除",
+            "ko": "리플 삭제",
+            "nl": "Rimpelverwijdering",
+            "sv": "Rippelborttagning",
+            "da": "Ripple-slet",
+            "nb": "Rippel-slett",
+            "fi": "Poista siirtäen",
+            "pl": "Usuń z przesunięciem",
+            "hi": "रिपल डिलीट",
+            "zh-Hant": "漣漪刪除"
+          },
+          "keys": "shift+delete"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Timeline",
+        "es": "Línea de tiempo",
+        "fr": "Timeline",
+        "de": "Timeline",
+        "it": "Timeline",
+        "pt-BR": "Linha do tempo",
+        "ja": "タイムライン",
+        "zh-Hans": "时间轴",
+        "ko": "타임라인",
+        "nl": "Tijdlijn",
+        "sv": "Tidslinje",
+        "da": "Tidslinje",
+        "nb": "Tidslinje",
+        "fi": "Aikajana",
+        "pl": "Oś czasu",
+        "hi": "टाइमलाइन",
+        "zh-Hant": "時間軸"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Increase video track height",
+            "es": "Aumentar la altura de las pistas de vídeo",
+            "fr": "Augmenter la hauteur des pistes vidéo",
+            "de": "Videospuren höher machen",
+            "it": "Aumenta l'altezza delle tracce video",
+            "pt-BR": "Aumentar a altura das faixas de vídeo",
+            "ja": "ビデオトラックの高さを大きくする",
+            "zh-Hans": "增加视频轨道高度",
+            "ko": "비디오 트랙 높이 늘리기",
+            "nl": "Videosporen hoger maken",
+            "sv": "Gör videospåren högre",
+            "da": "Gør videospor højere",
+            "nb": "Gjør videospor høyere",
+            "fi": "Suurenna videoraitojen korkeutta",
+            "pl": "Zwiększ wysokość ścieżek wideo",
+            "hi": "वीडियो ट्रैक की ऊँचाई बढ़ाएँ",
+            "zh-Hant": "增加視訊軌高度"
+          },
+          "keys": "cmd+="
+        },
+        {
+          "title": {
+            "en": "Decrease video track height",
+            "es": "Reducir la altura de las pistas de vídeo",
+            "fr": "Réduire la hauteur des pistes vidéo",
+            "de": "Videospuren niedriger machen",
+            "it": "Riduci l'altezza delle tracce video",
+            "pt-BR": "Diminuir a altura das faixas de vídeo",
+            "ja": "ビデオトラックの高さを小さくする",
+            "zh-Hans": "减小视频轨道高度",
+            "ko": "비디오 트랙 높이 줄이기",
+            "nl": "Videosporen lager maken",
+            "sv": "Gör videospåren lägre",
+            "da": "Gør videospor lavere",
+            "nb": "Gjør videospor lavere",
+            "fi": "Pienennä videoraitojen korkeutta",
+            "pl": "Zmniejsz wysokość ścieżek wideo",
+            "hi": "वीडियो ट्रैक की ऊँचाई घटाएँ",
+            "zh-Hant": "減少視訊軌高度"
+          },
+          "keys": "⌘-"
+        },
+        {
+          "title": {
+            "en": "Nudge the clip one frame left",
+            "es": "Mover el clip un fotograma a la izquierda",
+            "fr": "Décaler le plan d'une image vers la gauche",
+            "de": "Clip um ein Frame nach links verschieben",
+            "it": "Sposta la clip di un fotogramma a sinistra",
+            "pt-BR": "Mover o clipe um quadro para a esquerda",
+            "ja": "クリップを1フレーム左へ移動",
+            "zh-Hans": "将片段向左微移 1 帧",
+            "ko": "클립을 1프레임 왼쪽으로 이동",
+            "nl": "Clip één frame naar links verschuiven",
+            "sv": "Flytta klippet en bildruta åt vänster",
+            "da": "Flyt klippet ét billede til venstre",
+            "nb": "Flytt klippet ett bilde til venstre",
+            "fi": "Siirrä klippiä yksi ruutu vasemmalle",
+            "pl": "Przesuń klip o jedną klatkę w lewo",
+            "hi": "क्लिप को एक फ़्रेम बाएँ खिसकाएँ",
+            "zh-Hant": "將片段向左微調 1 格"
+          },
+          "keys": "cmd+left"
+        },
+        {
+          "title": {
+            "en": "Nudge the clip one frame right",
+            "es": "Mover el clip un fotograma a la derecha",
+            "fr": "Décaler le plan d'une image vers la droite",
+            "de": "Clip um ein Frame nach rechts verschieben",
+            "it": "Sposta la clip di un fotogramma a destra",
+            "pt-BR": "Mover o clipe um quadro para a direita",
+            "ja": "クリップを1フレーム右へ移動",
+            "zh-Hans": "将片段向右微移 1 帧",
+            "ko": "클립을 1프레임 오른쪽으로 이동",
+            "nl": "Clip één frame naar rechts verschuiven",
+            "sv": "Flytta klippet en bildruta åt höger",
+            "da": "Flyt klippet ét billede til højre",
+            "nb": "Flytt klippet ett bilde til høyre",
+            "fi": "Siirrä klippiä yksi ruutu oikealle",
+            "pl": "Przesuń klip o jedną klatkę w prawo",
+            "hi": "क्लिप को एक फ़्रेम दाएँ खिसकाएँ",
+            "zh-Hant": "將片段向右微調 1 格"
+          },
+          "keys": "cmd+right"
+        },
+        {
+          "title": {
+            "en": "Slide the clip one frame left",
+            "es": "Deslizar el clip un fotograma a la izquierda",
+            "fr": "Faire glisser le plan d'une image vers la gauche",
+            "de": "Clip um ein Frame nach links verschieben (Slide)",
+            "it": "Scorri la clip di un fotogramma a sinistra",
+            "pt-BR": "Deslizar o clipe um quadro para a esquerda",
+            "ja": "クリップを1フレーム左へスライド",
+            "zh-Hans": "将片段向左滑动 1 帧",
+            "ko": "클립을 1프레임 왼쪽으로 슬라이드",
+            "nl": "Clip één frame naar links sliden",
+            "sv": "Skjut klippet en bildruta åt vänster",
+            "da": "Slide klippet ét billede til venstre",
+            "nb": "Skyv klippet ett bilde til venstre",
+            "fi": "Liu'uta klippiä yksi ruutu vasemmalle",
+            "pl": "Przesuń klip (slide) o jedną klatkę w lewo",
+            "hi": "क्लिप को एक फ़्रेम बाएँ स्लाइड करें",
+            "zh-Hant": "將片段向左滑動 1 格"
+          },
+          "keys": "alt+,"
+        },
+        {
+          "title": {
+            "en": "Slide the clip one frame right",
+            "es": "Deslizar el clip un fotograma a la derecha",
+            "fr": "Faire glisser le plan d'une image vers la droite",
+            "de": "Clip um ein Frame nach rechts verschieben (Slide)",
+            "it": "Scorri la clip di un fotogramma a destra",
+            "pt-BR": "Deslizar o clipe um quadro para a direita",
+            "ja": "クリップを1フレーム右へスライド",
+            "zh-Hans": "将片段向右滑动 1 帧",
+            "ko": "클립을 1프레임 오른쪽으로 슬라이드",
+            "nl": "Clip één frame naar rechts sliden",
+            "sv": "Skjut klippet en bildruta åt höger",
+            "da": "Slide klippet ét billede til højre",
+            "nb": "Skyv klippet ett bilde til høyre",
+            "fi": "Liu'uta klippiä yksi ruutu oikealle",
+            "pl": "Przesuń klip (slide) o jedną klatkę w prawo",
+            "hi": "क्लिप को एक फ़्रेम दाएँ स्लाइड करें",
+            "zh-Hant": "將片段向右滑動 1 格"
+          },
+          "keys": "alt+."
+        },
+        {
+          "title": {
+            "en": "Slip the clip one frame left",
+            "es": "Desplazar el contenido del clip un fotograma a la izquierda",
+            "fr": "Décaler le contenu du plan d'une image vers la gauche",
+            "de": "Clip-Inhalt um ein Frame nach links verschieben (Slip)",
+            "it": "Fai slittare la clip di un fotogramma a sinistra",
+            "pt-BR": "Deslocar o conteúdo do clipe um quadro para a esquerda",
+            "ja": "クリップを1フレーム左へスリップ",
+            "zh-Hans": "将片段向左滑移 1 帧",
+            "ko": "클립을 1프레임 왼쪽으로 슬립",
+            "nl": "Clip één frame naar links slippen",
+            "sv": "Slipa klippet en bildruta åt vänster",
+            "da": "Slip klippet ét billede til venstre",
+            "nb": "Slip klippet ett bilde til venstre",
+            "fi": "Siirrä klipin sisältöä yksi ruutu vasemmalle",
+            "pl": "Przesuń zawartość klipu (slip) o jedną klatkę w lewo",
+            "hi": "क्लिप को एक फ़्रेम बाएँ स्लिप करें",
+            "zh-Hant": "將片段向左滑移 1 格"
+          },
+          "keys": "alt+cmd+left"
+        },
+        {
+          "title": {
+            "en": "Slip the clip one frame right",
+            "es": "Desplazar el contenido del clip un fotograma a la derecha",
+            "fr": "Décaler le contenu du plan d'une image vers la droite",
+            "de": "Clip-Inhalt um ein Frame nach rechts verschieben (Slip)",
+            "it": "Fai slittare la clip di un fotogramma a destra",
+            "pt-BR": "Deslocar o conteúdo do clipe um quadro para a direita",
+            "ja": "クリップを1フレーム右へスリップ",
+            "zh-Hans": "将片段向右滑移 1 帧",
+            "ko": "클립을 1프레임 오른쪽으로 슬립",
+            "nl": "Clip één frame naar rechts slippen",
+            "sv": "Slipa klippet en bildruta åt höger",
+            "da": "Slip klippet ét billede til højre",
+            "nb": "Slip klippet ett bilde til høyre",
+            "fi": "Siirrä klipin sisältöä yksi ruutu oikealle",
+            "pl": "Przesuń zawartość klipu (slip) o jedną klatkę w prawo",
+            "hi": "क्लिप को एक फ़्रेम दाएँ स्लिप करें",
+            "zh-Hant": "將片段向右滑移 1 格"
+          },
+          "keys": "alt+cmd+right"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Panels",
+        "es": "Paneles",
+        "fr": "Panneaux",
+        "de": "Bedienfelder",
+        "it": "Pannelli",
+        "pt-BR": "Painéis",
+        "ja": "パネル",
+        "zh-Hans": "面板",
+        "ko": "패널",
+        "nl": "Panelen",
+        "sv": "Paneler",
+        "da": "Paneler",
+        "nb": "Paneler",
+        "fi": "Paneelit",
+        "pl": "Panele",
+        "hi": "पैनल",
+        "zh-Hant": "面板"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Go to the Projects panel",
+            "es": "Ir al panel Proyecto",
+            "fr": "Aller au panneau Projet",
+            "de": "Zum Projekt-Bedienfeld",
+            "it": "Vai al pannello Progetto",
+            "pt-BR": "Ir para o painel Projeto",
+            "ja": "プロジェクトパネルへ移動",
+            "zh-Hans": "转到“项目”面板",
+            "ko": "프로젝트 패널로 이동",
+            "nl": "Naar het paneel Project",
+            "sv": "Gå till panelen Projekt",
+            "da": "Gå til panelet Projekter",
+            "nb": "Gå til panelet Prosjekt",
+            "fi": "Siirry Projekti-paneeliin",
+            "pl": "Przejdź do panelu Projekt",
+            "hi": "प्रोजेक्ट पैनल पर जाएँ",
+            "zh-Hant": "前往「專案」面板"
+          },
+          "keys": "shift+1"
+        },
+        {
+          "title": {
+            "en": "Go to the Source Monitor",
+            "es": "Ir al monitor de origen",
+            "fr": "Aller au moniteur source",
+            "de": "Zum Quellmonitor",
+            "it": "Vai al monitor sorgente",
+            "pt-BR": "Ir para o monitor de origem",
+            "ja": "ソースモニターへ移動",
+            "zh-Hans": "转到“源监视器”",
+            "ko": "소스 모니터로 이동",
+            "nl": "Naar de bronmonitor",
+            "sv": "Gå till källmonitorn",
+            "da": "Gå til kildemonitoren",
+            "nb": "Gå til kildemonitoren",
+            "fi": "Siirry lähdenäyttöön",
+            "pl": "Przejdź do monitora źródłowego",
+            "hi": "सोर्स मॉनिटर पर जाएँ",
+            "zh-Hant": "前往「來源監視器」"
+          },
+          "keys": "shift+2"
+        },
+        {
+          "title": {
+            "en": "Go to the Timeline panel",
+            "es": "Ir al panel Línea de tiempo",
+            "fr": "Aller au panneau Timeline",
+            "de": "Zum Timeline-Bedienfeld",
+            "it": "Vai al pannello Timeline",
+            "pt-BR": "Ir para o painel Linha do tempo",
+            "ja": "タイムラインパネルへ移動",
+            "zh-Hans": "转到“时间轴”面板",
+            "ko": "타임라인 패널로 이동",
+            "nl": "Naar het paneel Tijdlijn",
+            "sv": "Gå till panelen Tidslinje",
+            "da": "Gå til panelet Tidslinje",
+            "nb": "Gå til panelet Tidslinje",
+            "fi": "Siirry Aikajana-paneeliin",
+            "pl": "Przejdź do panelu Oś czasu",
+            "hi": "टाइमलाइन पैनल पर जाएँ",
+            "zh-Hant": "前往「時間軸」面板"
+          },
+          "keys": "shift+3"
+        },
+        {
+          "title": {
+            "en": "Go to the Program Monitor",
+            "es": "Ir al monitor de programa",
+            "fr": "Aller au moniteur programme",
+            "de": "Zum Programmmonitor",
+            "it": "Vai al monitor programma",
+            "pt-BR": "Ir para o monitor de programa",
+            "ja": "プログラムモニターへ移動",
+            "zh-Hans": "转到“节目监视器”",
+            "ko": "프로그램 모니터로 이동",
+            "nl": "Naar de programmamonitor",
+            "sv": "Gå till programmonitorn",
+            "da": "Gå til programmonitoren",
+            "nb": "Gå til programmonitoren",
+            "fi": "Siirry ohjelmanäyttöön",
+            "pl": "Przejdź do monitora programu",
+            "hi": "प्रोग्राम मॉनिटर पर जाएँ",
+            "zh-Hant": "前往「節目監視器」"
+          },
+          "keys": "shift+4"
+        },
+        {
+          "title": {
+            "en": "Go to the Effect Controls panel",
+            "es": "Ir al panel Controles de efectos",
+            "fr": "Aller au panneau Options d'effet",
+            "de": "Zum Effekteinstellungen-Bedienfeld",
+            "it": "Vai al pannello Controlli effetti",
+            "pt-BR": "Ir para o painel Controles de efeitos",
+            "ja": "エフェクトコントロールパネルへ移動",
+            "zh-Hans": "转到“效果控件”面板",
+            "ko": "효과 컨트롤 패널로 이동",
+            "nl": "Naar het paneel Effectbesturing",
+            "sv": "Gå till panelen Effektkontroller",
+            "da": "Gå til panelet Effektkontrol",
+            "nb": "Gå til panelet Effektkontroller",
+            "fi": "Siirry Tehosteohjaimet-paneeliin",
+            "pl": "Przejdź do panelu Ustawienia efektów",
+            "hi": "इफ़ेक्ट कंट्रोल्स पैनल पर जाएँ",
+            "zh-Hant": "前往「效果控制項」面板"
+          },
+          "keys": "shift+5"
+        },
+        {
+          "title": {
+            "en": "Go to the Effects panel",
+            "es": "Ir al panel Efectos",
+            "fr": "Aller au panneau Effets",
+            "de": "Zum Effekte-Bedienfeld",
+            "it": "Vai al pannello Effetti",
+            "pt-BR": "Ir para o painel Efeitos",
+            "ja": "エフェクトパネルへ移動",
+            "zh-Hans": "转到“效果”面板",
+            "ko": "효과 패널로 이동",
+            "nl": "Naar het paneel Effecten",
+            "sv": "Gå till panelen Effekter",
+            "da": "Gå til panelet Effekter",
+            "nb": "Gå til panelet Effekter",
+            "fi": "Siirry Tehosteet-paneeliin",
+            "pl": "Przejdź do panelu Efekty",
+            "hi": "इफ़ेक्ट्स पैनल पर जाएँ",
+            "zh-Hant": "前往「效果」面板"
+          },
+          "keys": "shift+7"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Workspaces",
+        "es": "Espacios de trabajo",
+        "fr": "Espaces de travail",
+        "de": "Arbeitsbereiche",
+        "it": "Aree di lavoro",
+        "pt-BR": "Áreas de trabalho",
+        "ja": "ワークスペース",
+        "zh-Hans": "工作区",
+        "ko": "작업 영역",
+        "nl": "Werkruimtes",
+        "sv": "Arbetsytor",
+        "da": "Arbejdsområder",
+        "nb": "Arbeidsområder",
+        "fi": "Työtilat",
+        "pl": "Obszary robocze",
+        "hi": "वर्कस्पेस",
+        "zh-Hant": "工作區"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Switch to the Assembly workspace",
+            "es": "Cambiar al espacio de trabajo Ensamblaje",
+            "fr": "Passer à l'espace de travail Assemblage",
+            "de": "Zum Arbeitsbereich „Assemblierung“",
+            "it": "Passa all'area di lavoro Assemblaggio",
+            "pt-BR": "Mudar para a área de trabalho Montagem",
+            "ja": "「アセンブリ」ワークスペースに切り替え",
+            "zh-Hans": "切换到“组件”工作区",
+            "ko": "조립 작업 영역으로 전환",
+            "nl": "Naar de werkruimte Assemblage",
+            "sv": "Byt till arbetsytan Sammansättning",
+            "da": "Skift til arbejdsområdet Samling",
+            "nb": "Bytt til arbeidsområdet Montering",
+            "fi": "Vaihda Kokoaminen-työtilaan",
+            "pl": "Przełącz na obszar roboczy Montaż",
+            "hi": "असेंबली वर्कस्पेस पर जाएँ",
+            "zh-Hant": "切換到「組合」工作區"
+          },
+          "keys": "alt+shift+2"
+        },
+        {
+          "title": {
+            "en": "Switch to the Editing workspace",
+            "es": "Cambiar al espacio de trabajo Edición",
+            "fr": "Passer à l'espace de travail Montage",
+            "de": "Zum Arbeitsbereich „Bearbeitung“",
+            "it": "Passa all'area di lavoro Editing",
+            "pt-BR": "Mudar para a área de trabalho Edição",
+            "ja": "「編集」ワークスペースに切り替え",
+            "zh-Hans": "切换到“编辑”工作区",
+            "ko": "편집 작업 영역으로 전환",
+            "nl": "Naar de werkruimte Bewerken",
+            "sv": "Byt till arbetsytan Redigering",
+            "da": "Skift til arbejdsområdet Redigering",
+            "nb": "Bytt til arbeidsområdet Redigering",
+            "fi": "Vaihda Muokkaus-työtilaan",
+            "pl": "Przełącz na obszar roboczy Edycja",
+            "hi": "एडिटिंग वर्कस्पेस पर जाएँ",
+            "zh-Hant": "切換到「編輯」工作區"
+          },
+          "keys": "alt+shift+6"
+        },
+        {
+          "title": {
+            "en": "Switch to the Color workspace",
+            "es": "Cambiar al espacio de trabajo Color",
+            "fr": "Passer à l'espace de travail Couleur",
+            "de": "Zum Arbeitsbereich „Farbe“",
+            "it": "Passa all'area di lavoro Colore",
+            "pt-BR": "Mudar para a área de trabalho Cor",
+            "ja": "「カラー」ワークスペースに切り替え",
+            "zh-Hans": "切换到“颜色”工作区",
+            "ko": "색상 작업 영역으로 전환",
+            "nl": "Naar de werkruimte Kleur",
+            "sv": "Byt till arbetsytan Färg",
+            "da": "Skift til arbejdsområdet Farve",
+            "nb": "Bytt til arbeidsområdet Farge",
+            "fi": "Vaihda Väri-työtilaan",
+            "pl": "Przełącz na obszar roboczy Kolor",
+            "hi": "कलर वर्कस्पेस पर जाएँ",
+            "zh-Hant": "切換到「色彩」工作區"
+          },
+          "keys": "alt+shift+5"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Project and monitor",
+        "es": "Proyecto y monitor",
+        "fr": "Projet et moniteur",
+        "de": "Projekt und Monitor",
+        "it": "Progetto e monitor",
+        "pt-BR": "Projeto e monitor",
+        "ja": "プロジェクトとモニター",
+        "zh-Hans": "项目和监视器",
+        "ko": "프로젝트 및 모니터",
+        "nl": "Project en monitor",
+        "sv": "Projekt och monitor",
+        "da": "Projekt og monitor",
+        "nb": "Prosjekt og monitor",
+        "fi": "Projekti ja näyttö",
+        "pl": "Projekt i monitor",
+        "hi": "प्रोजेक्ट और मॉनिटर",
+        "zh-Hant": "專案與監視器"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "New bin",
+            "es": "Nueva carpeta",
+            "fr": "Nouveau chutier",
+            "de": "Neuer Ordner",
+            "it": "Nuovo raccoglitore",
+            "pt-BR": "Nova pasta",
+            "ja": "新規ビン",
+            "zh-Hans": "新建素材箱",
+            "ko": "새 저장소",
+            "nl": "Nieuwe bin",
+            "sv": "Ny bin",
+            "da": "Ny bin",
+            "nb": "Ny bin",
+            "fi": "Uusi kansio",
+            "pl": "Nowy kosz",
+            "hi": "नया बिन",
+            "zh-Hant": "新增資料夾"
+          },
+          "keys": "cmd+b"
+        },
+        {
+          "title": {
+            "en": "Switch to list view",
+            "es": "Cambiar a la vista de lista",
+            "fr": "Passer en affichage liste",
+            "de": "Zur Listenansicht wechseln",
+            "it": "Passa alla vista elenco",
+            "pt-BR": "Mudar para a visualização em lista",
+            "ja": "リスト表示に切り替え",
+            "zh-Hans": "切换到列表视图",
+            "ko": "목록 보기로 전환",
+            "nl": "Naar lijstweergave",
+            "sv": "Byt till listvy",
+            "da": "Skift til listevisning",
+            "nb": "Bytt til listevisning",
+            "fi": "Vaihda luettelonäkymään",
+            "pl": "Przełącz na widok listy",
+            "hi": "लिस्ट व्यू पर जाएँ",
+            "zh-Hant": "切換到列表檢視"
+          },
+          "keys": "cmd+pageup"
+        },
+        {
+          "title": {
+            "en": "Switch to icon view",
+            "es": "Cambiar a la vista de iconos",
+            "fr": "Passer en affichage icônes",
+            "de": "Zur Symbolansicht wechseln",
+            "it": "Passa alla vista a icone",
+            "pt-BR": "Mudar para a visualização em ícones",
+            "ja": "アイコン表示に切り替え",
+            "zh-Hans": "切换到图标视图",
+            "ko": "아이콘 보기로 전환",
+            "nl": "Naar pictogramweergave",
+            "sv": "Byt till ikonvy",
+            "da": "Skift til symbolvisning",
+            "nb": "Bytt til ikonvisning",
+            "fi": "Vaihda kuvakenäkymään",
+            "pl": "Przełącz na widok ikon",
+            "hi": "आइकन व्यू पर जाएँ",
+            "zh-Hant": "切換到圖示檢視"
+          },
+          "keys": "cmd+pagedown"
+        },
+        {
+          "title": {
+            "en": "Show or hide rulers",
+            "es": "Mostrar u ocultar las reglas",
+            "fr": "Afficher ou masquer les règles",
+            "de": "Lineale ein- oder ausblenden",
+            "it": "Mostra o nascondi i righelli",
+            "pt-BR": "Mostrar ou ocultar as réguas",
+            "ja": "ルーラーの表示/非表示",
+            "zh-Hans": "显示或隐藏标尺",
+            "ko": "눈금자 보기/가리기",
+            "nl": "Linialen tonen of verbergen",
+            "sv": "Visa eller dölj linjaler",
+            "da": "Vis eller skjul linealer",
+            "nb": "Vis eller skjul linjaler",
+            "fi": "Näytä tai piilota viivaimet",
+            "pl": "Pokaż lub ukryj linijki",
+            "hi": "रूलर दिखाएँ या छिपाएँ",
+            "zh-Hant": "顯示或隱藏尺標"
+          },
+          "keys": "cmd+r"
+        },
+        {
+          "title": {
+            "en": "Show or hide guides",
+            "es": "Mostrar u ocultar las guías",
+            "fr": "Afficher ou masquer les repères",
+            "de": "Hilfslinien ein- oder ausblenden",
+            "it": "Mostra o nascondi le guide",
+            "pt-BR": "Mostrar ou ocultar as guias",
+            "ja": "ガイドの表示/非表示",
+            "zh-Hans": "显示或隐藏参考线",
+            "ko": "안내선 보기/가리기",
+            "nl": "Hulplijnen tonen of verbergen",
+            "sv": "Visa eller dölj hjälplinjer",
+            "da": "Vis eller skjul hjælpelinjer",
+            "nb": "Vis eller skjul hjelpelinjer",
+            "fi": "Näytä tai piilota apuviivat",
+            "pl": "Pokaż lub ukryj prowadnice",
+            "hi": "गाइड दिखाएँ या छिपाएँ",
+            "zh-Hant": "顯示或隱藏參考線"
+          },
+          "keys": "cmd+;"
+        }
+      ]
+    }
+  ]
+}
