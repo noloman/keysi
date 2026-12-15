@@ -3,6 +3,51 @@
     <channel>
         <title>Keysi</title>
         <item>
+            <title>1.0.45</title>
+            <pubDate>Tue, 15 Dec 2026 12:09:25 +0100</pubDate>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
+            <description><![CDATA[
+<style>
+:root { color-scheme: light dark; }
+body {
+  font: -apple-system-body, 13px/1.5 -apple-system, "SF Pro Text", sans-serif;
+  margin: 0; padding: 0 2px; color: #1d1d1f;
+}
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em; background: rgba(0,0,0,0.06);
+  padding: 1px 4px; border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  code { background: rgba(255,255,255,0.12); }
+}
+</style>
+<p>Six new features.</p>
+<ul>
+  <li><strong>Set Shortcut…</strong> on any cheat-sheet row (Keysi Pro) lets you give a menu command a key of your own, or change its key, with a live check against macOS, other apps' hotkeys and the app's own menu.</li>
+  <li>Keysi is now a Focus filter: add it to a Focus in System Settings and its shortcut reminders stay quiet only while that Focus is on (Pro).</li>
+  <li>Three new built-in sheets: Google Vids (49 shortcuts), Microsoft Teams (69, also in its Mac app) and Loom (17, including its Mac recording hotkeys), in all 17 languages.</li>
+  <li>Five new built-in cheat sheets: Final Cut Pro, Premiere Pro, Illustrator, PowerPoint and Things, 186 shortcuts from each app's own Mac list, in all 17 languages.</li>
+  <li>From 4 to 10 January, Keysi Pro is 30% off for the New Year, and every buy button in the app shows the sale price.</li>
+  <li>Ask Siri for the <strong>Shortcut of the Day</strong> (free), or say "Ask Keysi" to find a menu command by describing it, using Apple Intelligence on your Mac (Pro).</li>
+</ul>
+]]></description>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://keysi.io/releases/Keysi-1.0.45.zip" length="10091922" type="application/octet-stream" sparkle:edSignature="j/eAiwhC+f6g+HzHm15jYsjncW6BGuWQ2YguQ43yYoWK365PS69Sm4luvFDE3FHM/mkp+qyRu3MuSxb4qtVCCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keysi.io/releases/Keysi46-45.delta" sparkle:deltaFrom="45" length="1095770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="2qNcIGHk4LJvpqHnBynXy666pOgQn9rfSlp2D0hfQrgSx3PK6+lX8/yNI43c0K4lXVlGSH4i/2h1PiU6OAmKDw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi46-44.delta" sparkle:deltaFrom="44" length="2355782" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="MOyKgfbAZCfDeNe6d/H5cuscHova9LE0W+AMmFBpp1Hjb0whTYkoAHtldpydAviF837D6CeZDTF35oLKzTJzDQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi46-43.delta" sparkle:deltaFrom="43" length="2657470" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Vj9cXB2jFB3Ck8FFa9EYD/hz/KiZZ/FcAmxm2ERv1TskEGFN6gG1K7me03/dRkAPY7vvOZ4+8mMo0Y5Nm8LFAA=="/>
+                <enclosure url="https://keysi.io/releases/Keysi46-42.delta" sparkle:deltaFrom="42" length="2977270" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="ekwzfxySlWf50NvPIY2fLhQixv9Ma19c3YE7Aime1nVLprPjueXpbafZtw06MObqb24OW3yGFQxLWDWK37f2Cw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi46-41.delta" sparkle:deltaFrom="41" length="3168490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="BxR9s9bXpKvRjkRJK5TmYXJqrntl6ZyrDMGP8vSzomtZOrMBZFWLbEJsnvsWItz8wCYT+VL1HkOoqnK6N1b3CA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.44</title>
             <pubDate>Sun, 06 Dec 2026 22:15:23 +0100</pubDate>
             <sparkle:version>45</sparkle:version>
