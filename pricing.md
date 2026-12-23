@@ -4,7 +4,8 @@
 
 - Price: $0.
 - Includes: hold-Command shortcut overlay, live menu shortcuts, search,
-  clickable shortcut execution, built-in and custom cheat sheets, Shortcut
+  Search All Shortcuts (one search box over macOS, every cheat sheet and the
+  menus of every app Keysi has seen), clickable shortcut execution, built-in and custom cheat sheets, Shortcut
   Health (a scan of running apps for shortcuts that never fire), and the
   Shortcut of the Day desktop widget.
 - Limits: no time limit, account, or card required.
@@ -15,7 +16,7 @@
 - Trial: 14 days of Pro, followed by a 7-day Pro grace period.
 - Licence: up to three Macs.
 - Includes: Shortcut Coach reminders, unlimited Practice, learning plans,
-  progress, weekly digest, desktop-picture shortcut export, and integrations
+  progress, weekly digest, running or practising a result from Search All Shortcuts, desktop-picture shortcut export, and integrations
   with Raycast, Alfred, Shortcuts and the terminal. Adding a suggested macOS App
   Shortcut in one click, Set Shortcut on any menu command in the overlay (choose your own key,
   checked against macOS and other apps), Shortcut Health fixes, and Ask Keysi (find a menu

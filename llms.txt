@@ -11,8 +11,9 @@ Practice and Your Progress (Pro).
 ## Product facts
 
 - Platform: macOS 14 or later.
-- Free: live shortcut overlay, searchable cheat sheets, no account or time
-  limit.
+- Free: live shortcut overlay, searchable cheat sheets, Search All Shortcuts
+  (one search box across macOS, every cheat sheet and every app Keysi has
+  seen), no account or time limit.
 - Pro: $14.99 one-time, 14-day trial, up to three Macs, no subscription.
 - Distribution: signed/notarized direct download; licence checkout is Gumroad.
 - Privacy: menu data stays on the Mac. Usage analytics are opt-in.
