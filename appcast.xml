@@ -3,6 +3,47 @@
     <channel>
         <title>Keysi</title>
         <item>
+            <title>1.0.47</title>
+            <pubDate>Wed, 23 Dec 2026 17:30:56 +0100</pubDate>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+            <description><![CDATA[
+<style>
+:root { color-scheme: light dark; }
+body {
+  font: -apple-system-body, 13px/1.5 -apple-system, "SF Pro Text", sans-serif;
+  margin: 0; padding: 0 2px; color: #1d1d1f;
+}
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em; background: rgba(0,0,0,0.06);
+  padding: 1px 4px; border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  code { background: rgba(255,255,255,0.12); }
+}
+</style>
+<p>One new feature and one fix.</p>
+<ul>
+  <li>Search All Shortcuts: one search box over macOS, every cheat sheet and the menus of every app Keysi has seen, from ⌃⌥⌘F, the menu bar or <code>keysi search</code>, free to search, with Run and Practice on a result for Pro.</li>
+  <li>Coach reminders now work again on macOS 27.2, where the menu can close before the mouse release is seen.</li>
+</ul>
+]]></description>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://keysi.io/releases/Keysi-1.0.47.zip" length="10426462" type="application/octet-stream" sparkle:edSignature="BNIjhmyLKkEJQRcjFC7yyJ2tqYyK6NSIs7S3XMWzPY4+4fYtLzoPUxQK7H4/DmaQ5xiR78U3k30wOMO58VJHAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keysi.io/releases/Keysi48-47.delta" sparkle:deltaFrom="47" length="1084734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="abettWCJV6Uf+O39tN1jRnoH1vcLHyQHCW7UQGdiyJDmQRq1f9r8X5+f6aalzsiRufTgczCW9GvIGpvxKT0qBQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi48-46.delta" sparkle:deltaFrom="46" length="1299074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="2Bn4Iof6UoopvuKCWbsP4BmwVR3Q4M3eEOARLj0TMBqf1CuyU8boDavsYl37A53Hrzx4fLkaBezphG07adBsDw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi48-45.delta" sparkle:deltaFrom="45" length="1563834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="DFC7c2gpdYAWl/e2sihXOBjrscbyRuWbPrnkWSaWVc7mLkG+l0NeTRJZppbd8qAOeIdilZvnQXO1VZIHwhzvCQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi48-44.delta" sparkle:deltaFrom="44" length="2713858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="LNPErLui1zQMkJcAUf4JlCkBGIfONe3C5FQ7ZVcstMmw3HqCNwMTE3RWz9V5tG8iOwx9Ap8y629s0txtRf2JDg=="/>
+                <enclosure url="https://keysi.io/releases/Keysi48-43.delta" sparkle:deltaFrom="43" length="3009966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Q7ZVTz32AfoLKGk7vcp8ss0aa/eAUHV9+eBZCrLXDSQCSNJtBPrsYWWkMhhGt1rqDKc5v6Y3v6ObPYwHhu5ICA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.46</title>
             <pubDate>Wed, 23 Dec 2026 15:04:49 +0100</pubDate>
             <sparkle:version>47</sparkle:version>
