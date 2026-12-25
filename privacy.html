@@ -51,7 +51,7 @@
 <section class="container-narrow doc">
   <div class="eyebrow">Privacy</div>
   <h1>What Keysi sends anywhere, and what it doesn't</h1>
-  <p class="updated">Last updated with the 1.0.44 release. Who is responsible for your data, and how to reach them, is <a href="#controller">at the end</a>.</p>
+  <p class="updated">Last updated on 25 December 2026, ahead of the 1.0.48 release. Who is responsible for your data, and how to reach them, is <a href="#controller">at the end</a>.</p>
 
   <h2>The short version</h2>
   <p>
@@ -190,7 +190,10 @@
       version, so we can tell which releases are actually in use and which
       macOS versions still need supporting, and which Settings tab you
       open.</li>
-    <li>The overlay showing, and a shortcut being run from it, with the
+    <li>The overlay showing, with how it was opened (holding a key, the
+      hotkey, a double-tap, or a request from the menu bar, a link, a widget,
+      Siri or Shortcuts, or the Services menu) and whether it opened ready
+      to search, and a shortcut being run from it, with the
       name of the app it ran in, so we can see which apps matter most to
       Keysi users. Not the shortcut's name: a menu item can be a window
       title or a document name.</li>
@@ -198,9 +201,10 @@
       when you grant Accessibility, before the welcome window's analytics
       box, so this one is held on your Mac and sent once if you turn
       analytics on within a day, and never otherwise), moving between the
-      free and Pro tiers, the progress recap being shown and which button
-      you pressed on it, opening the checkout page and which screen you
-      opened it from, a Keysi Pro feature being blocked, and whether a
+      free and Pro tiers, the progress recap being shown, why it appeared
+      (for example halfway through the trial, or a Pro feature you tried) and
+      which button you pressed on it, opening the checkout page and which screen you
+      opened it from, which Keysi Pro feature was blocked, and whether a
       license activation succeeded or failed, the latter with a coarse
       reason such as "invalid key" or "network".
       <br>
@@ -224,6 +228,10 @@
     <li>That you exported a cheat sheet, in which format, and how many
       shortcuts were in it. Not the app, not the file name, and not where you
       saved it.</li>
+    <li>That Keysi Pro's one-time request for a rating was shown and how you
+      answered it (yes, no, dismissed, ignored or don't ask again), and when
+      you open a rating page, from there or from the feedback form, which site
+      it was: Gumroad or AlternativeTo.</li>
     <li>That the feedback prompt was shown and how you answered it, that the
       feedback form was opened and from where (the prompt, the menu bar,
       Settings, or a link such as the buttons on the
@@ -242,6 +250,11 @@
       the welcome window opened, so we can tell whether new users find out
       how Keysi works. Nothing about the app you were in. Sent at most once,
       and only when the welcome window was open in that session.
+      <br>
+      From 1.0.48: that the welcome window's &ldquo;try it&rdquo; page waited 20 seconds
+      without a hold and started suggesting the hotkey and the menu bar icon
+      instead. Nothing else comes with it, and it is not sent when you replay
+      the tour.
       <br>
       That the welcome window was finished, once per run of it: which of its
       pages it ended on and which it skipped, as already done or with Skip Tour, how many
@@ -274,10 +287,14 @@
     <li>When Ask Keysi answers a question, whether it found a command: yes
       or no, and nothing else. Never what you asked, never the commands it
       suggested, and never the app.</li>
+    <li>When you open Search All Shortcuts, whether it came from the
+      hotkey, the menu bar or a link such as <code>keysi search</code>, and
+      whether Keysi Pro is unlocked (a trial counts). Never what you searched for or which
+      result you picked.</li>
     <li>When you click one of Keysi's widgets, which kind of place it opened:
       Practice, progress, the Keysi Pro page or a cheat sheet. Not which app
-      or shortcut. And when you open the Keysi Widgets window, whether you
-      have Keysi Pro.</li>
+      or shortcut. And when you open the Keysi Widgets window, whether Keysi Pro is unlocked
+      (a trial counts).</li>
   </ul>
   <p>
     Nothing else. <strong>Never your license key, never the amount you

@@ -46,6 +46,7 @@
   "downloadUrl": "https://github.com/noloman/keysi/releases/latest/download/Keysi.dmg",
   "inLanguage": ["en", "es", "fr", "de", "it", "pt-BR", "ja", "ko", "zh-Hans"],
   "author": { "@type": "Person", "name": "Manuel Lorenzo" },
+  "publisher": { "@type": "Organization", "name": "Keysi", "url": "https://keysi.io/", "logo": "https://keysi.io/assets/img/og.png", "sameAs": ["https://github.com/noloman/keysi"] },
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "USD",
@@ -62,6 +63,102 @@
   "name": "Keysi",
   "alternateName": ["Keysi for Mac", "keysi.io"],
   "url": "https://keysi.io/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does Keysi need Accessibility access?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To read the menu bar of the app you're using. It never controls your keyboard or mouse without an explicit click on a shortcut row. Granting it takes one drag: Keysi opens System Settings with a small guide beside it, you drop Keysi's icon into the Accessibility list, and Keysi notices the moment it's switched on. Keysi is closed source, so I've listed every Accessibility call it makes, every network request and every file it reads, with the commands to check each one yourself: what Keysi can see, and what it sends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Keysi send anything anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two network calls happen on their own: a license check to Gumroad and an update check against Keysi's Sparkle appcast. With analytics off, the default, nothing about your menus, apps or shortcuts leaves your Mac. If you turn usage analytics on (in Settings, or on the welcome window's last page), Keysi sends product events to an EU-hosted PostHog instance: app launches, Settings tabs opened, the overlay appearing, the app a shortcut ran in, how setup went, and licensing events such as an upgrade prompt. Never your license key, what you paid, the menus it reads, or even a shortcut's name. Crash diagnostics are off by default too. When on, Apple's MetricKit generates them on your Mac and they stay there unless you share them yourself. Full list on the privacy page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why isn't Keysi on the Mac App Store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Accessibility API Keysi uses to read another app's menus doesn't work in the App Sandbox, and every Mac App Store app must be sandboxed. KeyCue, KeyClu and Keylume are distributed outside the store too, and so was the original CheatSheet. It's signed with a Developer ID and notarized by Apple, so it opens normally. Sparkle updates are signed with an EdDSA key built into the app and verified before they install. Check the signature yourself: spctl -a -vvv -t install /Applications/Keysi.app"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I install Keysi with Homebrew?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in one line: brew install --cask noloman/keysi/keysi It's the same signed, notarized DMG as the Download button, pinned by checksum, from Keysi's own tap. Sparkle still handles updates and the cask knows it, so Homebrew won't reinstall over a newer version. Already have Keysi in Applications? Add --adopt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I search while holding ⌘?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Keysi can see keystrokes while you hold ⌘ but not swallow them, so anything you typed would reach the app underneath too, and I won't install an input tap to change that. Press the global hotkey (⇧⌘K by default) instead: same content, in a panel you can search."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the lock in the overlay's header?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Secure input is on, so macOS hides your typing from every app but the one you're typing into, Keysi included. Password fields and Terminal's Secure Keyboard Entry turn it on. The overlay still works; Shortcut Coach just stops counting the shortcuts you type. Click the lock to see which app turned it on and how to turn it off. Often it's macOS itself: the login window sometimes leaves it on after you unlock. Lock and unlock your Mac (⌃⌘Q) to clear it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when the Keysi Pro trial ends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keysi keeps working. After the 14 days (and a short grace period) it drops to the free tier: every shortcut still shows, rows still run, custom sheets still load. The coaching stops: reminders, unlimited Practice Mode, progress figures and the weekly summary. You keep one free Practice drill a day. Nothing you set up is deleted, and Keysi keeps counting locally, so upgrading later picks up where you left off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Licenses, refunds and updates",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Macs: up to 3 at once. To move a license, choose Settings ▸ Keysi Pro ▸ Deactivate This Mac on the old one, then activate the new one with the same key. Refunds: 30 days, no questions asked. See Terms & refunds. Updates: free forever. Sparkle checks automatically, or use \"Check for Updates…\" in the menu bar item."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens the first time I open Keysi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A short welcome: try holding ⌘ in a live demo, grant the one permission Keysi needs (Accessibility, with a drag-the-icon guide), hold ⌘ once in a real app, then a quick tour of what else is in there: search, the built-in sheets, global hotkeys, Shortcut Health, widgets, and what Keysi Pro adds. You can skip the tour, and watch it again any time from \"Welcome to Keysi\" in the menu bar item or \"Take the Tour\" in What's New."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "An app I opened shows no shortcuts",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually that's right after it launches, or on its Welcome screen, before it has a real menu bar. Open a document or project and try again. Electron apps work: Slack, VS Code and Figma all return correct menus. For bindings that never reach an app's menu bar, the built-in custom sheets fill the gap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a modifier other than ⌘ to trigger the overlay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In Settings ▸ Triggers pick ⌘, ⌥, ⌃ or ⇧ and set the hold delay. Keysi warns you about the trade-offs (⌥ also reveals alternate menu items, ⌃ overlaps with secondary click and Full Keyboard Access, ⇧ can trip Slow Keys or Sticky Keys) but lets you choose. The global hotkey (⇧⌘K by default) can be rebound too."
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="assets/css/site.css">
@@ -348,6 +445,58 @@
         <video autoplay muted loop playsinline preload="metadata" poster="assets/img/shot-health@2x.webp" width="1280" height="960" aria-label="Keysi's Shortcut Health window scanning a Mac and listing five shortcuts that never fire, grouped by what takes them first">
           <source src="assets/video/health-scan.mp4" type="video/mp4">
         </video>
+      </figure>
+    </div>
+  </div>
+
+  <div class="feature-lead">
+    <div class="feature-copy">
+      <div class="eyebrow">Set Shortcut<span class="tier tier-pro">Pro</span></div>
+      <h2>Give any menu command a key</h2>
+      <p>
+        Right-click a command in the overlay, press the keys you want, and
+        Keysi checks them against macOS and your other apps before it saves
+        anything. It is a standard macOS App Shortcut, so you can remove it
+        any time in Settings &#9656; Coach.
+      </p>
+    </div>
+    <div class="feature-shots is-single">
+      <figure class="shot">
+        <picture>
+          <source srcset="assets/img/shot-set-shortcut@2x.webp" type="image/webp">
+          <img src="assets/img/shot-set-shortcut@2x.png" alt="Keysi's Set a Shortcut window for Xcode's Integrate &rsaquo; Clone command, with Control-Option-Command-C typed in and a green check reading &ldquo;Free in this app and in macOS&rdquo;" loading="lazy" width="1204" height="1027">
+        </picture>
+      </figure>
+    </div>
+  </div>
+
+  <div class="feature-lead">
+    <div class="feature-copy">
+      <div class="eyebrow">Search All Shortcuts<span class="tier tier-free">Free</span></div>
+      <h2>One search box over every shortcut</h2>
+      <p>
+        Press <span class="kbd-row"><span class="kbd">⌃</span><span class="kbd">⌥</span><span class="kbd">⌘</span><span class="kbd">F</span></span>
+        from any app and type. Keysi searches macOS, every cheat sheet and the
+        menus of each app it has seen, so &ldquo;screen&rdquo; finds Full Screen in
+        Safari and the screenshot keys in one list.
+      </p>
+      <p>
+        Searching and copying the keys are free. Keysi Pro runs a result for
+        you or starts a practice round for that app.
+      </p>
+    </div>
+    <div class="feature-shots">
+      <figure class="shot">
+        <picture>
+          <source srcset="assets/img/shot-search-all@2x.webp" type="image/webp">
+          <img src="assets/img/shot-search-all@2x.png" alt="Keysi's Search All Shortcuts window in light mode: a search for &ldquo;screen&rdquo; listing Enter Full Screen in Safari and TextEdit and macOS's screenshot shortcuts, each with its keycaps" loading="lazy" width="1524" height="1364">
+        </picture>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="assets/img/shot-search-all-dark@2x.webp" type="image/webp">
+          <img src="assets/img/shot-search-all-dark@2x.png" alt="The same Search All Shortcuts window in dark mode, with Copy Keys and Show in App at the bottom and Practice and Run marked Pro" loading="lazy" width="1524" height="1364">
+        </picture>
       </figure>
     </div>
   </div>

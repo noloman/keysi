@@ -6,7 +6,10 @@ you repeatedly reach for with the mouse through Coach reminders, Practice,
 learning plans and progress. Pro's Ask Keysi finds a menu command from a plain
 description ("restore the file I just deleted"), using Apple's on-device model on
 Macs with Apple Intelligence. Desktop widgets: Shortcut of the Day (free) and
-Practice and Your Progress (Pro).
+Practice and Your Progress (Pro). Pro's Set Shortcut gives any menu command a
+key of your own from a cheat-sheet row, checked first against macOS, other apps'
+hotkeys and the app's own menu. Siri can read the free Shortcut of the Day, and
+Keysi is a Focus filter that keeps its reminders quiet during a Focus (Pro).
 
 ## Product facts
 

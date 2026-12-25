@@ -63,6 +63,15 @@
     "@type": "Person",
     "name": "Manuel Lorenzo"
   },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Keysi",
+    "url": "https://keysi.io/es/",
+    "logo": "https://keysi.io/assets/img/og.png",
+    "sameAs": [
+      "https://github.com/noloman/keysi"
+    ]
+  },
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "USD",
@@ -82,6 +91,102 @@
     "keysi.io"
   ],
   "url": "https://keysi.io/es/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Por qué necesita Keysi acceso de Accesibilidad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para leer la barra de menús de la app que estás usando. Nunca controla tu teclado ni tu ratón sin un clic explícito en una fila de atajo. Concederlo lleva un solo arrastre: Keysi abre Ajustes del Sistema con una pequeña guía al lado, sueltas el icono de Keysi en la lista de Accesibilidad y Keysi detecta al instante que está activado. Keysi es de código cerrado, así que he listado cada llamada de Accesibilidad que hace, cada petición de red y cada archivo que lee, con los comandos para comprobar cada una tú mismo: qué puede ver Keysi y qué envía."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Keysi envía algo a alguna parte?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hay dos llamadas de red que ocurren solas: una comprobación de licencia a Gumroad y una búsqueda de actualizaciones en el appcast de Sparkle de Keysi. Con las analíticas desactivadas, que es lo predeterminado, nada sobre tus menús, apps o atajos sale de tu Mac. Si activas las analíticas de uso (en Ajustes, o en la última página de la ventana de bienvenida), Keysi envía eventos de producto a una instancia de PostHog alojada en la UE: aperturas de la app, pestañas de Ajustes abiertas, la aparición de la superposición, la app en la que se ejecutó un atajo, cómo fue la configuración y eventos de licencia como un aviso de mejora. Nunca tu clave de licencia, lo que pagaste, los menús que lee ni siquiera el nombre de un atajo. Los diagnósticos de fallos también están desactivados por defecto. Cuando están activados, MetricKit de Apple los genera en tu Mac y se quedan ahí salvo que los compartas tú. Lista completa en la página de privacidad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué Keysi no está en la Mac App Store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La API de Accesibilidad que Keysi usa para leer los menús de otras apps no funciona en el App Sandbox, y toda app de la Mac App Store debe estar en sandbox. KeyCue, KeyClu y Keylume también se distribuyen fuera de la tienda, y también lo hacía el CheatSheet original. Está firmada con un Developer ID y notarizada por Apple, así que se abre con normalidad. Las actualizaciones de Sparkle se firman con una clave EdDSA integrada en la app y se verifican antes de instalarse. Comprueba la firma tú mismo: spctl -a -vvv -t install /Applications/Keysi.app"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo instalar Keysi con Homebrew?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, en una línea: brew install --cask noloman/keysi/keysi Es el mismo DMG firmado y notarizado que el botón Descargar, fijado por checksum, desde el tap propio de Keysi. Sparkle sigue encargándose de las actualizaciones y el cask lo sabe, así que Homebrew no reinstalará encima de una versión más nueva. ¿Ya tienes Keysi en Aplicaciones? Añade --adopt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo buscar mientras mantengo pulsada ⌘?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Keysi puede ver las pulsaciones mientras mantienes ⌘, pero no consumirlas, así que lo que escribieras llegaría también a la app de debajo, y no voy a instalar una captura de entrada para cambiarlo. Pulsa el atajo global (⇧⌘K por omisión) en su lugar: el mismo contenido, en un panel con búsqueda."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es el candado en la cabecera del panel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La entrada segura está activada, así que macOS oculta lo que escribes a todas las apps salvo a aquella en la que escribes, Keysi incluida. Los campos de contraseña y la Entrada de teclado segura de Terminal la activan. La superposición sigue funcionando; el Entrenador de atajos simplemente deja de contar los atajos que escribes. Pulsa el candado para ver qué app la activó y cómo desactivarla. A menudo es el propio macOS: la ventana de inicio de sesión a veces la deja activada al desbloquear. Bloquea y desbloquea tu Mac (⌃⌘Q) para quitarla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa cuando acaba la prueba de Keysi Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keysi sigue funcionando. Pasados los 14 días (y un breve periodo de gracia) vuelve a la versión gratuita: todos los atajos se siguen mostrando, las filas se siguen ejecutando y las hojas personalizadas se siguen cargando. Lo que se detiene es el entrenamiento: los recordatorios, el modo práctica sin límite, las cifras de progreso y el resumen semanal. Sigues teniendo un ejercicio de práctica gratuito al día. No se borra nada de lo que hayas configurado, y Keysi sigue contando en local, así que si mejoras más adelante retomas donde lo dejaste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Licencias, reembolsos y actualizaciones",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Macs: hasta 3 a la vez. Para mover una licencia, elige Ajustes ▸ Keysi Pro ▸ Desactivar este Mac en el antiguo y activa el nuevo con la misma clave. Reembolsos: 30 días, sin preguntas. Consulta Términos y reembolsos. Actualizaciones: gratis para siempre. Sparkle comprueba automáticamente, o usa «Buscar actualizaciones…» en el elemento de la barra de menús."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa la primera vez que abro Keysi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una bienvenida breve: prueba a mantener ⌘ en una demo en vivo, concede el único permiso que Keysi necesita (Accesibilidad, con una guía en la que arrastras el icono), mantén ⌘ una vez en una app de verdad y después haz un recorrido rápido por todo lo demás: la búsqueda, las hojas incluidas, los atajos globales, Salud de los atajos, los widgets y lo que añade Keysi Pro. Puedes saltarte el recorrido y volver a verlo cuando quieras desde «Bienvenido a Keysi» en el icono de la barra de menús o con «Hacer el recorrido» en Novedades."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "He abierto una app y no muestra ningún atajo",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Normalmente es justo después de abrirla, o en su pantalla de bienvenida, antes de que tenga una barra de menús real. Abre un documento o proyecto e inténtalo de nuevo. Las apps Electron funcionan: Slack, VS Code y Figma devuelven menús correctos. Para atajos que nunca llegan a la barra de menús de una app, las hojas personalizadas incluidas cubren el hueco."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo usar otro modificador distinto de ⌘ para abrir el panel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. En Ajustes ▸ Activadores elige ⌘, ⌥, ⌃ o ⇧ y ajusta el retardo. Keysi te avisa de lo que implica cada una (⌥ también revela elementos de menú alternativos, ⌃ se solapa con el clic secundario y el Acceso Completo por Teclado, ⇧ puede disparar las Teclas Lentas o las Teclas Persistentes), pero te deja elegir. El atajo global (⇧⌘K por omisión) también se puede reasignar."
+      }
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -295,6 +400,45 @@
         <video autoplay muted loop playsinline preload="metadata" poster="../assets/img/shot-health@2x.webp" width="1280" height="960" aria-label="La ventana Salud de los atajos de Keysi analizando un Mac y mostrando cinco atajos que nunca funcionan, agrupados según qué los captura antes">
           <source src="../assets/video/health-scan.mp4" type="video/mp4">
         </video>
+      </figure>
+    </div>
+  </div>
+
+  <div class="feature-lead">
+    <div class="feature-copy">
+      <div class="eyebrow">Asignar atajo<span class="tier tier-pro">Pro</span></div>
+      <h2>Dale una tecla a cualquier comando del menú</h2>
+      <p>Haz clic derecho en un comando del panel, pulsa las teclas que quieras y Keysi las comprueba con macOS y tus otras apps antes de guardar nada. Es un atajo de app de macOS normal, así que puedes quitarlo cuando quieras en Ajustes &#9656; Coach.</p>
+    </div>
+    <div class="feature-shots is-single">
+      <figure class="shot">
+        <picture>
+          <source srcset="../assets/img/shot-set-shortcut@2x.webp" type="image/webp">
+          <img src="../assets/img/shot-set-shortcut@2x.png" alt="La ventana Asignar un atajo de Keysi para el comando Integrate &rsaquo; Clone de Xcode, con Control-Opción-Comando-C escrito y una marca verde que dice &ldquo;Libre en esta app y en macOS&rdquo;" loading="lazy" width="1204" height="1027">
+        </picture>
+      </figure>
+    </div>
+  </div>
+
+  <div class="feature-lead">
+    <div class="feature-copy">
+      <div class="eyebrow">Buscar en todos los atajos<span class="tier tier-free">Gratis</span></div>
+      <h2>Un solo cuadro de búsqueda para todos los atajos</h2>
+      <p>Pulsa <span class="kbd-row"><span class="kbd">⌃</span><span class="kbd">⌥</span><span class="kbd">⌘</span><span class="kbd">F</span></span> desde cualquier app y escribe. Keysi busca en macOS, en todas las hojas de atajos y en los menús de cada app que ha visto, así que &ldquo;screen&rdquo; encuentra Pantalla completa en Safari y los atajos de captura en una sola lista.</p>
+      <p>Buscar y copiar las teclas es gratis. Keysi Pro ejecuta un resultado por ti o inicia una ronda de práctica de esa app.</p>
+    </div>
+    <div class="feature-shots">
+      <figure class="shot">
+        <picture>
+          <source srcset="../assets/img/shot-search-all@2x.webp" type="image/webp">
+          <img src="../assets/img/shot-search-all@2x.png" alt="La ventana Buscar en todos los atajos de Keysi en modo claro: una búsqueda de &ldquo;screen&rdquo; con Enter Full Screen de Safari y TextEdit y los atajos de captura de pantalla de macOS, cada uno con sus teclas" loading="lazy" width="1524" height="1364">
+        </picture>
+      </figure>
+      <figure class="shot">
+        <picture>
+          <source srcset="../assets/img/shot-search-all-dark@2x.webp" type="image/webp">
+          <img src="../assets/img/shot-search-all-dark@2x.png" alt="La misma ventana Buscar en todos los atajos en modo oscuro, con Copiar teclas y Mostrar en la app abajo, y Practicar y Ejecutar marcados como Pro" loading="lazy" width="1524" height="1364">
+        </picture>
       </figure>
     </div>
   </div>
