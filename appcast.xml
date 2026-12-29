@@ -3,6 +3,47 @@
     <channel>
         <title>Keysi</title>
         <item>
+            <title>1.0.48</title>
+            <pubDate>Fri, 25 Dec 2026 18:50:10 +0100</pubDate>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+            <description><![CDATA[
+<style>
+:root { color-scheme: light dark; }
+body {
+  font: -apple-system-body, 13px/1.5 -apple-system, "SF Pro Text", sans-serif;
+  margin: 0; padding: 0 2px; color: #1d1d1f;
+}
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em; background: rgba(0,0,0,0.06);
+  padding: 1px 4px; border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  code { background: rgba(255,255,255,0.12); }
+}
+</style>
+<p>One change and one fix.</p>
+<ul>
+  <li>If no hold registers within 20 seconds on the welcome window's "try it" page, Keysi now suggests its hotkey and its menu bar icon instead.</li>
+  <li>Siri, Shortcuts and Spotlight actions for Keysi now work; before, they failed as if Keysi were not running.</li>
+</ul>
+]]></description>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://keysi.io/releases/Keysi-1.0.48.zip" length="10446511" type="application/octet-stream" sparkle:edSignature="NPcRnq4C+6l5X1H5+YMo3GRxSFSDnq2iwvt4zitZ74vDzzMp02oaog2l6HehArAB6XJIIyQPJcYgUyWsjzcJDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keysi.io/releases/Keysi49-48.delta" sparkle:deltaFrom="48" length="1023054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="tl9UgcYc1vIGao32uQs4AUiwvwMb6b+K+Adl9QVhwnuC5ZRkxVi4qa/7NVaSZh9kFdk1aMmODfZYtUx+JLrHDA=="/>
+                <enclosure url="https://keysi.io/releases/Keysi49-47.delta" sparkle:deltaFrom="47" length="1303438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="z+uFhzzJCUEW/FG0KuKAdLeVb/coKmvGVCPk+YjHeYW2lhEnP5aIhOK0D4nWooWnplkizszf/r4BkzEYxiZ1Dg=="/>
+                <enclosure url="https://keysi.io/releases/Keysi49-46.delta" sparkle:deltaFrom="46" length="1512610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="uxjuwdFmQnWjY5lP2twtIJRRcixYoc6EUgnSoFDGUkkAT1SiSyxWQ+uIcv0GehJYNnq8sgfRPoVOVhzd9FB4AA=="/>
+                <enclosure url="https://keysi.io/releases/Keysi49-45.delta" sparkle:deltaFrom="45" length="1734454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="EBt1YP3eACE1wkwK8dmBzz7TUB8RKwPvueJ5tln5FLR2QuJ0HPRaMgYvVb4sfNnyLzIb7UDhMYLHlXLA8/h6AA=="/>
+                <enclosure url="https://keysi.io/releases/Keysi49-44.delta" sparkle:deltaFrom="44" length="2822922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="t1fwms3OFh3wRdPGp1FdzPTlI2Peqfjkef6ZNq4IF7jl3MSPOjEkBjgs5aFsv53nOcruvoQaYqPwQjPzCjqnAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.47</title>
             <pubDate>Wed, 23 Dec 2026 17:30:56 +0100</pubDate>
             <sparkle:version>48</sparkle:version>
