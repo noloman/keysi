@@ -8,7 +8,9 @@ description ("restore the file I just deleted"), using Apple's on-device model o
 Macs with Apple Intelligence. Desktop widgets: Shortcut of the Day (free) and
 Practice and Your Progress (Pro). Pro's Set Shortcut gives any menu command a
 key of your own from a cheat-sheet row, checked first against macOS, other apps'
-hotkeys and the app's own menu. Siri can read the free Shortcut of the Day, and
+hotkeys and the app's own menu. Pro's Keysi Recap turns your year, last 30
+days or whole history with Keysi into a short animated story with a picture to
+share (the opening and your learned count are free). Siri can read the free Shortcut of the Day, and
 Keysi is a Focus filter that keeps its reminders quiet during a Focus (Pro).
 
 ## Product facts

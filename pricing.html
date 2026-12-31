@@ -33,7 +33,25 @@
     "priceCurrency": "USD",
     "price": "14.99",
     "url": "https://8954369651852.gumroad.com/l/mdyvqv",
-    "availability": "https://schema.org/InStock"
+    "availability": "https://schema.org/InStock",
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": ["US","CA","MX","BR","AR","CL","CO","PE","GB","IE","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","CH","TR","UA","IL","AE","SA","IN","SG","MY","TH","ID","PH","VN","KR","JP","TW","HK","AU","NZ","ZA","NG","EG","KE"],
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnFees": "https://schema.org/FreeReturn",
+      "merchantReturnLink": "https://keysi.io/terms.html"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
+      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": ["US","CA","MX","BR","AR","CL","CO","PE","GB","IE","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","CH","TR","UA","IL","AE","SA","IN","SG","MY","TH","ID","PH","VN","KR","JP","TW","HK","AU","NZ","ZA","NG","EG","KE"] },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
+        "transitTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" }
+      }
+    }
   },
   "review": {
     "@type": "Review",
@@ -121,6 +139,7 @@
       <li><strong>Run and practise from search:</strong> press a menu command, or drill its app, straight from a Search All Shortcuts result.</li>
       <li><strong>Progress:</strong> weekly goals, per-app mastery and locally measured menu-trip improvements.</li>
       <li><strong>Practice and Progress widgets:</strong> your streak, what's due and your weekly goal on the desktop or in Notification Center.</li>
+      <li><strong>Keysi Recap:</strong> your year, last 30 days or whole history as a short animated story (shortcuts learned, longest run, busiest day, your Keysi type) with a picture to share; the opening and your learned count are free.</li>
       <li><strong>Integrations:</strong> Practice and Progress from Raycast; Practice and export from Alfred; Practice, Progress and export from Shortcuts and the terminal.</li>
       <li><strong>Desktop-picture export:</strong> make any app's shortcuts a wallpaper-sized reference.</li>
       <li><strong>Three Macs:</strong> move the license between up to three Macs.</li>
@@ -150,7 +169,7 @@
   <figure class="shot">
     <picture>
       <source srcset="assets/img/shot-recap@2x.webp" type="image/webp">
-      <img src="assets/img/shot-recap@2x.png" alt="Keysi's progress recap on the last day of the trial: 17 shortcuts you used to click and now type, mostly in Xcode, with 172 shortcut presses, 18 still done with the mouse and 4 apps, followed by what Keysi Pro includes and what keeps working without it" loading="lazy" width="1200" height="1388">
+      <img src="assets/img/shot-recap@2x.png" alt="Keysi's progress recap on the last day of the trial: 17 shortcuts you used to click and now type, mostly in Xcode, with 172 shortcut presses, 18 still done with the mouse and 4 apps, followed by what Keysi Pro includes and what keeps working without it" loading="lazy" width="1200" height="1500">
     </picture>
     <figcaption>The recap on the trial's last day, with sample numbers for the screenshot.</figcaption>
   </figure>

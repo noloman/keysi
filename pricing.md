@@ -21,7 +21,8 @@
   Shortcut in one click, Set Shortcut on any menu command in the overlay (choose your own key,
   checked against macOS and other apps), Shortcut Health fixes, and Ask Keysi (find a menu
   command by describing it, with Apple Intelligence on the Mac), and the
-  Practice and Progress desktop widgets.
+  Practice and Progress desktop widgets, and Keysi Recap (your year with
+  Keysi as an animated story with a shareable picture; its opening and your learned count are free).
 - Subscription: none.
 
 Download Keysi from [keysi.io](https://keysi.io/). Purchase Pro through the
