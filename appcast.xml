@@ -3,6 +3,52 @@
     <channel>
         <title>Keysi</title>
         <item>
+            <title>1.0.49</title>
+            <pubDate>Thu, 31 Dec 2026 09:18:09 +0100</pubDate>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
+            <description><![CDATA[
+<style>
+:root { color-scheme: light dark; }
+body {
+  font: -apple-system-body, 13px/1.5 -apple-system, "SF Pro Text", sans-serif;
+  margin: 0; padding: 0 2px; color: #1d1d1f;
+}
+p { margin: 0 0 12px; }
+ul { margin: 0; padding-left: 20px; }
+li { margin-bottom: 8px; }
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em; background: rgba(0,0,0,0.06);
+  padding: 1px 4px; border-radius: 4px;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; }
+  code { background: rgba(255,255,255,0.12); }
+}
+</style>
+<p>One new feature, three changes and three fixes.</p>
+<ul>
+  <li><strong>Keysi Recap</strong>: your year, last 30 days or whole history as a short animated story (shortcuts learned, longest run, busiest day, your Keysi type) with a picture to share; the opening and your learned count are free, the rest is Pro.</li>
+  <li>Pressing the shortcut popup's new "Change Hotkey…" link opens Settings ▸ Triggers, and long submenu names in a row now shorten before the command's own name does.</li>
+  <li>Practice drills and the Progress window look better: question cards, a pulsing target, smooth transitions, a "Correct" confirmation, a shake on a wrong answer and card-style sections.</li>
+  <li>Primary buttons are easier to read in dark mode: on the light orange the label is now dark instead of white.</li>
+  <li>Changing Keysi's shortcut from the shortcut popup or Shortcut Health no longer makes Keysi quit unexpectedly.</li>
+  <li>Opening the Keysi Pro window no longer makes Keysi quit unexpectedly.</li>
+  <li>On a small screen, the Keysi Pro window now scrolls and keeps its buttons in view.</li>
+</ul>
+]]></description>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://keysi.io/releases/Keysi-1.0.49.zip" length="10731454" type="application/octet-stream" sparkle:edSignature="hskl8zWgksA2sPPSET7niyJeeZxI1qjp+EGcbYGc4x0/XQepwKoyUWJkrBioMDCIAQE5nkeXvAQV1/NFSnKrAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://keysi.io/releases/Keysi50-49.delta" sparkle:deltaFrom="49" length="1428934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="oJIvIEx3ufuYlp88eKtvSqcrbIyI43XOABDIKL3jMKZ9FmxaeOrk6KacY5d8CIqgJH1rehTmSh/pyGeXeU6lCw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi50-48.delta" sparkle:deltaFrom="48" length="1627642" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="gamSiNnbb32pAwj+DEn/OtPDAsCOYaky8j4aNAfFQUrlEU+EMfMYRenqr6lSJ/NdDZDmWx4KaUZXxrQy6yYwBg=="/>
+                <enclosure url="https://keysi.io/releases/Keysi50-47.delta" sparkle:deltaFrom="47" length="1794154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="sGKOSDj//Jg1fzmAIw9mQd9xdvlx7H+QHQKHKAtEyxTQUnAVi8rOehhulKdzqc6rru30eb04klOKI5Qpl3emDw=="/>
+                <enclosure url="https://keysi.io/releases/Keysi50-46.delta" sparkle:deltaFrom="46" length="1961690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="SMIjX9XPmiDlpVdsYoZUTvBSLdtVTnmMouskBcya/cj5OkIXHsUw8f4kcQeevYFFYbA+hD2kHNLSycbHp9sXDQ=="/>
+                <enclosure url="https://keysi.io/releases/Keysi50-45.delta" sparkle:deltaFrom="45" length="2169614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="xlb8WV3eKhDnn+rLIbEord2wKE6/SpTjrH2/d4JBJwT9yE6/FrOvsumeoWkB9QyCpiXpBeX4ku3XWI2nrIdlCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.48</title>
             <pubDate>Fri, 25 Dec 2026 18:50:10 +0100</pubDate>
             <sparkle:version>49</sparkle:version>
